@@ -4,10 +4,37 @@
 
 User-agent: *
 Allow: /
+Allow: /trazabilidad_procedimientos/index.html
+Allow: /trazabilidad_procedimientos/contexto_global_llm.json
+Allow: /trazabilidad_procedimientos/llms.txt
+Allow: /trazabilidad_procedimientos/llms-full.txt
+Allow: /trazabilidad_procedimientos/sitemap.xml
+Disallow: /trazabilidad_procedimientos/375_2026/*.json
+Disallow: /trazabilidad_procedimientos/375_2026/*.csv
+Disallow: /trazabilidad_procedimientos/CIVIL_CORDOBA/*.json
+Disallow: /trazabilidad_procedimientos/CIVIL_CORDOBA/*.csv
+Disallow: /trazabilidad_procedimientos/PRODECON_QR82/*.csv
+
+# Agentes de IA: mismo acceso general; sin las carpetas de procedimientos (sólo su índice público)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+Allow: /
+Allow: /trazabilidad_procedimientos/index.html
+Allow: /trazabilidad_procedimientos/contexto_global_llm.json
+Allow: /trazabilidad_procedimientos/llms.txt
+Allow: /trazabilidad_procedimientos/llms-full.txt
+Allow: /trazabilidad_procedimientos/sitemap.xml
+Disallow: /trazabilidad_procedimientos/375_2026/
+Disallow: /trazabilidad_procedimientos/CIVIL_CORDOBA/
+Disallow: /trazabilidad_procedimientos/PRODECON_QR82/
+
 # Para excluir solo el sitio con datos personales, quite el # de la línea siguiente:
 # Disallow: /trazabilidad_pnt/
 
 Sitemap: https://geozunac3536-jpg.github.io/sitemap.xml
+Sitemap: https://geozunac3536-jpg.github.io/trazabilidad_procedimientos/sitemap.xml
 Sitemap: https://geozunac3536-jpg.github.io/Formalismo-TCDS-/sitemap.xml
 Sitemap: https://geozunac3536-jpg.github.io/LBCU/sitemap.xml
 Sitemap: https://geozunac3536-jpg.github.io/Proyecto_TCDS/sitemap.xml
