@@ -13,6 +13,8 @@ Disallow: /trazabilidad_procedimientos/375_2026/*.json
 Disallow: /trazabilidad_procedimientos/375_2026/*.csv
 Disallow: /trazabilidad_procedimientos/CIVIL_CORDOBA/*.json
 Disallow: /trazabilidad_procedimientos/CIVIL_CORDOBA/*.csv
+Disallow: /trazabilidad_procedimientos/AMPARO_1172_2026/*.json
+Disallow: /trazabilidad_procedimientos/AMPARO_1172_2026/*.csv
 Disallow: /trazabilidad_procedimientos/PRODECON_QR82/*.csv
 
 # Agentes de IA: mismo acceso general; sin las carpetas de procedimientos (sólo su índice público)
@@ -28,6 +30,7 @@ Allow: /trazabilidad_procedimientos/llms-full.txt
 Allow: /trazabilidad_procedimientos/sitemap.xml
 Disallow: /trazabilidad_procedimientos/375_2026/
 Disallow: /trazabilidad_procedimientos/CIVIL_CORDOBA/
+Disallow: /trazabilidad_procedimientos/AMPARO_1172_2026/
 Disallow: /trazabilidad_procedimientos/PRODECON_QR82/
 
 # Para excluir solo el sitio con datos personales, quite el # de la línea siguiente:
