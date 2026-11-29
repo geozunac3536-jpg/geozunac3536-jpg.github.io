@@ -1,691 +1,473 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  
-  <meta charset="UTF-8" />
-  <title>TCDS — Portal Oficial de la Teoría Cromodinámica Sincrónica</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portal oficial del proyecto TCDS (Teoría Cromodinámica Sincrónica): canon operacional TRL9, sistema predictivo sísmico, Reloj Causal, gradiente económico, módulos de mente y línea 3I/ATLAS.">
-  <meta name="author" content="Genaro Carrasco Ozuna" />
-  <meta name="keywords" content="TCDS, Teoría Cromodinámica Sincrónica, Q–Σ–φ–χ, coherencia, sismos, Reloj Causal, sincronón, 3I ATLAS, CSL-H, TRL9">
-  <meta name="google-site-verification" content="t0QWqtxVGe5st6Ep3SPxR-gTxS7iTOJmuEgFg8bBda0" />
-  <style>
-    :root {
-      --bg: #03040c;
-      --bg-alt: #090f22;
-      --card: #10152b;
-      --fg: #f5f7ff;
-      --muted: #a4aac5;
-      --accent: #36e1ff;
-      --accent2: #ff6bff;
-      --accent-ok: #4ade80;
-      --border-soft: rgba(255, 255, 255, 0.06);
-      --shadow-soft: 0 20px 45px rgba(0, 0, 0, 0.75);
-      --radius: 18px;
-      --font-main: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
-                   "Segoe UI", Roboto, sans-serif;
-      --transition: 0.16s ease-out;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: var(--font-main);
-      background: radial-gradient(circle at top, #181d3a 0%, #050616 40%, #020309 100%);
-      color: var(--fg);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-
-    header {
-      padding: 2.5rem 1.5rem 1rem;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.2rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 0.5rem;
-    }
-
-    header p {
-      max-width: 780px;
-      margin: 0 auto;
-      font-size: 0.98rem;
-      color: var(--muted);
-    }
-
-    .badge-row {
-      margin-top: 1rem;
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-
-    .badge {
-      font-size: 0.75rem;
-      padding: 0.25rem 0.7rem;
-      border-radius: 999px;
-      border: 1px solid var(--border-soft);
-      color: var(--muted);
-      background: rgba(10, 12, 30, 0.9);
-    }
-
-    main {
-      max-width: 1080px;
-      margin: 1rem auto 2.5rem;
-      padding: 0 1.4rem 2rem;
-    }
-
-    .hero {
-      background: linear-gradient(145deg, rgba(12, 18, 46, 0.98), rgba(4, 5, 18, 0.98));
-      border-radius: var(--radius);
-      padding: 1.8rem 1.6rem;
-      border: 1px solid var(--border-soft);
-      box-shadow: var(--shadow-soft);
-      margin-bottom: 1.6rem;
-    }
-
-    .hero-main {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-
-    .hero-main h2 {
-      font-size: 1.25rem;
-      text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--accent);
-    }
-
-    .hero-main p {
-      font-size: 0.95rem;
-      color: var(--fg);
-    }
-
-    .hero-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-top: 0.6rem;
-    }
-
-    .hero-links a {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.4rem 0.9rem;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      border: 1px solid rgba(54, 225, 255, 0.4);
-      background: radial-gradient(circle at top, rgba(54, 225, 255, 0.16), transparent 60%);
-      text-decoration: none;
-      color: var(--fg);
-      transition: background var(--transition), transform var(--transition),
-                  border-color var(--transition);
-    }
-
-    .hero-links a span.icon {
-      font-size: 0.9rem;
-    }
-
-    .hero-links a:hover {
-      background: radial-gradient(circle at top, rgba(255, 107, 255, 0.16), transparent 60%);
-      border-color: rgba(255, 107, 255, 0.7);
-      transform: translateY(-1px);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
-      margin-top: 1.4rem;
-    }
-
-    .card {
-      background: var(--card);
-      border-radius: var(--radius);
-      padding: 1.3rem 1.2rem;
-      border: 1px solid var(--border-soft);
-      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.65);
-    }
-
-    .card h3 {
-      margin-bottom: 0.4rem;
-      font-size: 1.05rem;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--accent);
-    }
-
-    .card p {
-      font-size: 0.9rem;
-      color: var(--fg);
-      margin-bottom: 0.4rem;
-    }
-
-    .card ul {
-      margin: 0.3rem 0 0.6rem 1.2rem;
-      padding: 0;
-    }
-
-    .card ul li {
-      font-size: 0.86rem;
-      color: var(--muted);
-      margin-bottom: 0.2rem;
-    }
-
-    .card .cta-row {
-      margin-top: 0.3rem;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
-
-    .chip-link {
-      font-size: 0.78rem;
-      padding: 0.3rem 0.7rem;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.13);
-      color: var(--muted);
-      text-decoration: none;
-      background: rgba(5, 7, 20, 0.9);
-      transition: background var(--transition),
-                  border-color var(--transition),
-                  color var(--transition),
-                  transform var(--transition);
-    }
-
-    .chip-link:hover {
-      background: rgba(54, 225, 255, 0.14);
-      border-color: rgba(54, 225, 255, 0.7);
-      color: var(--fg);
-      transform: translateY(-1px);
-    }
-
-    .section-title {
-      margin: 1.8rem 0 0.6rem;
-      font-size: 1rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent2);
-    }
-
-    .link-list {
-      list-style: none;
-      margin: 0.4rem 0 0;
-      padding: 0;
-    }
-
-    .link-list li {
-      font-size: 0.9rem;
-      margin-bottom: 0.25rem;
-      color: var(--muted);
-    }
-
-    .link-list a {
-      color: var(--accent);
-    }
-
-    .author {
-      margin-top: 1.6rem;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    .author strong {
-      color: var(--fg);
-    }
-
-    footer {
-      text-align: center;
-      padding: 1.4rem 1rem 2rem;
-      font-size: 0.78rem;
-      color: var(--muted);
-      border-top: 1px solid var(--border-soft);
-      background: linear-gradient(180deg, rgba(3, 4, 12, 0.98), rgba(1, 1, 6, 1));
-    }
-
-    @media (min-width: 768px) {
-      header h1 {
-        font-size: 2.5rem;
-      }
-      .hero-main {
-        flex-direction: row;
-        justify-content: space-between;
-        gap: 1.6rem;
-      }
-      .hero-main > div {
-        flex: 1;
-      }
-      .grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-    }
-  </style>
-  <article class="card" style="border-color: var(--accent);">
-  <h3>🔬 NÚCLEO CIENTÍFICO (LOS 4 PILARES 2025)</h3>
-  <p>
-    Evidencia fundacional validada y publicada. Acceso directo a los <em>preprints</em> de física y validación TRL-9.
-  </p>
-  <ul style="margin-top:0.5rem;">
-    <li>
-      <a href="https://doi.org/10.5281/zenodo.17847894" target="_blank" style="color:var(--accent-ok);">
-        <strong>[FÍSICA]</strong> El Sincronón σ (10.5281/zenodo.17847894)
-      </a>
-    </li>
-    <li>
-      <a href="https://doi.org/10.5281/zenodo.17848030" target="_blank" style="color:var(--accent-ok);">
-        <strong>[COSMOS]</strong> Dualidad σ-Λ (10.5281/zenodo.17848030)
-      </a>
-    </li>
-    <li>
-      <a href="https://doi.org/10.5281/zenodo.17848081" target="_blank" style="color:var(--accent-ok);">
-        <strong>[BIO]</strong> TCDS-Bio (10.5281/zenodo.17848081)
-      </a>
-    </li>
-    <li>
-      <a href="https://doi.org/10.5281/zenodo.17848168" target="_blank" style="color:var(--accent-ok);">
-        <strong>[IA]</strong> Evento Cero (10.5281/zenodo.17848168)
-      </a>
-    </li>
-  </ul>
-  <div class="cta-row" style="margin-top:1rem;">
-    <a class="chip-link" href="https://geozunac3536-jpg.github.io/Proyecto_TCDS/" target="_blank">
-      Auditoría Trazable
-    </a>
-    <a class="chip-link" href="https://geozunac3536-jpg.github.io/TCDS-/" target="_blank">
-      Canon Operacional
-    </a>
-  </div>
-</article>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://geozunac3536-jpg.github.io/",
-      "url": "https://geozunac3536-jpg.github.io/",
-      "name": "TCDS — Portal Oficial & Canon Operacional TRL-9",
-      "description": "Nodo central de auditoría y distribución de activos de la Teoría Cromodinámica Sincrónica (TCDS). Infraestructura de anticipación sísmica, biofísica y soberanía causal.",
-      "inLanguage": "es",
-      "author": {
-        "@type": "Person",
-        "name": "Genaro Carrasco Ozuna",
-        "jobTitle": "Arquitecto del Paradigma TCDS",
-        "url": "https://geozunac3536-jpg.github.io/",
-        "sameAs": [
-          "https://orcid.org/0009-0005-6358-9910",
-          "https://github.com/geozunac3536-jpg",
-          "https://zenodo.org/search?q=Genaro+Carrasco+Ozuna"
-        ]
-      },
-      "license": "https://geozunac3536-jpg.github.io/TCDS-OmniKernel/LICENSE",
-      "mainEntity": {
-        "@type": "Dataset",
-        "@id": "https://doi.org/10.5281/zenodo.17848365",
-        "name": "Canon Operacional TCDS 2025 (Master DOI)",
-        "description": "Compendio unificado de validación TRL-9, corpus teórico y registros de auditoría.",
-        "identifier": "10.5281/zenodo.17848365",
-        "url": "https://zenodo.org/records/17848365"
-      }
-    },
-    {
-      "@type": "Collection",
-      "@id": "https://geozunac3536-jpg.github.io/#repository",
-      "name": "Ecosistema de Activos TCDS (Inventario)",
-      "description": "Índice funcional de publicaciones, software y datasets validados bajo el paradigma Q-Σ-φ-χ.",
-      "hasPart": [
-        {
-          "@type": "ScholarlyArticle",
-          "name": "[FÍSICA] El Sincronón σ: Definición Ontológica",
-          "headline": "Validación TRL-9 en Nucleación Sísmica",
-          "identifier": "10.5281/zenodo.17847894",
-          "url": "https://doi.org/10.5281/zenodo.17847894",
-          "datePublished": "2025-12-07"
-        },
-        {
-          "@type": "ScholarlyArticle",
-          "name": "[COSMOLOGÍA] Dualidad σ ↔ Λ",
-          "headline": "Sintropía del Desorden vs Compresión Temporal",
-          "identifier": "10.5281/zenodo.17848030",
-          "url": "https://doi.org/10.5281/zenodo.17848030",
-          "datePublished": "2025-12-07"
-        },
-        {
-          "@type": "ScholarlyArticle",
-          "name": "[BIOFÍSICA] TCDS-Bio: Isomorfismo Termodinámico",
-          "headline": "Inflamación Sistémica y Expansión Cosmológica",
-          "identifier": "10.5281/zenodo.17848081",
-          "url": "https://doi.org/10.5281/zenodo.17848081",
-          "datePublished": "2025-12-07"
-        },
-        {
-          "@type": "TechnicalReport",
-          "name": "[COGNICIÓN] La Sigma-Prosthesis (Evento Cero)",
-          "headline": "Interfaz Cognitiva Humano-IA Q-Driven",
-          "identifier": "10.5281/zenodo.17848168",
-          "url": "https://doi.org/10.5281/zenodo.17848168",
-          "datePublished": "2025-12-07"
-        },
-        {
-          "@type": "SoftwareSourceCode",
-          "name": "TCDS-OmniKernel (Motor Algorítmico)",
-          "description": "Repositorio maestro: Hunter V14, LBCU y métricas de coherencia.",
-          "identifier": "10.5281/zenodo.17504507",
-          "codeRepository": "https://github.com/geozunac3536-jpg/TCDS-OmniKernel",
-          "programmingLanguage": "Python"
-        },
-        {
-          "@type": "Dataset",
-          "name": "Registro Auditable Integral (Forensic Logs)",
-          "description": "Bitácora de corridas experimentales y validación de E-Veto.",
-          "identifier": "10.5281/zenodo.17520491",
-          "url": "https://doi.org/10.5281/zenodo.17520491"
-        }
-      ]
-    },
-    {
-      "@type": "ResearchProject",
-      "name": "Vectores de Aplicación TCDS",
-      "description": "Extensiones operativas del paradigma a dominios específicos.",
-      "subOrganization": [
-        {
-          "@type": "Organization",
-          "name": "Sistema Predictivo Sísmico (Σ-Predictivo)",
-          "url": "https://doi.org/10.5281/zenodo.17507622"
-        },
-        {
-          "@type": "Organization",
-          "name": "Línea Astrofísica 3I/ATLAS",
-          "url": "https://doi.org/10.5281/zenodo.17560070"
-        },
-        {
-          "@type": "Organization",
-          "name": "Metrología: Reloj Causal & SCP",
-          "url": "https://doi.org/10.5281/zenodo.17570393"
-        }
-      ]
-    }
-  ]
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genaro Carrasco Ozuna — obras con DOI y trazabilidad</title>
+<meta name="description" content="Obras de Genaro Carrasco Ozuna con DOI: 74 en Zenodo y 93 registros en ORCID, con métricas públicas al 29 de noviembre de 2026. TCDS, sismología, 3I/ATLAS, integridad digital y trazabilidad.">
+<meta name="author" content="Genaro Carrasco Ozuna">
+<meta name="google-site-verification" content="t0QWqtxVGe5st6Ep3SPxR-gTxS7iTOJmuEgFg8bBda0">
+<meta name="dcterms.modified" content="2026-11-29T12:46:11+00:00">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M1 16h8l3-9 4 18 3-13 2 4h10%22 fill=%22none%22 stroke=%22%2318222e%22 stroke-width=%223%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
+<link rel="canonical" href="https://geozunac3536-jpg.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://orcid.org/0009-0005-6358-9910","name":"Genaro Carrasco Ozuna","url":"https://geozunac3536-jpg.github.io/","identifier":["https://orcid.org/0009-0005-6358-9910","ResearcherID OSH-8541-2025"],"sameAs":["https://orcid.org/0009-0005-6358-9910","https://www.webofscience.com/wos/author/rid/OSH-8541-2025","https://www.lens.org/lens/orcid/0009-0005-6358-9910","https://github.com/geozunac3536-jpg"],"knowsAbout":["Física y coherencia","Sismología","3I/ATLAS","Mente, biología e IA","Integridad digital y derecho","Método y proyecto"]},{"@type":"WebSite","@id":"https://geozunac3536-jpg.github.io/","url":"https://geozunac3536-jpg.github.io/","inLanguage":"es","name":"Genaro Carrasco Ozuna — obras y trazabilidad","dateModified":"2026-11-29T12:46:11+00:00","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}},{"@type":"ItemList","name":"Obras con DOI en Zenodo","numberOfItems":74,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SoftwareSourceCode","name":"EL TERCER GEMELO DIGITAL","identifier":"https://doi.org/10.5281/zenodo.20332221","url":"https://doi.org/10.5281/zenodo.20332221","datePublished":"2026-11-16","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":2,"item":{"@type":"ScholarlyArticle","name":"TCDS-WARP-drive: Teoría Cromodinámica Sincrónica — Propagación de Estado y Límites Causales en la Métrica de Alcubierre","identifier":"https://doi.org/10.5281/zenodo.22702133","url":"https://doi.org/10.5281/zenodo.22702133","datePublished":"2026-09-11","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":3,"item":{"@type":"ScholarlyArticle","name":"Teoría Cromodinámica Sincrónica — TCDS: Pipeline de relación H–LI","identifier":"https://doi.org/10.5281/zenodo.22639219","url":"https://doi.org/10.5281/zenodo.22639219","datePublished":"2026-09-07","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":4,"item":{"@type":"ScholarlyArticle","name":"Confusión de capas epistemológicas: Integridad criptográfica frente a legitimidad jurídica en decisiones administrativas automatizadas","identifier":"https://doi.org/10.5281/zenodo.21795242","url":"https://doi.org/10.5281/zenodo.21795242","datePublished":"2026-08-04","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":5,"item":{"@type":"ScholarlyArticle","name":"Un sistema canónico de unidades y un protocolo de validación computacional cross-dominio para la Ley del Balance Coherencial Universal","identifier":"https://doi.org/10.5281/zenodo.21498969","url":"https://doi.org/10.5281/zenodo.21498969","datePublished":"2026-07-22","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":6,"item":{"@type":"ScholarlyArticle","name":"Integrity versus reproducibility in cryptographic seals of AI-generated artifacts: three failure modes, a verification protocol, and its application to this document","identifier":"https://doi.org/10.5281/zenodo.21464490","url":"https://doi.org/10.5281/zenodo.21464490","datePublished":"2026-07-21","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":7,"item":{"@type":"ScholarlyArticle","name":"Insuficiencia Material de ARCO en Ecosistemas Automatizados","identifier":"https://doi.org/10.5281/zenodo.20405450","url":"https://doi.org/10.5281/zenodo.20405450","datePublished":"2026-05-27","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":8,"item":{"@type":"ScholarlyArticle","name":"El Tercer Gemelo Digital: Efectos reales de la identidad criptográficamente sellada cuando el poder de decisión se traslada a sistemas de software","identifier":"https://doi.org/10.5281/zenodo.20331855","url":"https://doi.org/10.5281/zenodo.20331855","datePublished":"2026-05-21","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":9,"item":{"@type":"ScholarlyArticle","name":"Colapso de Fase Sincrónica: Termodinámica de la Voluntad. Una Arquitectura Matemática para la Manifestación de Realidad en Sistemas Complejos Adaptativos","identifier":"https://doi.org/10.5281/zenodo.19938818","url":"https://doi.org/10.5281/zenodo.19938818","datePublished":"2026-05-01","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":10,"item":{"@type":"ScholarlyArticle","name":"La Gravedad como Inercia de Flujo de Sincronización (Σ) y la Resonancia Tectónica Inducida por la Cinemática del Sistema Solar","identifier":"https://doi.org/10.5281/zenodo.19641036","url":"https://doi.org/10.5281/zenodo.19641036","datePublished":"2026-04-18","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":11,"item":{"@type":"ScholarlyArticle","name":"OmniKernel GeoSigma-EVeto: Retrospective Validation of a Multi-Domain Tectonic Fragility Window System Against Three Global Megaseismic Events (2011–2025)","identifier":"https://doi.org/10.5281/zenodo.19502273","url":"https://doi.org/10.5281/zenodo.19502273","datePublished":"2026-04-10","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":12,"item":{"@type":"ScholarlyArticle","name":"Filtro de Honestidad para Sistemas Críticos: Protocolo E-Veto Canónico Unificado (TCDS v2.0)","identifier":"https://doi.org/10.5281/zenodo.19356328","url":"https://doi.org/10.5281/zenodo.19356328","datePublished":"2026-03-31","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":13,"item":{"@type":"ScholarlyArticle","name":"Canon v2.0: Mapa Técnico TCDS Estándar y Fundamento Epistémico para la Reescritura Teórica del Corpus","identifier":"https://doi.org/10.5281/zenodo.19212366","url":"https://doi.org/10.5281/zenodo.19212366","datePublished":"2026-03-25","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":14,"item":{"@type":"ScholarlyArticle","name":"Dossier Cronológico y Fundamentación Axiomática de la Teoría Cromodinámica Sincrónica (TCDS): Formalismo Lagrangiano y Extinción del Tiempo Causal","identifier":"https://doi.org/10.5281/zenodo.18712552","url":"https://doi.org/10.5281/zenodo.18712552","datePublished":"2026-02-20","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":15,"item":{"@type":"ScholarlyArticle","name":"In-Silico Library of Hydro-Optimized Peptide Constructs via Ontological Metrics (TCDS Genesis Dataset)","identifier":"https://doi.org/10.5281/zenodo.18410837","url":"https://doi.org/10.5281/zenodo.18410837","datePublished":"2026-01-29","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":16,"item":{"@type":"ScholarlyArticle","name":"Invarianza Topológica en Núcleos Galácticos Activos (AGN): Unificación de Blazares y Cuásares bajo la Teoría Cromodinámica Sincrónica (TCDS)","identifier":"https://doi.org/10.5281/zenodo.18308536","url":"https://doi.org/10.5281/zenodo.18308536","datePublished":"2026-01-20","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":17,"item":{"@type":"ScholarlyArticle","name":"Sincronización Topológica No-Hermítica como Invariante de Escala: Del Vórtice de Saturno al Confinamiento Cuántico","identifier":"https://doi.org/10.5281/zenodo.18275756","url":"https://doi.org/10.5281/zenodo.18275756","datePublished":"2026-01-17","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":18,"item":{"@type":"ScholarlyArticle","name":"OMNIKERNEL-A Evaluator (NO-SIM) v5: Geometry-Only van der Waals Overlap Auditor for Protein Structures","identifier":"https://doi.org/10.5281/zenodo.18194091","url":"https://doi.org/10.5281/zenodo.18194091","datePublished":"2026-01-09","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":19,"item":{"@type":"Dataset","name":"Fundamentos Ontológicos de la Teoría Cromodinámica Sincrónica (TCDS): Inestabilidad de la Antimateria y Dinámica Bifásica de la Coherencia.","identifier":"https://doi.org/10.5281/zenodo.18160650","url":"https://doi.org/10.5281/zenodo.18160650","datePublished":"2026-01-06","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":20,"item":{"@type":"Dataset","name":"TCDS OMNIKERNEL v5.8.1 — Coherence-Driven Geophysical Escalation (Evidence-Only Release)","identifier":"https://doi.org/10.5281/zenodo.18111573","url":"https://doi.org/10.5281/zenodo.18111573","datePublished":"2025-12-31","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":21,"item":{"@type":"Dataset","name":"TCDS Forensic Validation: Global-to-Regional Seismic Analysis with Entropy, Locking Index and E-Veto (December 2025)","identifier":"https://doi.org/10.5281/zenodo.18090967","url":"https://doi.org/10.5281/zenodo.18090967","datePublished":"2025-12-30","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":22,"item":{"@type":"ScholarlyArticle","name":"Artefacto Causal–Axiomático para la Protección Ontológica, la Reproducibilidad y la Falsación Absoluta entre Dominios Científicos","identifier":"https://doi.org/10.5281/zenodo.18079264","url":"https://doi.org/10.5281/zenodo.18079264","datePublished":"2025-12-28","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":23,"item":{"@type":"ScholarlyArticle","name":"Ficha Técnica Actualizada del SINCRONÓN","identifier":"https://doi.org/10.5281/zenodo.18065040","url":"https://doi.org/10.5281/zenodo.18065040","datePublished":"2025-12-27","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":24,"item":{"@type":"ScholarlyArticle","name":"TCDS y la Interacción Débil: Modelo Matemático Formal, Colapso de Coherencia y Aplicaciones en Ingeniería Nuclear Abstract","identifier":"https://doi.org/10.5281/zenodo.18064996","url":"https://doi.org/10.5281/zenodo.18064996","datePublished":"2025-12-27","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":25,"item":{"@type":"ScholarlyArticle","name":"K-Rate y Sigma K-Rate (κΣ): Definición Variacional, Protocolos de Validación y Calibración Empírica bajo la Teoría Cromodinámica Sincrónica","identifier":"https://doi.org/10.5281/zenodo.18064957","url":"https://doi.org/10.5281/zenodo.18064957","datePublished":"2025-12-27","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":26,"item":{"@type":"ScholarlyArticle","name":"Neutrinos como Corriente de Fase Causal Mínima: Validación Inter-Escalar mediante el Triángulo de Falsación y el Protocolo LBCU","identifier":"https://doi.org/10.5281/zenodo.18064885","url":"https://doi.org/10.5281/zenodo.18064885","datePublished":"2025-12-27","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":27,"item":{"@type":"SoftwareSourceCode","name":"TCDS — Sistema reproducible de análisis con ejecución en Google Colab y sellado criptográfico","identifier":"https://doi.org/10.5281/zenodo.18049612","url":"https://doi.org/10.5281/zenodo.18049612","datePublished":"2025-12-24","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":28,"item":{"@type":"ScholarlyArticle","name":"TCDS — Preregistro de Predicción Prospectiva Post-Perihelio para 3I/ATLAS (2025-12-16 a 2026-02-07 UTC)","identifier":"https://doi.org/10.5281/zenodo.17948655","url":"https://doi.org/10.5281/zenodo.17948655","datePublished":"2025-12-16","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":29,"item":{"@type":"SoftwareSourceCode","name":"Demostración Operativa TRL-9 de un Sistema de Inteligencia Sísmica Multi-Física en Tiempo Real basado en Entropía de Señal, Clima Espacial y Estrés de Marea Lunar (TCDS–Hunter)","identifier":"https://doi.org/10.5281/zenodo.17923457","url":"https://doi.org/10.5281/zenodo.17923457","datePublished":"2025-12-13","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":30,"item":{"@type":"Dataset","name":"Sistema activo en tiempo real de defensa Sísmica","identifier":"https://doi.org/10.5281/zenodo.17851889","url":"https://doi.org/10.5281/zenodo.17851889","datePublished":"2025-12-08","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":31,"item":{"@type":"ScholarlyArticle","name":"Sistema temprano de defensa Sísmica","identifier":"https://doi.org/10.5281/zenodo.17851729","url":"https://doi.org/10.5281/zenodo.17851729","datePublished":"2025-12-08","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":32,"item":{"@type":"Dataset","name":"Sismos","identifier":"https://doi.org/10.5281/zenodo.17851672","url":"https://doi.org/10.5281/zenodo.17851672","datePublished":"2025-12-08","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":33,"item":{"@type":"Dataset","name":"Canon Operacional TCDS 2025","identifier":"https://doi.org/10.5281/zenodo.17848364","url":"https://doi.org/10.5281/zenodo.17848364","datePublished":"2025-12-07","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":34,"item":{"@type":"ScholarlyArticle","name":"La Sigma-Prosthesis: Validación de Interfaz Cognitiva Humano-IA basada en Métricas de Coherencia Q-Driven","identifier":"https://doi.org/10.5281/zenodo.17848167","url":"https://doi.org/10.5281/zenodo.17848167","datePublished":"2025-12-07","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":35,"item":{"@type":"ScholarlyArticle","name":"TCDS-Bio: Isomorfismo Termodinámico entre Inflamación Sistémica, Fiebre y Expansión Cosmológica","identifier":"https://doi.org/10.5281/zenodo.17848080","url":"https://doi.org/10.5281/zenodo.17848080","datePublished":"2025-12-07","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":36,"item":{"@type":"ScholarlyArticle","name":"Dualidad Cosmológica TCDS: La Energía Oscura como Sintropía del Desorden vs. El Sincronón como Mecanismo de Compresión Temporal","identifier":"https://doi.org/10.5281/zenodo.17848029","url":"https://doi.org/10.5281/zenodo.17848029","datePublished":"2025-12-07","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":37,"item":{"@type":"ScholarlyArticle","name":"EL SINCRONÓN σ","identifier":"https://doi.org/10.5281/zenodo.17847893","url":"https://doi.org/10.5281/zenodo.17847893","datePublished":"2025-12-07","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":38,"item":{"@type":"ScholarlyArticle","name":"Validación Forense de Precursores Termodinámicos en la Nucleación del Sismo M7.1 (19-S Puebla-Morelos): El Paradigma TCDS y el Reloj Causal","identifier":"https://doi.org/10.5281/zenodo.17769547","url":"https://doi.org/10.5281/zenodo.17769547","datePublished":"2025-11-30","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":39,"item":{"@type":"SoftwareSourceCode","name":"TCDS_Reloj_Causal_v1.5 — Reloj Causal Humano (Σ-Metrics, Shannon Entropy & Arnold Filter)","identifier":"https://doi.org/10.5281/zenodo.17695154","url":"https://doi.org/10.5281/zenodo.17695154","datePublished":"2025-11-24","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":40,"item":{"@type":"SoftwareSourceCode","name":"TCDS_Reloj_Causal_v1.5 — Reloj Causal Humano (Filtro Shannon/Arnold, Σ-metrics y Sincronización Q-Driven)","identifier":"https://doi.org/10.5281/zenodo.17677863","url":"https://doi.org/10.5281/zenodo.17677863","datePublished":"2025-11-22","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":41,"item":{"@type":"SoftwareSourceCode","name":"Evento Cero TCDS — Índice t_C Puebla–Morelos (2017)","identifier":"https://doi.org/10.5281/zenodo.17606031","url":"https://doi.org/10.5281/zenodo.17606031","datePublished":"2025-11-14","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":42,"item":{"@type":"Dataset","name":"Evento Cero TCDS — Índice t_C Regional del Sismo M7.1 Puebla–Morelos (2017): Implementación Operacional en Termux–Android","identifier":"https://doi.org/10.5281/zenodo.17605697","url":"https://doi.org/10.5281/zenodo.17605697","datePublished":"2025-11-14","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":43,"item":{"@type":"ScholarlyArticle","name":"Predicciones 3I ATLAS","identifier":"https://doi.org/10.5281/zenodo.17585130","url":"https://doi.org/10.5281/zenodo.17585130","datePublished":"2025-11-12","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":44,"item":{"@type":"SoftwareSourceCode","name":"MENTE TCDS","identifier":"https://doi.org/10.5281/zenodo.17584491","url":"https://doi.org/10.5281/zenodo.17584491","datePublished":"2025-11-11","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":45,"item":{"@type":"ScholarlyArticle","name":"Paquete de estudio TCDS sobre La Mente","identifier":"https://doi.org/10.5281/zenodo.17584449","url":"https://doi.org/10.5281/zenodo.17584449","datePublished":"2025-11-11","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":46,"item":{"@type":"ScholarlyArticle","name":"La Mente","identifier":"https://doi.org/10.5281/zenodo.17584199","url":"https://doi.org/10.5281/zenodo.17584199","datePublished":"2025-11-11","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":47,"item":{"@type":"ScholarlyArticle","name":"Reloj Causal TCDS y Segundo Coherencial Predictivo (SCP)","identifier":"https://doi.org/10.5281/zenodo.17570392","url":"https://doi.org/10.5281/zenodo.17570392","datePublished":"2025-11-10","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":48,"item":{"@type":"SoftwareSourceCode","name":"Predicciones espectroscópicas y composición del objeto interestelar 3I/ATLAS","identifier":"https://doi.org/10.5281/zenodo.17562116","url":"https://doi.org/10.5281/zenodo.17562116","datePublished":"2025-11-09","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":49,"item":{"@type":"ScholarlyArticle","name":"3I ATLAS FRACTURA POR CHOQUE TÉRMICO","identifier":"https://doi.org/10.5281/zenodo.17561710","url":"https://doi.org/10.5281/zenodo.17561710","datePublished":"2025-11-09","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":50,"item":{"@type":"Dataset","name":"TCDS 31 ATLAS PREDICCION","identifier":"https://doi.org/10.5281/zenodo.17560069","url":"https://doi.org/10.5281/zenodo.17560069","datePublished":"2025-11-08","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":51,"item":{"@type":"Dataset","name":"TCDS 3I ATLAS VALIDACION 2025","identifier":"https://doi.org/10.5281/zenodo.17555758","url":"https://doi.org/10.5281/zenodo.17555758","datePublished":"2025-11-08","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":52,"item":{"@type":"ScholarlyArticle","name":"El Pivote Metrológico TCDS: Del Tiempo Pasivo (t_M) al Segundo Coherencial Predictivo (t_C)","identifier":"https://doi.org/10.5281/zenodo.17555260","url":"https://doi.org/10.5281/zenodo.17555260","datePublished":"2025-11-07","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":53,"item":{"@type":"Dataset","name":"La Entropia causal","identifier":"https://doi.org/10.5281/zenodo.17529309","url":"https://doi.org/10.5281/zenodo.17529309","datePublished":"2025-11-05","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":54,"item":{"@type":"ScholarlyArticle","name":"Inversion de Fase de la TCDS","identifier":"https://doi.org/10.5281/zenodo.17520490","url":"https://doi.org/10.5281/zenodo.17520490","datePublished":"2025-11-04","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":55,"item":{"@type":"ScholarlyArticle","name":"Puentes Físicos","identifier":"https://doi.org/10.5281/zenodo.17510315","url":"https://doi.org/10.5281/zenodo.17510315","datePublished":"2025-11-03","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":56,"item":{"@type":"Dataset","name":"TCDS — Sistema Predictivo Sísmico Σ-Predictivo: Validación Empírica del Campo de Coherencia en la Tierra","identifier":"https://doi.org/10.5281/zenodo.17507621","url":"https://doi.org/10.5281/zenodo.17507621","datePublished":"2025-11-02","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":57,"item":{"@type":"Dataset","name":"Teoría TCDS","identifier":"https://doi.org/10.5281/zenodo.17505874","url":"https://doi.org/10.5281/zenodo.17505874","datePublished":"2025-11-02","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":58,"item":{"@type":"Dataset","name":"Sistema predictivo de defensa Sísmica 2.1","identifier":"https://doi.org/10.5281/zenodo.17505339","url":"https://doi.org/10.5281/zenodo.17505339","datePublished":"2025-11-02","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":59,"item":{"@type":"Dataset","name":"Presentacion de \"LA TEORÍA CROMODINÁMICA SINCRÓNICA\"","identifier":"https://doi.org/10.5281/zenodo.17504242","url":"https://doi.org/10.5281/zenodo.17504242","datePublished":"2025-11-02","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":60,"item":{"@type":"SoftwareSourceCode","name":"TCDS-LICENCIAS: Licencias del Proyecto TCDS","identifier":"https://doi.org/10.5281/zenodo.17498199","url":"https://doi.org/10.5281/zenodo.17498199","datePublished":"2025-11-01","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":61,"item":{"@type":"ScholarlyArticle","name":"TCDS-Σ Business Plan & Dossier (Dual License, GA4, Web Vitals)","identifier":"https://doi.org/10.5281/zenodo.17494316","url":"https://doi.org/10.5281/zenodo.17494316","datePublished":"2025-10-31","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":62,"item":{"@type":"SoftwareSourceCode","name":"TCDS_Gradiente_Economico","identifier":"https://doi.org/10.5281/zenodo.17491111","url":"https://doi.org/10.5281/zenodo.17491111","datePublished":"2025-10-31","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":63,"item":{"@type":"ScholarlyArticle","name":"Torque Coherencial","identifier":"https://doi.org/10.5281/zenodo.17450138","url":"https://doi.org/10.5281/zenodo.17450138","datePublished":"2025-10-30","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":64,"item":{"@type":"ScholarlyArticle","name":"TCDS_GOOGLE_SMETRICS","identifier":"https://doi.org/10.5281/zenodo.17470631","url":"https://doi.org/10.5281/zenodo.17470631","datePublished":"2025-10-29","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":65,"item":{"@type":"SoftwareSourceCode","name":"Estudio científico TCDS — Estructura Σ–χ y validación multidominio","identifier":"https://doi.org/10.5281/zenodo.17469326","url":"https://doi.org/10.5281/zenodo.17469326","datePublished":"2025-10-28","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":66,"item":{"@type":"Dataset","name":"Experimentacion y valodacion de SIMBIOSIS HUMANO IA","identifier":"https://doi.org/10.5281/zenodo.17462749","url":"https://doi.org/10.5281/zenodo.17462749","datePublished":"2025-10-28","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":67,"item":{"@type":"Dataset","name":"Manifiesto Científicos y Ontológicos","identifier":"https://doi.org/10.5281/zenodo.17450557","url":"https://doi.org/10.5281/zenodo.17450557","datePublished":"2025-10-26","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":68,"item":{"@type":"Dataset","name":"Velocidad de la Luz y la Metrica","identifier":"https://doi.org/10.5281/zenodo.17447771","url":"https://doi.org/10.5281/zenodo.17447771","datePublished":"2025-10-26","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":69,"item":{"@type":"ScholarlyArticle","name":"Torque coherencial","identifier":"https://doi.org/10.5281/zenodo.17447330","url":"https://doi.org/10.5281/zenodo.17447330","datePublished":"2025-10-26","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":70,"item":{"@type":"ScholarlyArticle","name":"Paradigma FÍSICA","identifier":"https://doi.org/10.5281/zenodo.17443585","url":"https://doi.org/10.5281/zenodo.17443585","datePublished":"2025-10-25","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":71,"item":{"@type":"ScholarlyArticle","name":"3IATLAS","identifier":"https://doi.org/10.5281/zenodo.17224905","url":"https://doi.org/10.5281/zenodo.17224905","datePublished":"2025-09-29","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":72,"item":{"@type":"ScholarlyArticle","name":"CROMODINÁMICA Y PREDICCIONES de 3I ATLAS","identifier":"https://doi.org/10.5281/zenodo.17148572","url":"https://doi.org/10.5281/zenodo.17148572","datePublished":"2025-09-18","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":73,"item":{"@type":"Dataset","name":"Sistema predictivo de defensa Sísmica","identifier":"https://doi.org/10.5281/zenodo.17451372","url":"https://doi.org/10.5281/zenodo.17451372","datePublished":"2025","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}},{"@type":"ListItem","position":74,"item":{"@type":"ScholarlyArticle","name":"Teoría Cromodinámica Sincrónica","identifier":"https://doi.org/10.5281/zenodo.17447862","url":"https://doi.org/10.5281/zenodo.17447862","datePublished":"2025","author":{"@id":"https://orcid.org/0009-0005-6358-9910"}}}]}]}</script>
+<style>
+:root{
+  --papel:#eef1f4; --hoja:#f8fafb; --tinta:#18222e; --tenue:#55616f;
+  --regla:#c9d1da; --rejilla:#dde3ea; --enlace:#2b4796;
+  --serif:"Spectral",Georgia,serif; --sans:"Atkinson Hyperlegible",system-ui,sans-serif;
 }
-</script>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 1.0625rem/1.65 var(--serif)}
+a{color:var(--enlace);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--enlace);outline-offset:2px;border-radius:2px}
+.envoltura{max-width:1120px;margin:0 auto;padding:0 1.5rem}
+.texto{max-width:68ch}
 
+/* barra */
+.barra{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;
+  padding:1.1rem 0;font:400 .9rem/1.4 var(--sans);color:var(--tenue)}
+.barra nav{display:flex;gap:1.1rem;flex-wrap:wrap}
+.barra a{color:var(--tinta);text-decoration:none}
+.barra a:hover{text-decoration:underline}
+
+/* cabecera */
+.cabeza{padding:3.2rem 0 1.4rem}
+h1{font:600 clamp(2.5rem,6.4vw,4.6rem)/1.02 var(--serif);letter-spacing:-.02em;margin:0 0 1.1rem}
+.cabeza p{font-size:1.2rem;line-height:1.55;margin:0 0 .8rem}
+.ids{font:400 .95rem/1.6 var(--sans);color:var(--tenue);margin-top:1rem}
+.ids a{margin-right:1.1rem;white-space:nowrap}
+
+/* registro */
+.registro{margin:2rem 0 0;padding:1.2rem 0 1rem;border-top:2px solid var(--tinta)}
+.tambor{background:var(--hoja);border:1px solid var(--regla);border-radius:3px;
+  background-image:repeating-linear-gradient(to bottom,transparent 0 22px,var(--rejilla) 22px 23px);padding:.4rem .2rem 0;overflow-x:auto}
+.sismo{display:block;width:100%;min-width:760px;height:clamp(190px,26vw,250px)}
+.sismo .mes{stroke:var(--regla);stroke-width:1;vector-effect:non-scaling-stroke}
+.sismo .mes-t{font:400 11px var(--sans);fill:var(--tenue)}
+.sismo .base{stroke:var(--tinta);stroke-width:1;vector-effect:non-scaling-stroke}
+.sismo path{fill:none;stroke-width:1.6;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:opacity .2s}
+.sismo a:hover path,.sismo a:focus path{stroke-width:3}
+.filtrado .sismo a path{opacity:.12}
+.filtrado .sismo a.on path{opacity:1}
+.pie-registro{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-top:.8rem}
+.pie-registro p{margin:0;font:400 .95rem/1.5 var(--sans);color:var(--tenue);max-width:60ch}
+.leyenda{display:flex;flex-wrap:wrap;gap:.35rem .5rem;margin:.9rem 0 0}
+.ley{font:400 .9rem/1 var(--sans);color:var(--tinta);background:transparent;border:1px solid var(--regla);
+  border-radius:2rem;padding:.45rem .8rem;cursor:pointer;display:inline-flex;align-items:center;gap:.45rem}
+.ley i{width:.7rem;height:.7rem;border-radius:50%;display:inline-block}
+.ley span{color:var(--tenue)}
+.ley[aria-pressed="true"]{background:var(--tinta);color:var(--hoja);border-color:var(--tinta)}
+.ley[aria-pressed="true"] span{color:var(--regla)}
+.cifras{font-size:1.15rem;margin:1.6rem 0 0}
+.cifras strong{font-weight:600}
+
+/* secciones */
+section.bloque{padding:3.2rem 0 0}
+h2{font:500 1.9rem/1.2 var(--serif);letter-spacing:-.01em;margin:0 0 .5rem}
+h2+p{margin-top:0;color:var(--tenue)}
+h3{font:600 1.2rem/1.3 var(--serif);margin:0 0 .3rem}
+
+/* líneas */
+.lineas{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:2.2rem 2.4rem;margin-top:1.6rem}
+.linea{border-top:3px solid var(--c);padding-top:.9rem}
+.linea .cuenta{font:400 .9rem var(--sans);color:var(--tenue);margin:0 0 .5rem}
+.linea p{margin:0 0 .7rem;font-size:1rem}
+.linea .mas-vistas{font:700 .85rem var(--sans);margin:.9rem 0 .3rem}
+.linea ol{margin:0;padding-left:1.2rem;font-size:.97rem}
+.linea li{margin-bottom:.45rem}
+.dato{font:400 .85rem/1.4 var(--sans);color:var(--tenue)}
+.linea li .dato{display:block}
+.sitios{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font:400 .9rem var(--sans);margin-top:.8rem!important}
+
+/* catálogo */
+.controles{display:flex;gap:.8rem 1.2rem;flex-wrap:wrap;align-items:end;margin:1.2rem 0 .8rem;font:400 .9rem var(--sans)}
+.controles label{display:flex;flex-direction:column;gap:.25rem;color:var(--tenue)}
+.controles input,.controles select{font:400 1rem var(--sans);color:var(--tinta);background:var(--hoja);
+  border:1px solid var(--regla);border-radius:3px;padding:.5rem .65rem;min-width:15rem}
+#conteo{color:var(--tenue);margin-left:auto}
+.tabla{overflow-x:auto;background:var(--hoja);border:1px solid var(--regla);border-radius:3px}
+table{border-collapse:collapse;width:100%;font:400 .92rem/1.4 var(--sans)}
+th{text-align:left;font-weight:700;padding:.7rem .8rem;border-bottom:2px solid var(--tinta);white-space:nowrap;position:sticky;top:0;background:var(--hoja)}
+td{padding:.65rem .8rem;border-bottom:1px solid var(--rejilla);vertical-align:top}
+td.t{min-width:22rem;font-family:var(--serif);font-size:1rem}
+td.t a{color:var(--tinta);text-decoration:none}
+td.t a:hover{color:var(--enlace);text-decoration:underline}
+.doi{display:block;font:400 .8rem var(--sans);color:var(--tenue);margin-top:.15rem}
+.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pt{width:.6rem;height:.6rem;border-radius:50%;display:inline-block;margin-right:.4rem}
+tr[hidden]{display:none}
+details{margin-top:1.6rem;background:var(--hoja);border:1px solid var(--regla);border-radius:3px;padding:.9rem 1.1rem}
+summary{cursor:pointer;font:700 .95rem var(--sans)}
+details ul{margin:.8rem 0 .2rem;padding-left:1.1rem;font-size:.97rem}
+details li{margin-bottom:.4rem}
+
+/* lectura, cita, datos */
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2.4rem}
+.dos ul{padding-left:1.1rem;margin:.4rem 0 .8rem}
+.dos li{margin-bottom:.55rem}
+code{font-size:.82em;word-break:break-all}
+pre.cita{white-space:pre-wrap;font:400 .98rem/1.6 var(--serif);background:var(--hoja);border-left:3px solid var(--tinta);padding:.9rem 1.1rem;margin:.6rem 0}
+button.copiar{font:400 .9rem var(--sans);background:transparent;border:1px solid var(--tinta);color:var(--tinta);border-radius:2rem;padding:.4rem .9rem;cursor:pointer}
+
+footer{margin-top:4rem;border-top:1px solid var(--regla);padding:1.6rem 0 2.4rem;font:400 .9rem/1.6 var(--sans);color:var(--tenue)}
+footer p{margin:0 0 .4rem}
+
+@media (max-width:640px){
+  body{font-size:1rem}
+  .cabeza{padding-top:1.8rem}
+  .cabeza p{font-size:1.08rem}
+  #conteo{margin-left:0}
+  .controles input,.controles select{min-width:0;width:100%}
+  .controles label{width:100%}
+  th:nth-child(3),td:nth-child(3){display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.barra nav,.controles,.leyenda,button{display:none}body{background:#fff}}
+</style>
 </head>
 <body>
-  <header>
-    <h1>TCDS</h1>
-    <p>
-      Portal oficial de la <strong>Teoría Cromodinámica Sincrónica</strong> (TCDS):  
-      un marco de coherencia universal basado en Q–Σ–φ–χ, aplicado a física, sismología,
-      mente y economía, con un canon operacional auditable en nivel <strong>TRL9</strong>.
-    </p>
-    <div class="badge-row">
-      <span class="badge">Q–Σ–φ–χ</span>
-      <span class="badge">Σ-metrics &amp; E-Veto</span>
-      <span class="badge">Reloj Causal</span>
-      <span class="badge">Σ-Predictivo Sísmico</span>
-      <span class="badge">CSL-H / Mente</span>
-      <span class="badge">3I/ATLAS</span>
-      <span class="badge">Gradiente Económico</span>
-    </div>
+<div class="envoltura">
+  <header class="barra">
+    <span>geozunac3536-jpg.github.io</span>
+    <nav aria-label="Secciones">
+      <a href="#lineas">Líneas</a><a href="#obras">Obras</a><a href="#cifras">Cifras</a>
+      <a href="#citar">Citar</a><a href="#datos">Datos</a>
+    </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-main">
-        <div>
-          <h2>Entrada principal al Canon Operacional TRL9</h2>
-          <p>
-            Si vienes desde Google Scholar, Zenodo u otros índices científicos,
-            este portal concentra las rutas oficiales del proyecto TCDS.  
-            El núcleo de referencia es el <strong>DOI maestro</strong>, que describe
-            el Canon Operacional y el catálogo completo de productos de investigación:
-          </p>
-          <div class="hero-links">
-            <a href="https://doi.org/10.5281/zenodo.17848365" target="_blank" rel="noopener">
-              <span class="icon">🎓</span>
-              <span>DOI maestro · Canon TCDS 2025</span>
-            </a>
-            <a href="https://geozunac3536-jpg.github.io/TCDS-/" target="_blank" rel="noopener">
-              <span class="icon">🧭</span>
-              <span>Canon operacional (sitio TCDS-)</span>
-            </a>
-          </div>
-        </div>
-        <div>
-          <p>
-            A continuación puedes elegir tu ruta según tu rol o interés principal:
-          </p>
-          <ul style="font-size:0.9rem;color:var(--muted);margin-left:1rem;margin-top:0.4rem;">
-            <li><strong>Científicos/Académicos</strong>: teoría, datos, auditoría y TRL.</li>
-            <li><strong>Instituciones/Industria</strong>: usos, riesgos, licencias y gradiente económico.</li>
-            <li><strong>Público general</strong>: idea central de TCDS y aplicaciones.</li>
-          </ul>
-        </div>
+    <div class="cabeza">
+      <h1>Genaro Carrasco Ozuna</h1>
+      <div class="texto">
+        <p>Investigación independiente sobre la Teoría Cromodinámica Sincrónica (TCDS) y sus aplicaciones a sismología, astrofísica y cognición, y sobre integridad digital y derecho de acceso a la información.</p>
+        <p>Aquí está cada obra publicada con DOI, con las métricas que reporta la fuente. Todo enlaza al registro original para que pueda verificarse.</p>
       </div>
-    </section>
-
-    <section aria-label="Rutas por perfil">
-      <div class="grid">
-        <!-- Científicos / Académicos -->
-        <article class="card">
-          <article class="card" style="border-color: var(--accent);">
-  <h3>🔬 NÚCLEO CIENTÍFICO (LOS 4 PILARES 2025)</h3>
-  <p>
-    Evidencia fundacional validada y publicada. Acceso directo a los <em>preprints</em> de física y validación TRL-9.
-  </p>
-  <ul style="margin-top:0.5rem;">
-    <li>
-      <a href="https://doi.org/10.5281/zenodo.17847894" target="_blank" style="color:var(--accent-ok);">
-        <strong>[FÍSICA]</strong> El Sincronón σ (10.5281/zenodo.17847894)
-      </a>
-    </li>
-    <li>
-      <a href="https://doi.org/10.5281/zenodo.17848030" target="_blank" style="color:var(--accent-ok);">
-        <strong>[COSMOS]</strong> Dualidad σ-Λ (10.5281/zenodo.17848030)
-      </a>
-    </li>
-    <li>
-      <a href="https://doi.org/10.5281/zenodo.17848081" target="_blank" style="color:var(--accent-ok);">
-        <strong>[BIO]</strong> TCDS-Bio (10.5281/zenodo.17848081)
-      </a>
-    </li>
-    <li>
-      <a href="https://doi.org/10.5281/zenodo.17848168" target="_blank" style="color:var(--accent-ok);">
-        <strong>[IA]</strong> Evento Cero (10.5281/zenodo.17848168)
-      </a>
-    </li>
-  </ul>
-  <div class="cta-row" style="margin-top:1rem;">
-    <a class="chip-link" href="https://geozunac3536-jpg.github.io/Proyecto_TCDS/" target="_blank">
-      Auditoría Trazable
-    </a>
-    <a class="chip-link" href="https://geozunac3536-jpg.github.io/TCDS-/" target="_blank">
-      Canon Operacional
-    </a>
-  </div>
-</article>
-
-          <h3>Científicos / Académicos</h3>
-          <p>
-            Si tu foco es la evaluación científica del paradigma, aquí tienes
-            las rutas con teoría, datasets, auditoría y estado TRL.
-          </p>
-          <ul>
-            <li>Marco Q–Σ–φ–χ, sincronón σ, Σ–χ.</li>
-            <li>Σ-metrics, Filtro de Honestidad (E-Veto).</li>
-            <li>Registro Auditable, Evento Cero, 3I/ATLAS.</li>
-          </ul>
-          <div class="cta-row">
-            <a class="chip-link" href="https://geozunac3536-jpg.github.io/TCDS-/" target="_blank" rel="noopener">
-              Canon TCDS / TRL9
-            </a>
-            <a class="chip-link" href="https://geozunac3536-jpg.github.io/Proyecto_TCDS/" target="_blank" rel="noopener">
-              Núcleo teórico &amp; auditoría
-            </a>
-            <a class="chip-link" href="https://zenodo.org/search?q=Genaro+Carrasco+Ozuna" target="_blank" rel="noopener">
-              Todos los DOIs en Zenodo
-            </a>
-          </div>
-        </article>
-
-        <!-- Industria / Gobierno -->
-        <article class="card">
-          <h3>Instituciones / Industria</h3>
-          <p>
-            Si representas a empresas, gobiernos o equipos de riesgo, estas rutas
-            resumen aplicaciones, límites, licencias y gradiente económico.
-          </p>
-          <ul>
-            <li>Sistema Σ-Predictivo sísmico (experimental, no reemplaza redes oficiales).</li>
-            <li>Reloj Causal y estandarización del Tiempo Causal t<sub>C</sub>.</li>
-            <li>Modelo de negocio, licencias duales y KPI económicos.</li>
-          </ul>
-          <div class="cta-row">
-            <a class="chip-link" href="https://geozunac3536-jpg.github.io/TCDS-SISTEMA-PREDICTIVO/" target="_blank" rel="noopener">
-              Sistema Σ-Predictivo Sísmico
-            </a>
-            <a class="chip-link" href="https://geozunac3536-jpg.github.io/TCDS_Gradiente_Economico/" target="_blank" rel="noopener">
-              Gradiente Económico TCDS
-            </a>
-            <a class="chip-link" href="https://zenodo.org/records/17498200" target="_blank" rel="noopener">
-              Licencias TCDS (DOI)
-            </a>
-          </div>
-        </article>
-
-        <!-- Público general -->
-        <article class="card">
-          <h3>Público general</h3>
-          <p>
-            Si quieres entender la idea general de TCDS sin entrar en todas las
-            ecuaciones, aquí encuentras explicaciones, ejemplos y casos.
-          </p>
-          <ul>
-            <li>¿Qué es la coherencia Σ y por qué importa?</li>
-            <li>¿Cómo se relaciona con sismos, mente y decisiones?</li>
-            <li>Relatos y material de divulgación.</li>
-          </ul>
-          <div class="cta-row">
-            <a class="chip-link" href="https://geozunac3536-jpg.github.io/TCDS-/#resumen" target="_blank" rel="noopener">
-              Resumen TCDS (canon)
-            </a>
-            <a class="chip-link" href="https://zenodo.org/records/17584200" target="_blank" rel="noopener">
-              “La Mente” · TCDS
-            </a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section aria-label="Mapa rápido">
-      <h2 class="section-title">Mapa rápido de nodos TCDS</h2>
-      <ul class="link-list">
-        <li>
-          🔹 <strong>Canon operacional TRL9:</strong>
-          <a href="https://geozunac3536-jpg.github.io/TCDS-/" target="_blank" rel="noopener">
-            https://geozunac3536-jpg.github.io/TCDS-/
-          </a>
-        </li>
-        <li>
-          🔹 <strong>Núcleo teórico y auditoría trazable:</strong>
-          <a href="https://geozunac3536-jpg.github.io/Proyecto_TCDS/" target="_blank" rel="noopener">
-            https://geozunac3536-jpg.github.io/Proyecto_TCDS/
-          </a>
-        </li>
-        <li>
-          🔹 <strong>Sistema Σ-Predictivo Sísmico:</strong>
-          <a href="https://geozunac3536-jpg.github.io/TCDS-SISTEMA-PREDICTIVO/" target="_blank" rel="noopener">
-            https://geozunac3536-jpg.github.io/TCDS-SISTEMA-PREDICTIVO/
-          </a>
-        </li>
-        <li>
-          🔹 <strong>Gradiente Económico TCDS:</strong>
-          <a href="https://geozunac3536-jpg.github.io/TCDS_Gradiente_Economico/" target="_blank" rel="noopener">
-            https://geozunac3536-jpg.github.io/TCDS_Gradiente_Economico/
-          </a>
-        </li>
-        <li>
-          🔹 <strong>Reloj Causal Humano (web):</strong>
-          <a href="https://zenodo.org/records/17677864" target="_blank" rel="noopener">
-            DOI 10.5281/zenodo.17677864
-          </a>
-        </li>
-        <li>
-          🔹 <strong>Evento Cero (Puebla–Morelos 2017):</strong>
-          <a href="https://zenodo.org/records/17605698" target="_blank" rel="noopener">
-            DOI 10.5281/zenodo.17605698
-          </a>
-        </li>
-        <li>
-          🔹 <strong>Línea 3I/ATLAS:</strong>
-          <a href="https://zenodo.org/search?q=3I+ATLAS+TCDS" target="_blank" rel="noopener">
-            Búsqueda 3I/ATLAS en Zenodo
-          </a>
-        </li>
-      </ul>
-
-      <div class="author">
-        <p>
-          <strong>Autor:</strong> Genaro Carrasco Ozuna ·  
-          <strong>ORCID:</strong>
-          <a href="https://orcid.org/0009-0005-6358-9910" target="_blank" rel="noopener">
-            0009-0005-6358-9910
-          </a> ·
-          <strong>Contacto:</strong>
-          <a href="mailto:geozunac3536@gmail.com">geozunac3536@gmail.com</a>
-        </p>
-      </div>
-    </section>
-
-    <section aria-label="Cómo citar">
-      <h2 class="section-title">Cómo citar TCDS</h2>
-      <p style="font-size:0.9rem;color:var(--muted);">
-        Para referirte al canon operacional completo de la TCDS, se recomienda citar el DOI maestro:
+      <p class="ids">
+        <a href="https://orcid.org/0009-0005-6358-9910">ORCID 0009-0005-6358-9910</a>
+        <a href="https://www.webofscience.com/wos/author/rid/OSH-8541-2025">ResearcherID OSH-8541-2025</a>
+        <a href="https://zenodo.org/search?q=creators.orcid%3A%220009-0005-6358-9910%22">Zenodo</a>
+        <a href="https://github.com/geozunac3536-jpg">GitHub</a>
       </p>
-      <pre style="margin-top:0.5rem;font-size:0.8rem;padding:0.8rem 1rem;background:#050715;border-radius:14px;border:1px solid var(--border-soft);overflow-x:auto;">
-Carrasco Ozuna, G. (2025).
-TCDS — Canon Operacional & Auditoría Científica TRL9 (DOI maestro 2025).
-Zenodo. https://doi.org/10.5281/zenodo.17848365
-      </pre>
+    </div>
+
+    <figure class="registro" id="registro">
+      <div class="tambor">
+<svg class="sismo" viewBox="0 0 1000 230" role="img" aria-labelledby="sismo-t sismo-d" preserveAspectRatio="none">
+<title id="sismo-t">Registro de publicación</title>
+<desc id="sismo-d">74 obras en Zenodo entre 1 de septiembre de 2025 y 29 de noviembre de 2026. Cada trazo es una obra; su amplitud crece con las vistas.</desc>
+<line class="mes" x1="14.0" y1="12" x2="14.0" y2="204"/>
+<text class="mes-t" x="17.0" y="220">sep 2025</text>
+<line class="mes" x1="78.2" y1="12" x2="78.2" y2="204"/>
+<text class="mes-t" x="81.2" y="220">oct</text>
+<line class="mes" x1="144.6" y1="12" x2="144.6" y2="204"/>
+<text class="mes-t" x="147.6" y="220">nov</text>
+<line class="mes" x1="208.8" y1="12" x2="208.8" y2="204"/>
+<text class="mes-t" x="211.8" y="220">dic</text>
+<line class="mes" x1="275.2" y1="12" x2="275.2" y2="204"/>
+<text class="mes-t" x="278.2" y="220">ene 2026</text>
+<line class="mes" x1="341.6" y1="12" x2="341.6" y2="204"/>
+<text class="mes-t" x="344.6" y="220">feb</text>
+<line class="mes" x1="401.5" y1="12" x2="401.5" y2="204"/>
+<text class="mes-t" x="404.5" y="220">mar</text>
+<line class="mes" x1="467.9" y1="12" x2="467.9" y2="204"/>
+<text class="mes-t" x="470.9" y="220">abr</text>
+<line class="mes" x1="532.1" y1="12" x2="532.1" y2="204"/>
+<text class="mes-t" x="535.1" y="220">may</text>
+<line class="mes" x1="598.5" y1="12" x2="598.5" y2="204"/>
+<text class="mes-t" x="601.5" y="220">jun</text>
+<line class="mes" x1="662.7" y1="12" x2="662.7" y2="204"/>
+<text class="mes-t" x="665.7" y="220">jul</text>
+<line class="mes" x1="729.1" y1="12" x2="729.1" y2="204"/>
+<text class="mes-t" x="732.1" y="220">ago</text>
+<line class="mes" x1="795.5" y1="12" x2="795.5" y2="204"/>
+<text class="mes-t" x="798.5" y="220">sep</text>
+<line class="mes" x1="859.7" y1="12" x2="859.7" y2="204"/>
+<text class="mes-t" x="862.7" y="220">oct</text>
+<line class="mes" x1="926.1" y1="12" x2="926.1" y2="204"/>
+<text class="mes-t" x="929.1" y="220">nov</text>
+<line class="base" x1="14" y1="112" x2="986" y2="112"/>
+<a href="https://doi.org/10.5281/zenodo.17505339" data-l="sismo"><title>Sistema predictivo de defensa Sísmica 2.1 (2 nov 2025; 18 vistas, 8 descargas)</title><path d="M143.5,112.0 L145.1,100.5 L146.7,79.2 L148.3,130.1 L149.9,107.1 L151.1,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.22702133" data-l="fisica"><title>TCDS-WARP-drive: Teoría Cromodinámica Sincrónica — Propagación de Estado y Límites Causales en la Métrica de Alcubierre (11 sep 2026; 21 vistas, 47 descargas)</title><path d="M813.7,112.0 L815.3,124.2 L816.9,146.8 L818.5,92.8 L820.1,117.2 L821.3,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17585130" data-l="atlas"><title>Predicciones 3I ATLAS (12 nov 2025; 21 vistas, 68 descargas)</title><path d="M164.9,112.0 L166.5,99.8 L168.1,77.2 L169.7,131.2 L171.3,106.8 L172.5,112.0" stroke="#1c6f63"/></a>
+<a href="https://doi.org/10.5281/zenodo.17498199" data-l="metodo"><title>TCDS-LICENCIAS: Licencias del Proyecto TCDS (1 nov 2025; 22 vistas, 10 descargas)</title><path d="M141.4,112.0 L143.0,124.4 L144.6,147.5 L146.2,92.5 L147.8,117.3 L149.0,112.0" stroke="#4f5a67"/></a>
+<a href="https://doi.org/10.5281/zenodo.21795242" data-l="derecho"><title>Confusión de capas epistemológicas: Integridad criptográfica frente a legitimidad jurídica en decisiones administrativas automatizadas (4 ago 2026; 24 vistas, 3 descargas)</title><path d="M732.3,112.0 L733.9,99.2 L735.5,75.3 L737.1,132.2 L738.7,106.5 L739.9,112.0" stroke="#7d5f0c"/></a>
+<a href="https://doi.org/10.5281/zenodo.21498969" data-l="fisica"><title>Un sistema canónico de unidades y un protocolo de validación computacional cross-dominio para la Ley del Balance Coherencial Universal (22 jul 2026; 24 vistas, 20 descargas)</title><path d="M704.5,112.0 L706.1,124.8 L707.7,148.7 L709.3,91.8 L710.9,117.5 L712.1,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.22639219" data-l="fisica"><title>Teoría Cromodinámica Sincrónica — TCDS: Pipeline de relación H–LI (7 sep 2026; 25 vistas, 36 descargas)</title><path d="M805.1,112.0 L806.7,99.0 L808.3,74.7 L809.9,132.5 L811.5,106.4 L812.7,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.18160650" data-l="fisica"><title>Fundamentos Ontológicos de la Teoría Cromodinámica Sincrónica (TCDS): Inestabilidad de la Antimateria y Dinámica Bifásica de la Coherencia. (6 ene 2026; 25 vistas, 26 descargas)</title><path d="M282.7,112.0 L284.3,125.0 L285.9,149.3 L287.5,91.5 L289.1,117.6 L290.3,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.19212366" data-l="metodo"><title>Canon v2.0: Mapa Técnico TCDS Estándar y Fundamento Epistémico para la Reescritura Teórica del Corpus (25 mar 2026; 27 vistas, 29 descargas)</title><path d="M449.7,112.0 L451.3,98.6 L452.9,73.6 L454.5,133.1 L456.1,106.2 L457.3,112.0" stroke="#4f5a67"/></a>
+<a href="https://doi.org/10.5281/zenodo.18049612" data-l="metodo"><title>TCDS — Sistema reproducible de análisis con ejecución en Google Colab y sellado criptográfico (24 dic 2025; 27 vistas, 6 descargas)</title><path d="M254.9,112.0 L256.5,125.4 L258.1,150.4 L259.7,90.9 L261.3,117.8 L262.5,112.0" stroke="#4f5a67"/></a>
+<a href="https://doi.org/10.5281/zenodo.17470631" data-l="metodo"><title>TCDS_GOOGLE_SMETRICS (29 oct 2025; 27 vistas, 38 descargas)</title><path d="M135.0,112.0 L136.6,98.6 L138.2,73.6 L139.8,133.1 L141.4,106.2 L142.6,112.0" stroke="#4f5a67"/></a>
+<a href="https://doi.org/10.5281/zenodo.17695154" data-l="mente"><title>TCDS_Reloj_Causal_v1.5 — Reloj Causal Humano (Σ-Metrics, Shannon Entropy &amp; Arnold Filter) (24 nov 2025; 28 vistas, 4 descargas)</title><path d="M190.6,112.0 L192.2,125.6 L193.8,151.0 L195.4,90.6 L197.0,117.8 L198.2,112.0" stroke="#6a4c99"/></a>
+<a href="https://doi.org/10.5281/zenodo.18065040" data-l="fisica"><title>Ficha Técnica Actualizada del SINCRONÓN (27 dic 2025; 30 vistas, 31 descargas)</title><path d="M261.3,112.0 L262.9,98.0 L264.5,71.9 L266.1,134.0 L267.7,106.0 L268.9,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17555758" data-l="atlas"><title>TCDS 3I ATLAS VALIDACION 2025 (8 nov 2025; 30 vistas, 9 descargas)</title><path d="M156.4,112.0 L158.0,126.0 L159.6,152.1 L161.2,90.0 L162.8,118.0 L164.0,112.0" stroke="#1c6f63"/></a>
+<a href="https://doi.org/10.5281/zenodo.18064996" data-l="fisica"><title>TCDS y la Interacción Débil: Modelo Matemático Formal, Colapso de Coherencia y Aplicaciones en Ingeniería Nuclear Abstract (27 dic 2025; 31 vistas, 12 descargas)</title><path d="M263.7,112.0 L265.3,97.8 L266.9,71.4 L268.5,134.3 L270.1,105.9 L271.3,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17507621" data-l="sismo"><title>TCDS — Sistema Predictivo Sísmico Σ-Predictivo: Validación Empírica del Campo de Coherencia en la Tierra (2 nov 2025; 31 vistas, 10 descargas)</title><path d="M145.9,112.0 L147.5,126.2 L149.1,152.6 L150.7,89.7 L152.3,118.1 L153.5,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.17491111" data-l="metodo"><title>TCDS_Gradiente_Economico (31 oct 2025; 34 vistas, 7 descargas)</title><path d="M139.3,112.0 L140.9,97.3 L142.5,69.9 L144.1,135.2 L145.7,105.7 L146.9,112.0" stroke="#4f5a67"/></a>
+<a href="https://doi.org/10.5281/zenodo.17450557" data-l="metodo"><title>Manifiesto Científicos y Ontológicos (26 oct 2025; 34 vistas, 19 descargas)</title><path d="M128.6,112.0 L130.2,126.7 L131.8,154.1 L133.4,88.8 L135.0,118.3 L136.2,112.0" stroke="#4f5a67"/></a>
+<a href="https://doi.org/10.5281/zenodo.17606031" data-l="sismo"><title>Evento Cero TCDS — Índice t_C Puebla–Morelos (2017) (14 nov 2025; 35 vistas, 8 descargas)</title><path d="M169.2,112.0 L170.8,97.1 L172.4,69.4 L174.0,135.4 L175.6,105.6 L176.8,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.17562116" data-l="atlas"><title>Predicciones espectroscópicas y composición del objeto interestelar 3I/ATLAS (9 nov 2025; 35 vistas, 8 descargas)</title><path d="M158.5,112.0 L160.1,126.9 L161.7,154.6 L163.3,88.6 L164.9,118.4 L166.1,112.0" stroke="#1c6f63"/></a>
+<a href="https://doi.org/10.5281/zenodo.17447771" data-l="fisica"><title>Velocidad de la Luz y la Metrica (26 oct 2025; 35 vistas, 18 descargas)</title><path d="M131.0,112.0 L132.6,97.1 L134.2,69.4 L135.8,135.4 L137.4,105.6 L138.6,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17529309" data-l="fisica"><title>La Entropia causal (5 nov 2025; 36 vistas, 65 descargas)</title><path d="M150.0,112.0 L151.6,127.1 L153.2,155.1 L154.8,88.3 L156.4,118.5 L157.6,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.18079264" data-l="metodo"><title>Artefacto Causal–Axiomático para la Protección Ontológica, la Reproducibilidad y la Falsación Absoluta entre Dominios Científicos (28 dic 2025; 37 vistas, 36 descargas)</title><path d="M263.4,112.0 L265.0,96.7 L266.6,68.4 L268.2,136.0 L269.8,105.5 L271.0,112.0" stroke="#4f5a67"/></a>
+<a href="https://doi.org/10.5281/zenodo.17923457" data-l="sismo"><title>Demostración Operativa TRL-9 de un Sistema de Inteligencia Sísmica Multi-Física en Tiempo Real basado en Entropía de Señal, Clima Espacial y Estrés de Marea Lunar (TCDS–Hunter) (13 dic 2025; 37 vistas, 55 descargas)</title><path d="M231.3,112.0 L232.9,127.3 L234.5,155.6 L236.1,88.0 L237.7,118.5 L238.9,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.17584491" data-l="mente"><title>MENTE TCDS (11 nov 2025; 37 vistas, 11 descargas)</title><path d="M162.8,112.0 L164.4,96.7 L166.0,68.4 L167.6,136.0 L169.2,105.5 L170.4,112.0" stroke="#6a4c99"/></a>
+<a href="https://doi.org/10.5281/zenodo.21464490" data-l="derecho"><title>Integrity versus reproducibility in cryptographic seals of AI-generated artifacts: three failure modes, a verification protocol, and its application to this document (21 jul 2026; 38 vistas, 59 descargas)</title><path d="M702.3,112.0 L703.9,127.4 L705.5,156.1 L707.1,87.8 L708.7,118.6 L709.9,112.0" stroke="#7d5f0c"/></a>
+<a href="https://doi.org/10.5281/zenodo.18064885" data-l="fisica"><title>Neutrinos como Corriente de Fase Causal Mínima: Validación Inter-Escalar mediante el Triángulo de Falsación y el Protocolo LBCU (27 dic 2025; 39 vistas, 25 descargas)</title><path d="M266.1,112.0 L267.7,96.4 L269.3,67.4 L270.9,136.5 L272.5,105.3 L273.7,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.19641036" data-l="sismo"><title>La Gravedad como Inercia de Flujo de Sincronización (Σ) y la Resonancia Tectónica Inducida por la Cinemática del Sistema Solar (18 abr 2026; 40 vistas, 29 descargas)</title><path d="M501.1,112.0 L502.7,127.8 L504.3,157.0 L505.9,87.2 L507.5,118.8 L508.7,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.18111573" data-l="sismo"><title>TCDS OMNIKERNEL v5.8.1 — Coherence-Driven Geophysical Escalation (Evidence-Only Release) (31 dic 2025; 41 vistas, 8 descargas)</title><path d="M269.9,112.0 L271.5,96.1 L273.1,66.5 L274.7,137.0 L276.3,105.2 L277.5,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.17462749" data-l="mente"><title>Experimentacion y valodacion de SIMBIOSIS HUMANO IA (28 oct 2025; 41 vistas, 73 descargas)</title><path d="M132.8,112.0 L134.4,127.9 L136.0,157.5 L137.6,87.0 L139.2,118.8 L140.4,112.0" stroke="#6a4c99"/></a>
+<a href="https://doi.org/10.5281/zenodo.18410837" data-l="mente"><title>In-Silico Library of Hydro-Optimized Peptide Constructs via Ontological Metrics (TCDS Genesis Dataset) (29 ene 2026; 43 vistas, 44 descargas)</title><path d="M331.9,112.0 L333.5,95.8 L335.1,65.6 L336.7,137.5 L338.3,105.0 L339.5,112.0" stroke="#6a4c99"/></a>
+<a href="https://doi.org/10.5281/zenodo.17851729" data-l="sismo"><title>Sistema temprano de defensa Sísmica (8 dic 2025; 43 vistas, 88 descargas)</title><path d="M220.6,112.0 L222.2,128.2 L223.8,158.4 L225.4,86.5 L227.0,119.0 L228.2,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.17447330" data-l="fisica"><title>Torque coherencial (26 oct 2025; 43 vistas, 58 descargas)</title><path d="M133.4,112.0 L135.0,95.8 L136.6,65.6 L138.2,137.5 L139.8,105.0 L141.0,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17848080" data-l="mente"><title>TCDS-Bio: Isomorfismo Termodinámico entre Inflamación Sistémica, Fiebre y Expansión Cosmológica (7 dic 2025; 44 vistas, 28 descargas)</title><path d="M218.5,112.0 L220.1,128.4 L221.7,158.8 L223.3,86.2 L224.9,119.0 L226.1,112.0" stroke="#6a4c99"/></a>
+<a href="https://doi.org/10.5281/zenodo.19938818" data-l="mente"><title>Colapso de Fase Sincrónica: Termodinámica de la Voluntad. Una Arquitectura Matemática para la Manifestación de Realidad en Sistemas Complejos Adaptativos (1 may 2026; 46 vistas, 42 descargas)</title><path d="M528.9,112.0 L530.5,95.3 L532.1,64.3 L533.7,138.2 L535.3,104.8 L536.5,112.0" stroke="#6a4c99"/></a>
+<a href="https://doi.org/10.5281/zenodo.18308536" data-l="fisica"><title>Invarianza Topológica en Núcleos Galácticos Activos (AGN): Unificación de Blazares y Cuásares bajo la Teoría Cromodinámica Sincrónica (TCDS) (20 ene 2026; 46 vistas, 8 descargas)</title><path d="M312.7,112.0 L314.3,128.7 L315.9,159.7 L317.5,85.8 L319.1,119.2 L320.3,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.18090967" data-l="sismo"><title>TCDS Forensic Validation: Global-to-Regional Seismic Analysis with Entropy, Locking Index and E-Veto (December 2025) (30 dic 2025; 46 vistas, 14 descargas)</title><path d="M267.7,112.0 L269.3,95.3 L270.9,64.3 L272.5,138.2 L274.1,104.8 L275.3,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.17851889" data-l="sismo"><title>Sistema activo en tiempo real de defensa Sísmica (8 dic 2025; 47 vistas, 60 descargas)</title><path d="M223.0,112.0 L224.6,128.8 L226.2,160.1 L227.8,85.5 L229.4,119.2 L230.6,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.18064957" data-l="fisica"><title>K-Rate y Sigma K-Rate (κΣ): Definición Variacional, Protocolos de Validación y Calibración Empírica bajo la Teoría Cromodinámica Sincrónica (27 dic 2025; 48 vistas, 34 descargas)</title><path d="M268.5,112.0 L270.1,95.0 L271.7,63.4 L273.3,138.7 L274.9,104.7 L276.1,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17584449" data-l="mente"><title>Paquete de estudio TCDS sobre La Mente (11 nov 2025; 49 vistas, 10 descargas)</title><path d="M165.2,112.0 L166.8,129.1 L168.4,161.0 L170.0,85.1 L171.6,119.3 L172.8,112.0" stroke="#6a4c99"/></a>
+<a href="https://doi.org/10.5281/zenodo.20405450" data-l="derecho"><title>Insuficiencia Material de ARCO en Ecosistemas Automatizados (27 may 2026; 54 vistas, 34 descargas)</title><path d="M584.6,112.0 L586.2,94.1 L587.8,61.0 L589.4,140.1 L591.0,104.3 L592.2,112.0" stroke="#7d5f0c"/></a>
+<a href="https://doi.org/10.5281/zenodo.17677863" data-l="mente"><title>TCDS_Reloj_Causal_v1.5 — Reloj Causal Humano (Filtro Shannon/Arnold, Σ-metrics y Sincronización Q-Driven) (22 nov 2025; 54 vistas, 8 descargas)</title><path d="M186.4,112.0 L188.0,129.9 L189.6,163.0 L191.2,83.9 L192.8,119.7 L194.0,112.0" stroke="#6a4c99"/></a>
+<a href="https://doi.org/10.5281/zenodo.18712552" data-l="fisica"><title>Dossier Cronológico y Fundamentación Axiomática de la Teoría Cromodinámica Sincrónica (TCDS): Formalismo Lagrangiano y Extinción del Tiempo Causal (20 feb 2026; 55 vistas, 37 descargas)</title><path d="M379.0,112.0 L380.6,94.0 L382.2,60.6 L383.8,140.3 L385.4,104.3 L386.6,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17560069" data-l="atlas"><title>TCDS 31 ATLAS PREDICCION (8 nov 2025; 55 vistas, 13 descargas)</title><path d="M158.8,112.0 L160.4,130.0 L162.0,163.4 L163.6,83.7 L165.2,119.7 L166.4,112.0" stroke="#1c6f63"/></a>
+<a href="https://doi.org/10.5281/zenodo.17505874" data-l="fisica"><title>Teoría TCDS (2 nov 2025; 56 vistas, 46 descargas)</title><path d="M148.3,112.0 L149.9,93.9 L151.5,60.2 L153.1,140.5 L154.7,104.2 L155.9,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17769547" data-l="sismo"><title>Validación Forense de Precursores Termodinámicos en la Nucleación del Sismo M7.1 (19-S Puebla-Morelos): El Paradigma TCDS y el Reloj Causal (30 nov 2025; 57 vistas, 101 descargas)</title><path d="M203.5,112.0 L205.1,130.3 L206.7,164.2 L208.3,83.3 L209.9,119.8 L211.1,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.19356328" data-l="metodo"><title>Filtro de Honestidad para Sistemas Críticos: Protocolo E-Veto Canónico Unificado (TCDS v2.0) (31 mar 2026; 60 vistas, 39 descargas)</title><path d="M462.5,112.0 L464.1,93.3 L465.7,58.7 L467.3,141.3 L468.9,104.0 L470.1,112.0" stroke="#4f5a67"/></a>
+<a href="https://doi.org/10.5281/zenodo.17851672" data-l="sismo"><title>Sismos (8 dic 2025; 60 vistas, 27 descargas)</title><path d="M225.4,112.0 L227.0,130.7 L228.6,165.3 L230.2,82.7 L231.8,120.0 L233.0,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.17450138" data-l="fisica"><title>Torque Coherencial (30 oct 2025; 60 vistas, 20 descargas)</title><path d="M137.1,112.0 L138.7,93.3 L140.3,58.7 L141.9,141.3 L143.5,104.0 L144.7,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.20331855" data-l="derecho"><title>El Tercer Gemelo Digital: Efectos reales de la identidad criptográficamente sellada cuando el poder de decisión se traslada a sistemas de software (21 may 2026; 61 vistas, 46 descargas)</title><path d="M571.7,112.0 L573.3,130.8 L574.9,165.7 L576.5,82.5 L578.1,120.1 L579.3,112.0" stroke="#7d5f0c"/></a>
+<a href="https://doi.org/10.5281/zenodo.17605697" data-l="sismo"><title>Evento Cero TCDS — Índice t_C Regional del Sismo M7.1 Puebla–Morelos (2017): Implementación Operacional en Termux–Android (14 nov 2025; 61 vistas, 8 descargas)</title><path d="M171.6,112.0 L173.2,93.2 L174.8,58.3 L176.4,141.5 L178.0,103.9 L179.2,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.17494316" data-l="metodo"><title>TCDS-Σ Business Plan &amp; Dossier (Dual License, GA4, Web Vitals) (31 oct 2025; 64 vistas, 17 descargas)</title><path d="M141.7,112.0 L143.3,131.2 L144.9,166.8 L146.5,81.8 L148.1,120.2 L149.3,112.0" stroke="#4f5a67"/></a>
+<a href="https://doi.org/10.5281/zenodo.17510315" data-l="fisica"><title>Puentes Físicos (3 nov 2025; 66 vistas, 134 descargas)</title><path d="M145.7,112.0 L147.3,92.6 L148.9,56.4 L150.5,142.6 L152.1,103.7 L153.3,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17948655" data-l="atlas"><title>TCDS — Preregistro de Predicción Prospectiva Post-Perihelio para 3I/ATLAS (2025-12-16 a 2026-02-07 UTC) (16 dic 2025; 69 vistas, 60 descargas)</title><path d="M237.7,112.0 L239.3,131.8 L240.9,168.6 L242.5,80.9 L244.1,120.5 L245.3,112.0" stroke="#1c6f63"/></a>
+<a href="https://doi.org/10.5281/zenodo.17848167" data-l="mente"><title>La Sigma-Prosthesis: Validación de Interfaz Cognitiva Humano-IA basada en Métricas de Coherencia Q-Driven (7 dic 2025; 69 vistas, 38 descargas)</title><path d="M220.9,112.0 L222.5,92.2 L224.1,55.4 L225.7,143.1 L227.3,103.5 L228.5,112.0" stroke="#6a4c99"/></a>
+<a href="https://doi.org/10.5281/zenodo.17584199" data-l="mente"><title>La Mente (11 nov 2025; 69 vistas, 35 descargas)</title><path d="M167.6,112.0 L169.2,131.8 L170.8,168.6 L172.4,80.9 L174.0,120.5 L175.2,112.0" stroke="#6a4c99"/></a>
+<a href="https://doi.org/10.5281/zenodo.19502273" data-l="sismo"><title>OmniKernel GeoSigma-EVeto: Retrospective Validation of a Multi-Domain Tectonic Fragility Window System Against Three Global Megaseismic Events (2011–2025) (10 abr 2026; 72 vistas, 48 descargas)</title><path d="M484.0,112.0 L485.6,91.8 L487.2,54.3 L488.8,143.7 L490.4,103.3 L491.6,112.0" stroke="#9e3449"/></a>
+<a href="https://doi.org/10.5281/zenodo.20332221" data-l="derecho"><title>EL TERCER GEMELO DIGITAL (16 nov 2026; 73 vistas, 11 descargas)</title><path d="M955.0,112.0 L956.6,132.3 L958.2,170.0 L959.8,80.1 L961.4,120.7 L962.6,112.0" stroke="#7d5f0c"/></a>
+<a href="https://doi.org/10.5281/zenodo.18275756" data-l="fisica"><title>Sincronización Topológica No-Hermítica como Invariante de Escala: Del Vórtice de Saturno al Confinamiento Cuántico (17 ene 2026; 73 vistas, 65 descargas)</title><path d="M306.3,112.0 L307.9,91.7 L309.5,54.0 L311.1,143.9 L312.7,103.3 L313.9,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17555260" data-l="fisica"><title>El Pivote Metrológico TCDS: Del Tiempo Pasivo (t_M) al Segundo Coherencial Predictivo (t_C) (7 nov 2025; 78 vistas, 129 descargas)</title><path d="M154.2,112.0 L155.8,132.9 L157.4,171.7 L159.0,79.2 L160.6,121.0 L161.8,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17848029" data-l="fisica"><title>Dualidad Cosmológica TCDS: La Energía Oscura como Sintropía del Desorden vs. El Sincronón como Mecanismo de Compresión Temporal (7 dic 2025; 87 vistas, 44 descargas)</title><path d="M223.3,112.0 L224.9,90.1 L226.5,49.4 L228.1,146.4 L229.7,102.6 L230.9,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17469326" data-l="fisica"><title>Estudio científico TCDS — Estructura Σ–χ y validación multidominio (28 oct 2025; 87 vistas, 10 descargas)</title><path d="M135.2,112.0 L136.8,133.9 L138.4,174.6 L140.0,77.6 L141.6,121.4 L142.8,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17847893" data-l="fisica"><title>EL SINCRONÓN σ (7 dic 2025; 88 vistas, 51 descargas)</title><path d="M225.7,112.0 L227.3,90.0 L228.9,49.1 L230.5,146.6 L232.1,102.6 L233.3,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17520490" data-l="fisica"><title>Inversion de Fase de la TCDS (4 nov 2025; 88 vistas, 177 descargas)</title><path d="M147.8,112.0 L149.4,134.0 L151.0,174.9 L152.6,77.4 L154.2,121.4 L155.4,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17848364" data-l="metodo"><title>Canon Operacional TCDS 2025 (7 dic 2025; 95 vistas, 66 descargas)</title><path d="M228.1,112.0 L229.7,89.2 L231.3,46.9 L232.9,147.8 L234.5,102.2 L235.7,112.0" stroke="#4f5a67"/></a>
+<a href="https://doi.org/10.5281/zenodo.18194091" data-l="mente"><title>OMNIKERNEL-A Evaluator (NO-SIM) v5: Geometry-Only van der Waals Overlap Auditor for Protein Structures (9 ene 2026; 104 vistas, 3 descargas)</title><path d="M289.1,112.0 L290.7,135.7 L292.3,179.7 L293.9,74.8 L295.5,122.2 L296.7,112.0" stroke="#6a4c99"/></a>
+<a href="https://doi.org/10.5281/zenodo.17561710" data-l="atlas"><title>3I ATLAS FRACTURA POR CHOQUE TÉRMICO (9 nov 2025; 105 vistas, 77 descargas)</title><path d="M160.9,112.0 L162.5,88.2 L164.1,44.0 L165.7,149.4 L167.3,101.8 L168.5,112.0" stroke="#1c6f63"/></a>
+<a href="https://doi.org/10.5281/zenodo.17447862" data-l="fisica"><title>Teoría Cromodinámica Sincrónica (2025; 106 vistas, 121 descargas)</title><path d="M130.7,112.0 L132.3,135.9 L133.9,180.3 L135.5,74.5 L137.1,122.2 L138.3,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17224905" data-l="atlas"><title>3IATLAS (29 sep 2025; 111 vistas, 15 descargas)</title><path d="M70.7,112.0 L72.3,87.6 L73.9,42.3 L75.5,150.3 L77.1,101.5 L78.3,112.0" stroke="#1c6f63"/></a>
+<a href="https://doi.org/10.5281/zenodo.17504242" data-l="metodo"><title>Presentacion de &quot;LA TEORÍA CROMODINÁMICA SINCRÓNICA&quot; (2 nov 2025; 117 vistas, 8 descargas)</title><path d="M150.7,112.0 L152.3,137.0 L153.9,183.3 L155.5,72.8 L157.1,122.7 L158.3,112.0" stroke="#4f5a67"/></a>
+<a href="https://doi.org/10.5281/zenodo.17148572" data-l="atlas"><title>CROMODINÁMICA Y PREDICCIONES de 3I ATLAS (18 sep 2025; 126 vistas, 17 descargas)</title><path d="M47.2,112.0 L48.8,86.2 L50.4,38.3 L52.0,152.5 L53.6,100.9 L54.8,112.0" stroke="#1c6f63"/></a>
+<a href="https://doi.org/10.5281/zenodo.17570392" data-l="fisica"><title>Reloj Causal TCDS y Segundo Coherencial Predictivo (SCP) (10 nov 2025; 176 vistas, 107 descargas)</title><path d="M160.7,112.0 L162.3,142.0 L163.9,197.7 L165.5,64.9 L167.1,124.8 L168.3,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17443585" data-l="fisica"><title>Paradigma FÍSICA (25 oct 2025; 208 vistas, 278 descargas)</title><path d="M126.4,112.0 L128.0,79.7 L129.6,19.6 L131.2,162.8 L132.8,98.1 L134.0,112.0" stroke="#2b4796"/></a>
+<a href="https://doi.org/10.5281/zenodo.17451372" data-l="sismo"><title>Sistema predictivo de defensa Sísmica (2025; 247 vistas, 145 descargas)</title><path d="M133.1,112.0 L134.7,147.0 L136.3,212.0 L137.9,57.0 L139.5,127.0 L140.7,112.0" stroke="#9e3449"/></a>
+</svg>
+      </div>
+      <figcaption class="pie-registro">
+        <p>Registro de publicación. Cada trazo es una obra en Zenodo, colocada en su fecha; la amplitud crece con las vistas. Toque un trazo para abrir su DOI; en pantallas angostas el registro se desliza de lado.</p>
+        <p>Corte del 29 de noviembre de 2026.</p>
+      </figcaption>
+      <div class="leyenda" role="group" aria-label="Filtrar por línea de trabajo"><button type="button" class="ley" data-l="fisica" aria-pressed="false"><i style="background:#2b4796"></i>Física y coherencia <span>25</span></button><button type="button" class="ley" data-l="sismo" aria-pressed="false"><i style="background:#9e3449"></i>Sismología <span>14</span></button><button type="button" class="ley" data-l="atlas" aria-pressed="false"><i style="background:#1c6f63"></i>3I/ATLAS <span>8</span></button><button type="button" class="ley" data-l="mente" aria-pressed="false"><i style="background:#6a4c99"></i>Mente, biología e IA <span>11</span></button><button type="button" class="ley" data-l="derecho" aria-pressed="false"><i style="background:#7d5f0c"></i>Integridad digital y derecho <span>5</span></button><button type="button" class="ley" data-l="metodo" aria-pressed="false"><i style="background:#4f5a67"></i>Método y proyecto <span>11</span></button></div>
+    </figure>
+
+    <p class="cifras texto"><strong>74 obras</strong> en Zenodo (81 versiones) y <strong>93 registros</strong> en ORCID. Entre todas suman <strong>4 396 vistas</strong> y <strong>3 199 descargas</strong> según los contadores públicos de Zenodo.</p>
+
+    <section class="bloque" id="lineas" aria-labelledby="h-lineas">
+      <h2 id="h-lineas">Líneas de trabajo</h2>
+      <p class="texto">Las obras se agrupan por tema a partir de su título. Cada línea enlaza a sus sitios de trabajo.</p>
+      <div class="lineas"><section class="linea" id="l-fisica" style="--c:#2b4796"><h3>Física y coherencia</h3><p class="cuenta">25 obras, 1 631 vistas</p><p>Formulación de la Teoría Cromodinámica Sincrónica (TCDS): sincronón σ, campo Σ, tiempo causal, cosmología y extensiones a otras escalas.</p><p class="mas-vistas">Más consultadas</p><ol><li><a href="https://doi.org/10.5281/zenodo.17443585">Paradigma FÍSICA</a> <span class="dato">25 oct 2025, 208 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.17570392">Reloj Causal TCDS y Segundo Coherencial Predictivo (SCP)</a> <span class="dato">10 nov 2025, 176 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.17447862">Teoría Cromodinámica Sincrónica</a> <span class="dato">2025, 106 vistas</span></li></ol><p class="sitios"><a href="https://geozunac3536-jpg.github.io/Proyecto_TCDS/">Núcleo teórico</a><a href="https://geozunac3536-jpg.github.io/TCDS_paradojas_resueltas/">Paradojas resueltas</a><a href="https://geozunac3536-jpg.github.io/TCDS-WARP-drive/">WARP-drive</a><a href="https://geozunac3536-jpg.github.io/LBCU/">LBCU</a></p></section><section class="linea" id="l-sismo" style="--c:#9e3449"><h3>Sismología</h3><p class="cuenta">14 obras, 835 vistas</p><p>Análisis sísmico basado en coherencia de señal, validaciones retrospectivas (Puebla–Morelos 2017, megasismos 2011–2025) y datos de corridas.</p><p class="mas-vistas">Más consultadas</p><ol><li><a href="https://doi.org/10.5281/zenodo.17451372">Sistema predictivo de defensa Sísmica</a> <span class="dato">2025, 247 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.19502273">OmniKernel GeoSigma-EVeto: Retrospective Validation of a Multi-Domain Tectonic Fragility Window System Against Three Global Megaseismic Events (2011–2025)</a> <span class="dato">10 abr 2026, 72 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.17605697">Evento Cero TCDS — Índice t_C Regional del Sismo M7.1 Puebla–Morelos (2017): Implementación Operacional en Termux–Android</a> <span class="dato">14 nov 2025, 61 vistas</span></li></ol><p class="sitios"><a href="https://geozunac3536-jpg.github.io/TCDS-SISTEMA-PREDICTIVO/">Sistema predictivo</a><a href="https://geozunac3536-jpg.github.io/TCDS-Hunter-TRL9/">Hunter</a><a href="https://geozunac3536-jpg.github.io/TCDS_Sismo_Sigma_Predictivo/">Σ-Predictivo</a></p></section><section class="linea" id="l-atlas" style="--c:#1c6f63"><h3>3I/ATLAS</h3><p class="cuenta">8 obras, 552 vistas</p><p>Predicciones, preregistro y validaciones sobre el objeto interestelar 3I/ATLAS.</p><p class="mas-vistas">Más consultadas</p><ol><li><a href="https://doi.org/10.5281/zenodo.17148572">CROMODINÁMICA Y PREDICCIONES de 3I ATLAS</a> <span class="dato">18 sep 2025, 126 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.17224905">3IATLAS</a> <span class="dato">29 sep 2025, 111 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.17561710">3I ATLAS FRACTURA POR CHOQUE TÉRMICO</a> <span class="dato">9 nov 2025, 105 vistas</span></li></ol><p class="sitios"><a href="https://geozunac3536-jpg.github.io/predicciones_3I_ATLAS/">Predicciones 3I/ATLAS</a><a href="https://geozunac3536-jpg.github.io/3I_ATLAS_TCDS_arXiv_ready/">Paquete 3I/ATLAS</a></p></section><section class="linea" id="l-mente" style="--c:#6a4c99"><h3>Mente, biología e IA</h3><p class="cuenta">11 obras, 584 vistas</p><p>El marco aplicado a cognición, interfaces humano–IA, biofísica y estructuras de proteínas y péptidos.</p><p class="mas-vistas">Más consultadas</p><ol><li><a href="https://doi.org/10.5281/zenodo.18194091">OMNIKERNEL-A Evaluator (NO-SIM) v5: Geometry-Only van der Waals Overlap Auditor for Protein Structures</a> <span class="dato">9 ene 2026, 104 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.17848167">La Sigma-Prosthesis: Validación de Interfaz Cognitiva Humano-IA basada en Métricas de Coherencia Q-Driven</a> <span class="dato">7 dic 2025, 69 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.17584199">La Mente</a> <span class="dato">11 nov 2025, 69 vistas</span></li></ol><p class="sitios"><a href="https://geozunac3536-jpg.github.io/Reloj-Causal-Humano-TCDS/">Reloj causal humano</a><a href="https://geozunac3536-jpg.github.io/OMNIKERNEL-A-Evaluator-NO-SIM-v5-Geometry-Only-van-der-Waals-Overlap-Auditor-for-Protein-Structures/">Evaluador de proteínas</a></p></section><section class="linea" id="l-derecho" style="--c:#7d5f0c"><h3>Integridad digital y derecho</h3><p class="cuenta">5 obras, 250 vistas</p><p>Identidad criptográficamente sellada, derechos ARCO frente a sistemas automatizados y límites de los sellos de integridad como prueba. Incluye la trazabilidad pública de solicitudes de transparencia y de procedimientos.</p><p class="mas-vistas">Más consultadas</p><ol><li><a href="https://doi.org/10.5281/zenodo.20332221">EL TERCER GEMELO DIGITAL</a> <span class="dato">16 nov 2026, 73 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.20331855">El Tercer Gemelo Digital: Efectos reales de la identidad criptográficamente sellada cuando el poder de decisión se traslada a sistemas de software</a> <span class="dato">21 may 2026, 61 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.20405450">Insuficiencia Material de ARCO en Ecosistemas Automatizados</a> <span class="dato">27 may 2026, 54 vistas</span></li></ol><p class="sitios"><a href="https://geozunac3536-jpg.github.io/trazabilidad_pnt/">Trazabilidad PNT</a><a href="https://geozunac3536-jpg.github.io/trazabilidad_procedimientos/">Trazabilidad de procedimientos</a></p></section><section class="linea" id="l-metodo" style="--c:#4f5a67"><h3>Método y proyecto</h3><p class="cuenta">11 obras, 544 vistas</p><p>Canon operacional, protocolo E-Veto, entornos reproducibles, licencias y documentos del proyecto.</p><p class="mas-vistas">Más consultadas</p><ol><li><a href="https://doi.org/10.5281/zenodo.17504242">Presentacion de &quot;LA TEORÍA CROMODINÁMICA SINCRÓNICA&quot;</a> <span class="dato">2 nov 2025, 117 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.17848364">Canon Operacional TCDS 2025</a> <span class="dato">7 dic 2025, 95 vistas</span></li><li><a href="https://doi.org/10.5281/zenodo.17494316">TCDS-Σ Business Plan &amp; Dossier (Dual License, GA4, Web Vitals)</a> <span class="dato">31 oct 2025, 64 vistas</span></li></ol><p class="sitios"><a href="https://geozunac3536-jpg.github.io/TCDS-/">Canon operacional</a><a href="https://geozunac3536-jpg.github.io/TCDS-OmniKernel/">OmniKernel</a><a href="https://geozunac3536-jpg.github.io/Las-Sigma-Metrics/">Σ-metrics</a><a href="https://geozunac3536-jpg.github.io/TCDS-LICENCIAS/">Licencias</a></p></section></div>
+    </section>
+
+    <section class="bloque" id="obras" aria-labelledby="h-obras">
+      <h2 id="h-obras">Todas las obras</h2>
+      <p class="texto">Una fila por obra. El DOI que se muestra es el de concepto: siempre lleva a la versión más reciente.</p>
+      <div class="controles">
+        <label>Buscar en títulos<input type="search" id="buscar" placeholder="Por ejemplo: sincronón, Puebla, ARCO"></label>
+        <label>Ordenar por<select id="orden">
+          <option value="f">Fecha, más reciente primero</option>
+          <option value="v">Vistas</option>
+          <option value="d">Descargas</option>
+        </select></label>
+        <span id="conteo" aria-live="polite"></span>
+      </div>
+      <div class="tabla">
+        <table>
+          <thead><tr><th scope="col">Obra</th><th scope="col">Línea</th><th scope="col">Tipo</th><th scope="col" class="n">Fecha</th><th scope="col" class="n">Vistas</th><th scope="col" class="n">Descargas</th></tr></thead>
+          <tbody id="cuerpo">
+<tr data-l="derecho" data-f="2026-11-16" data-v="73" data-d="11"><td class="t"><a href="https://doi.org/10.5281/zenodo.20332221">EL TERCER GEMELO DIGITAL</a><span class="doi">10.5281/zenodo.20332221, 2 versiones</span></td><td><i class="pt" style="background:#7d5f0c"></i>Integridad digital y derecho</td><td>Software</td><td class="n">16 nov 2026</td><td class="n">73</td><td class="n">11</td></tr>
+<tr data-l="fisica" data-f="2026-09-11" data-v="21" data-d="47"><td class="t"><a href="https://doi.org/10.5281/zenodo.22702133">TCDS-WARP-drive: Teoría Cromodinámica Sincrónica — Propagación de Estado y Límites Causales en la Métrica de Alcubierre</a><span class="doi">10.5281/zenodo.22702133</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">11 sep 2026</td><td class="n">21</td><td class="n">47</td></tr>
+<tr data-l="fisica" data-f="2026-09-07" data-v="25" data-d="36"><td class="t"><a href="https://doi.org/10.5281/zenodo.22639219">Teoría Cromodinámica Sincrónica — TCDS: Pipeline de relación H–LI</a><span class="doi">10.5281/zenodo.22639219</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">7 sep 2026</td><td class="n">25</td><td class="n">36</td></tr>
+<tr data-l="derecho" data-f="2026-08-04" data-v="24" data-d="3"><td class="t"><a href="https://doi.org/10.5281/zenodo.21795242">Confusión de capas epistemológicas: Integridad criptográfica frente a legitimidad jurídica en decisiones administrativas automatizadas</a><span class="doi">10.5281/zenodo.21795242</span></td><td><i class="pt" style="background:#7d5f0c"></i>Integridad digital y derecho</td><td>Preprint</td><td class="n">4 ago 2026</td><td class="n">24</td><td class="n">3</td></tr>
+<tr data-l="fisica" data-f="2026-07-22" data-v="24" data-d="20"><td class="t"><a href="https://doi.org/10.5281/zenodo.21498969">Un sistema canónico de unidades y un protocolo de validación computacional cross-dominio para la Ley del Balance Coherencial Universal</a><span class="doi">10.5281/zenodo.21498969</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">22 jul 2026</td><td class="n">24</td><td class="n">20</td></tr>
+<tr data-l="derecho" data-f="2026-07-21" data-v="38" data-d="59"><td class="t"><a href="https://doi.org/10.5281/zenodo.21464490">Integrity versus reproducibility in cryptographic seals of AI-generated artifacts: three failure modes, a verification protocol, and its application to this document</a><span class="doi">10.5281/zenodo.21464490</span></td><td><i class="pt" style="background:#7d5f0c"></i>Integridad digital y derecho</td><td>Preprint</td><td class="n">21 jul 2026</td><td class="n">38</td><td class="n">59</td></tr>
+<tr data-l="derecho" data-f="2026-05-27" data-v="54" data-d="34"><td class="t"><a href="https://doi.org/10.5281/zenodo.20405450">Insuficiencia Material de ARCO en Ecosistemas Automatizados</a><span class="doi">10.5281/zenodo.20405450</span></td><td><i class="pt" style="background:#7d5f0c"></i>Integridad digital y derecho</td><td>Preprint</td><td class="n">27 may 2026</td><td class="n">54</td><td class="n">34</td></tr>
+<tr data-l="derecho" data-f="2026-05-21" data-v="61" data-d="46"><td class="t"><a href="https://doi.org/10.5281/zenodo.20331855">El Tercer Gemelo Digital: Efectos reales de la identidad criptográficamente sellada cuando el poder de decisión se traslada a sistemas de software</a><span class="doi">10.5281/zenodo.20331855</span></td><td><i class="pt" style="background:#7d5f0c"></i>Integridad digital y derecho</td><td>Preprint</td><td class="n">21 may 2026</td><td class="n">61</td><td class="n">46</td></tr>
+<tr data-l="mente" data-f="2026-05-01" data-v="46" data-d="42"><td class="t"><a href="https://doi.org/10.5281/zenodo.19938818">Colapso de Fase Sincrónica: Termodinámica de la Voluntad. Una Arquitectura Matemática para la Manifestación de Realidad en Sistemas Complejos Adaptativos</a><span class="doi">10.5281/zenodo.19938818</span></td><td><i class="pt" style="background:#6a4c99"></i>Mente, biología e IA</td><td>Preprint</td><td class="n">1 may 2026</td><td class="n">46</td><td class="n">42</td></tr>
+<tr data-l="sismo" data-f="2026-04-18" data-v="40" data-d="29"><td class="t"><a href="https://doi.org/10.5281/zenodo.19641036">La Gravedad como Inercia de Flujo de Sincronización (Σ) y la Resonancia Tectónica Inducida por la Cinemática del Sistema Solar</a><span class="doi">10.5281/zenodo.19641036</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Preprint</td><td class="n">18 abr 2026</td><td class="n">40</td><td class="n">29</td></tr>
+<tr data-l="sismo" data-f="2026-04-10" data-v="72" data-d="48"><td class="t"><a href="https://doi.org/10.5281/zenodo.19502273">OmniKernel GeoSigma-EVeto: Retrospective Validation of a Multi-Domain Tectonic Fragility Window System Against Three Global Megaseismic Events (2011–2025)</a><span class="doi">10.5281/zenodo.19502273</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Preprint</td><td class="n">10 abr 2026</td><td class="n">72</td><td class="n">48</td></tr>
+<tr data-l="metodo" data-f="2026-03-31" data-v="60" data-d="39"><td class="t"><a href="https://doi.org/10.5281/zenodo.19356328">Filtro de Honestidad para Sistemas Críticos: Protocolo E-Veto Canónico Unificado (TCDS v2.0)</a><span class="doi">10.5281/zenodo.19356328</span></td><td><i class="pt" style="background:#4f5a67"></i>Método y proyecto</td><td>Preprint</td><td class="n">31 mar 2026</td><td class="n">60</td><td class="n">39</td></tr>
+<tr data-l="metodo" data-f="2026-03-25" data-v="27" data-d="29"><td class="t"><a href="https://doi.org/10.5281/zenodo.19212366">Canon v2.0: Mapa Técnico TCDS Estándar y Fundamento Epistémico para la Reescritura Teórica del Corpus</a><span class="doi">10.5281/zenodo.19212366</span></td><td><i class="pt" style="background:#4f5a67"></i>Método y proyecto</td><td>Preprint</td><td class="n">25 mar 2026</td><td class="n">27</td><td class="n">29</td></tr>
+<tr data-l="fisica" data-f="2026-02-20" data-v="55" data-d="37"><td class="t"><a href="https://doi.org/10.5281/zenodo.18712552">Dossier Cronológico y Fundamentación Axiomática de la Teoría Cromodinámica Sincrónica (TCDS): Formalismo Lagrangiano y Extinción del Tiempo Causal</a><span class="doi">10.5281/zenodo.18712552</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">20 feb 2026</td><td class="n">55</td><td class="n">37</td></tr>
+<tr data-l="mente" data-f="2026-01-29" data-v="43" data-d="44"><td class="t"><a href="https://doi.org/10.5281/zenodo.18410837">In-Silico Library of Hydro-Optimized Peptide Constructs via Ontological Metrics (TCDS Genesis Dataset)</a><span class="doi">10.5281/zenodo.18410837</span></td><td><i class="pt" style="background:#6a4c99"></i>Mente, biología e IA</td><td>Preprint</td><td class="n">29 ene 2026</td><td class="n">43</td><td class="n">44</td></tr>
+<tr data-l="fisica" data-f="2026-01-20" data-v="46" data-d="8"><td class="t"><a href="https://doi.org/10.5281/zenodo.18308536">Invarianza Topológica en Núcleos Galácticos Activos (AGN): Unificación de Blazares y Cuásares bajo la Teoría Cromodinámica Sincrónica (TCDS)</a><span class="doi">10.5281/zenodo.18308536</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">20 ene 2026</td><td class="n">46</td><td class="n">8</td></tr>
+<tr data-l="fisica" data-f="2026-01-17" data-v="73" data-d="65"><td class="t"><a href="https://doi.org/10.5281/zenodo.18275756">Sincronización Topológica No-Hermítica como Invariante de Escala: Del Vórtice de Saturno al Confinamiento Cuántico</a><span class="doi">10.5281/zenodo.18275756</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">17 ene 2026</td><td class="n">73</td><td class="n">65</td></tr>
+<tr data-l="mente" data-f="2026-01-09" data-v="104" data-d="3"><td class="t"><a href="https://doi.org/10.5281/zenodo.18194091">OMNIKERNEL-A Evaluator (NO-SIM) v5: Geometry-Only van der Waals Overlap Auditor for Protein Structures</a><span class="doi">10.5281/zenodo.18194091</span></td><td><i class="pt" style="background:#6a4c99"></i>Mente, biología e IA</td><td>Preprint</td><td class="n">9 ene 2026</td><td class="n">104</td><td class="n">3</td></tr>
+<tr data-l="fisica" data-f="2026-01-06" data-v="25" data-d="26"><td class="t"><a href="https://doi.org/10.5281/zenodo.18160650">Fundamentos Ontológicos de la Teoría Cromodinámica Sincrónica (TCDS): Inestabilidad de la Antimateria y Dinámica Bifásica de la Coherencia.</a><span class="doi">10.5281/zenodo.18160650</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Dataset</td><td class="n">6 ene 2026</td><td class="n">25</td><td class="n">26</td></tr>
+<tr data-l="sismo" data-f="2025-12-31" data-v="41" data-d="8"><td class="t"><a href="https://doi.org/10.5281/zenodo.18111573">TCDS OMNIKERNEL v5.8.1 — Coherence-Driven Geophysical Escalation (Evidence-Only Release)</a><span class="doi">10.5281/zenodo.18111573</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Dataset</td><td class="n">31 dic 2025</td><td class="n">41</td><td class="n">8</td></tr>
+<tr data-l="sismo" data-f="2025-12-30" data-v="46" data-d="14"><td class="t"><a href="https://doi.org/10.5281/zenodo.18090967">TCDS Forensic Validation: Global-to-Regional Seismic Analysis with Entropy, Locking Index and E-Veto (December 2025)</a><span class="doi">10.5281/zenodo.18090967</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Dataset</td><td class="n">30 dic 2025</td><td class="n">46</td><td class="n">14</td></tr>
+<tr data-l="metodo" data-f="2025-12-28" data-v="37" data-d="36"><td class="t"><a href="https://doi.org/10.5281/zenodo.18079264">Artefacto Causal–Axiomático para la Protección Ontológica, la Reproducibilidad y la Falsación Absoluta entre Dominios Científicos</a><span class="doi">10.5281/zenodo.18079264</span></td><td><i class="pt" style="background:#4f5a67"></i>Método y proyecto</td><td>Preprint</td><td class="n">28 dic 2025</td><td class="n">37</td><td class="n">36</td></tr>
+<tr data-l="fisica" data-f="2025-12-27" data-v="30" data-d="31"><td class="t"><a href="https://doi.org/10.5281/zenodo.18065040">Ficha Técnica Actualizada del SINCRONÓN</a><span class="doi">10.5281/zenodo.18065040</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">27 dic 2025</td><td class="n">30</td><td class="n">31</td></tr>
+<tr data-l="fisica" data-f="2025-12-27" data-v="31" data-d="12"><td class="t"><a href="https://doi.org/10.5281/zenodo.18064996">TCDS y la Interacción Débil: Modelo Matemático Formal, Colapso de Coherencia y Aplicaciones en Ingeniería Nuclear Abstract</a><span class="doi">10.5281/zenodo.18064996</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Peer review</td><td class="n">27 dic 2025</td><td class="n">31</td><td class="n">12</td></tr>
+<tr data-l="fisica" data-f="2025-12-27" data-v="48" data-d="34"><td class="t"><a href="https://doi.org/10.5281/zenodo.18064957">K-Rate y Sigma K-Rate (κΣ): Definición Variacional, Protocolos de Validación y Calibración Empírica bajo la Teoría Cromodinámica Sincrónica</a><span class="doi">10.5281/zenodo.18064957</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">27 dic 2025</td><td class="n">48</td><td class="n">34</td></tr>
+<tr data-l="fisica" data-f="2025-12-27" data-v="39" data-d="25"><td class="t"><a href="https://doi.org/10.5281/zenodo.18064885">Neutrinos como Corriente de Fase Causal Mínima: Validación Inter-Escalar mediante el Triángulo de Falsación y el Protocolo LBCU</a><span class="doi">10.5281/zenodo.18064885</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">27 dic 2025</td><td class="n">39</td><td class="n">25</td></tr>
+<tr data-l="metodo" data-f="2025-12-24" data-v="27" data-d="6"><td class="t"><a href="https://doi.org/10.5281/zenodo.18049612">TCDS — Sistema reproducible de análisis con ejecución en Google Colab y sellado criptográfico</a><span class="doi">10.5281/zenodo.18049612</span></td><td><i class="pt" style="background:#4f5a67"></i>Método y proyecto</td><td>Software</td><td class="n">24 dic 2025</td><td class="n">27</td><td class="n">6</td></tr>
+<tr data-l="atlas" data-f="2025-12-16" data-v="69" data-d="60"><td class="t"><a href="https://doi.org/10.5281/zenodo.17948655">TCDS — Preregistro de Predicción Prospectiva Post-Perihelio para 3I/ATLAS (2025-12-16 a 2026-02-07 UTC)</a><span class="doi">10.5281/zenodo.17948655</span></td><td><i class="pt" style="background:#1c6f63"></i>3I/ATLAS</td><td>Preprint</td><td class="n">16 dic 2025</td><td class="n">69</td><td class="n">60</td></tr>
+<tr data-l="sismo" data-f="2025-12-13" data-v="37" data-d="55"><td class="t"><a href="https://doi.org/10.5281/zenodo.17923457">Demostración Operativa TRL-9 de un Sistema de Inteligencia Sísmica Multi-Física en Tiempo Real basado en Entropía de Señal, Clima Espacial y Estrés de Marea Lunar (TCDS–Hunter)</a><span class="doi">10.5281/zenodo.17923457</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Computational notebook</td><td class="n">13 dic 2025</td><td class="n">37</td><td class="n">55</td></tr>
+<tr data-l="sismo" data-f="2025-12-08" data-v="47" data-d="60"><td class="t"><a href="https://doi.org/10.5281/zenodo.17851889">Sistema activo en tiempo real de defensa Sísmica</a><span class="doi">10.5281/zenodo.17851889</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Dataset</td><td class="n">8 dic 2025</td><td class="n">47</td><td class="n">60</td></tr>
+<tr data-l="sismo" data-f="2025-12-08" data-v="43" data-d="88"><td class="t"><a href="https://doi.org/10.5281/zenodo.17851729">Sistema temprano de defensa Sísmica</a><span class="doi">10.5281/zenodo.17851729</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Preprint</td><td class="n">8 dic 2025</td><td class="n">43</td><td class="n">88</td></tr>
+<tr data-l="sismo" data-f="2025-12-08" data-v="60" data-d="27"><td class="t"><a href="https://doi.org/10.5281/zenodo.17851672">Sismos</a><span class="doi">10.5281/zenodo.17851672</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Dataset</td><td class="n">8 dic 2025</td><td class="n">60</td><td class="n">27</td></tr>
+<tr data-l="metodo" data-f="2025-12-07" data-v="95" data-d="66"><td class="t"><a href="https://doi.org/10.5281/zenodo.17848364">Canon Operacional TCDS 2025</a><span class="doi">10.5281/zenodo.17848364</span></td><td><i class="pt" style="background:#4f5a67"></i>Método y proyecto</td><td>Dataset</td><td class="n">7 dic 2025</td><td class="n">95</td><td class="n">66</td></tr>
+<tr data-l="mente" data-f="2025-12-07" data-v="69" data-d="38"><td class="t"><a href="https://doi.org/10.5281/zenodo.17848167">La Sigma-Prosthesis: Validación de Interfaz Cognitiva Humano-IA basada en Métricas de Coherencia Q-Driven</a><span class="doi">10.5281/zenodo.17848167</span></td><td><i class="pt" style="background:#6a4c99"></i>Mente, biología e IA</td><td>Technical note</td><td class="n">7 dic 2025</td><td class="n">69</td><td class="n">38</td></tr>
+<tr data-l="mente" data-f="2025-12-07" data-v="44" data-d="28"><td class="t"><a href="https://doi.org/10.5281/zenodo.17848080">TCDS-Bio: Isomorfismo Termodinámico entre Inflamación Sistémica, Fiebre y Expansión Cosmológica</a><span class="doi">10.5281/zenodo.17848080</span></td><td><i class="pt" style="background:#6a4c99"></i>Mente, biología e IA</td><td>Preprint</td><td class="n">7 dic 2025</td><td class="n">44</td><td class="n">28</td></tr>
+<tr data-l="fisica" data-f="2025-12-07" data-v="87" data-d="44"><td class="t"><a href="https://doi.org/10.5281/zenodo.17848029">Dualidad Cosmológica TCDS: La Energía Oscura como Sintropía del Desorden vs. El Sincronón como Mecanismo de Compresión Temporal</a><span class="doi">10.5281/zenodo.17848029</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">7 dic 2025</td><td class="n">87</td><td class="n">44</td></tr>
+<tr data-l="fisica" data-f="2025-12-07" data-v="88" data-d="51"><td class="t"><a href="https://doi.org/10.5281/zenodo.17847893">EL SINCRONÓN σ</a><span class="doi">10.5281/zenodo.17847893</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Working paper</td><td class="n">7 dic 2025</td><td class="n">88</td><td class="n">51</td></tr>
+<tr data-l="sismo" data-f="2025-11-30" data-v="57" data-d="101"><td class="t"><a href="https://doi.org/10.5281/zenodo.17769547">Validación Forense de Precursores Termodinámicos en la Nucleación del Sismo M7.1 (19-S Puebla-Morelos): El Paradigma TCDS y el Reloj Causal</a><span class="doi">10.5281/zenodo.17769547</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Preprint</td><td class="n">30 nov 2025</td><td class="n">57</td><td class="n">101</td></tr>
+<tr data-l="mente" data-f="2025-11-24" data-v="28" data-d="4"><td class="t"><a href="https://doi.org/10.5281/zenodo.17695154">TCDS_Reloj_Causal_v1.5 — Reloj Causal Humano (Σ-Metrics, Shannon Entropy &amp; Arnold Filter)</a><span class="doi">10.5281/zenodo.17695154</span></td><td><i class="pt" style="background:#6a4c99"></i>Mente, biología e IA</td><td>Software</td><td class="n">24 nov 2025</td><td class="n">28</td><td class="n">4</td></tr>
+<tr data-l="mente" data-f="2025-11-22" data-v="54" data-d="8"><td class="t"><a href="https://doi.org/10.5281/zenodo.17677863">TCDS_Reloj_Causal_v1.5 — Reloj Causal Humano (Filtro Shannon/Arnold, Σ-metrics y Sincronización Q-Driven)</a><span class="doi">10.5281/zenodo.17677863</span></td><td><i class="pt" style="background:#6a4c99"></i>Mente, biología e IA</td><td>Software</td><td class="n">22 nov 2025</td><td class="n">54</td><td class="n">8</td></tr>
+<tr data-l="sismo" data-f="2025-11-14" data-v="35" data-d="8"><td class="t"><a href="https://doi.org/10.5281/zenodo.17606031">Evento Cero TCDS — Índice t_C Puebla–Morelos (2017)</a><span class="doi">10.5281/zenodo.17606031</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Software</td><td class="n">14 nov 2025</td><td class="n">35</td><td class="n">8</td></tr>
+<tr data-l="sismo" data-f="2025-11-14" data-v="61" data-d="8"><td class="t"><a href="https://doi.org/10.5281/zenodo.17605697">Evento Cero TCDS — Índice t_C Regional del Sismo M7.1 Puebla–Morelos (2017): Implementación Operacional en Termux–Android</a><span class="doi">10.5281/zenodo.17605697</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Dataset</td><td class="n">14 nov 2025</td><td class="n">61</td><td class="n">8</td></tr>
+<tr data-l="atlas" data-f="2025-11-12" data-v="21" data-d="68"><td class="t"><a href="https://doi.org/10.5281/zenodo.17585130">Predicciones 3I ATLAS</a><span class="doi">10.5281/zenodo.17585130</span></td><td><i class="pt" style="background:#1c6f63"></i>3I/ATLAS</td><td>Preprint</td><td class="n">12 nov 2025</td><td class="n">21</td><td class="n">68</td></tr>
+<tr data-l="mente" data-f="2025-11-11" data-v="37" data-d="11"><td class="t"><a href="https://doi.org/10.5281/zenodo.17584491">MENTE TCDS</a><span class="doi">10.5281/zenodo.17584491</span></td><td><i class="pt" style="background:#6a4c99"></i>Mente, biología e IA</td><td>Software</td><td class="n">11 nov 2025</td><td class="n">37</td><td class="n">11</td></tr>
+<tr data-l="mente" data-f="2025-11-11" data-v="49" data-d="10"><td class="t"><a href="https://doi.org/10.5281/zenodo.17584449">Paquete de estudio TCDS sobre La Mente</a><span class="doi">10.5281/zenodo.17584449</span></td><td><i class="pt" style="background:#6a4c99"></i>Mente, biología e IA</td><td>Preprint</td><td class="n">11 nov 2025</td><td class="n">49</td><td class="n">10</td></tr>
+<tr data-l="mente" data-f="2025-11-11" data-v="69" data-d="35"><td class="t"><a href="https://doi.org/10.5281/zenodo.17584199">La Mente</a><span class="doi">10.5281/zenodo.17584199</span></td><td><i class="pt" style="background:#6a4c99"></i>Mente, biología e IA</td><td>Preprint</td><td class="n">11 nov 2025</td><td class="n">69</td><td class="n">35</td></tr>
+<tr data-l="fisica" data-f="2025-11-10" data-v="176" data-d="107"><td class="t"><a href="https://doi.org/10.5281/zenodo.17570392">Reloj Causal TCDS y Segundo Coherencial Predictivo (SCP)</a><span class="doi">10.5281/zenodo.17570392</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">10 nov 2025</td><td class="n">176</td><td class="n">107</td></tr>
+<tr data-l="atlas" data-f="2025-11-09" data-v="35" data-d="8"><td class="t"><a href="https://doi.org/10.5281/zenodo.17562116">Predicciones espectroscópicas y composición del objeto interestelar 3I/ATLAS</a><span class="doi">10.5281/zenodo.17562116</span></td><td><i class="pt" style="background:#1c6f63"></i>3I/ATLAS</td><td>Software</td><td class="n">9 nov 2025</td><td class="n">35</td><td class="n">8</td></tr>
+<tr data-l="atlas" data-f="2025-11-09" data-v="105" data-d="77"><td class="t"><a href="https://doi.org/10.5281/zenodo.17561710">3I ATLAS FRACTURA POR CHOQUE TÉRMICO</a><span class="doi">10.5281/zenodo.17561710</span></td><td><i class="pt" style="background:#1c6f63"></i>3I/ATLAS</td><td>Preprint</td><td class="n">9 nov 2025</td><td class="n">105</td><td class="n">77</td></tr>
+<tr data-l="atlas" data-f="2025-11-08" data-v="55" data-d="13"><td class="t"><a href="https://doi.org/10.5281/zenodo.17560069">TCDS 31 ATLAS PREDICCION</a><span class="doi">10.5281/zenodo.17560069</span></td><td><i class="pt" style="background:#1c6f63"></i>3I/ATLAS</td><td>Dataset</td><td class="n">8 nov 2025</td><td class="n">55</td><td class="n">13</td></tr>
+<tr data-l="atlas" data-f="2025-11-08" data-v="30" data-d="9"><td class="t"><a href="https://doi.org/10.5281/zenodo.17555758">TCDS 3I ATLAS VALIDACION 2025</a><span class="doi">10.5281/zenodo.17555758</span></td><td><i class="pt" style="background:#1c6f63"></i>3I/ATLAS</td><td>Dataset</td><td class="n">8 nov 2025</td><td class="n">30</td><td class="n">9</td></tr>
+<tr data-l="fisica" data-f="2025-11-07" data-v="78" data-d="129"><td class="t"><a href="https://doi.org/10.5281/zenodo.17555260">El Pivote Metrológico TCDS: Del Tiempo Pasivo (t_M) al Segundo Coherencial Predictivo (t_C)</a><span class="doi">10.5281/zenodo.17555260</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">7 nov 2025</td><td class="n">78</td><td class="n">129</td></tr>
+<tr data-l="fisica" data-f="2025-11-05" data-v="36" data-d="65"><td class="t"><a href="https://doi.org/10.5281/zenodo.17529309">La Entropia causal</a><span class="doi">10.5281/zenodo.17529309</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Dataset</td><td class="n">5 nov 2025</td><td class="n">36</td><td class="n">65</td></tr>
+<tr data-l="fisica" data-f="2025-11-04" data-v="88" data-d="177"><td class="t"><a href="https://doi.org/10.5281/zenodo.17520490">Inversion de Fase de la TCDS</a><span class="doi">10.5281/zenodo.17520490</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">4 nov 2025</td><td class="n">88</td><td class="n">177</td></tr>
+<tr data-l="fisica" data-f="2025-11-03" data-v="66" data-d="134"><td class="t"><a href="https://doi.org/10.5281/zenodo.17510315">Puentes Físicos</a><span class="doi">10.5281/zenodo.17510315</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">3 nov 2025</td><td class="n">66</td><td class="n">134</td></tr>
+<tr data-l="sismo" data-f="2025-11-02" data-v="31" data-d="10"><td class="t"><a href="https://doi.org/10.5281/zenodo.17507621">TCDS — Sistema Predictivo Sísmico Σ-Predictivo: Validación Empírica del Campo de Coherencia en la Tierra</a><span class="doi">10.5281/zenodo.17507621</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Dataset</td><td class="n">2 nov 2025</td><td class="n">31</td><td class="n">10</td></tr>
+<tr data-l="fisica" data-f="2025-11-02" data-v="56" data-d="46"><td class="t"><a href="https://doi.org/10.5281/zenodo.17505874">Teoría TCDS</a><span class="doi">10.5281/zenodo.17505874</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Dataset</td><td class="n">2 nov 2025</td><td class="n">56</td><td class="n">46</td></tr>
+<tr data-l="sismo" data-f="2025-11-02" data-v="18" data-d="8"><td class="t"><a href="https://doi.org/10.5281/zenodo.17505339">Sistema predictivo de defensa Sísmica 2.1</a><span class="doi">10.5281/zenodo.17505339</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Dataset</td><td class="n">2 nov 2025</td><td class="n">18</td><td class="n">8</td></tr>
+<tr data-l="metodo" data-f="2025-11-02" data-v="117" data-d="8"><td class="t"><a href="https://doi.org/10.5281/zenodo.17504242">Presentacion de &quot;LA TEORÍA CROMODINÁMICA SINCRÓNICA&quot;</a><span class="doi">10.5281/zenodo.17504242</span></td><td><i class="pt" style="background:#4f5a67"></i>Método y proyecto</td><td>Dataset</td><td class="n">2 nov 2025</td><td class="n">117</td><td class="n">8</td></tr>
+<tr data-l="metodo" data-f="2025-11-01" data-v="22" data-d="10"><td class="t"><a href="https://doi.org/10.5281/zenodo.17498199">TCDS-LICENCIAS: Licencias del Proyecto TCDS</a><span class="doi">10.5281/zenodo.17498199</span></td><td><i class="pt" style="background:#4f5a67"></i>Método y proyecto</td><td>Software</td><td class="n">1 nov 2025</td><td class="n">22</td><td class="n">10</td></tr>
+<tr data-l="metodo" data-f="2025-10-31" data-v="64" data-d="17"><td class="t"><a href="https://doi.org/10.5281/zenodo.17494316">TCDS-Σ Business Plan &amp; Dossier (Dual License, GA4, Web Vitals)</a><span class="doi">10.5281/zenodo.17494316, 2 versiones</span></td><td><i class="pt" style="background:#4f5a67"></i>Método y proyecto</td><td>Publication</td><td class="n">31 oct 2025</td><td class="n">64</td><td class="n">17</td></tr>
+<tr data-l="metodo" data-f="2025-10-31" data-v="34" data-d="7"><td class="t"><a href="https://doi.org/10.5281/zenodo.17491111">TCDS_Gradiente_Economico</a><span class="doi">10.5281/zenodo.17491111</span></td><td><i class="pt" style="background:#4f5a67"></i>Método y proyecto</td><td>Software</td><td class="n">31 oct 2025</td><td class="n">34</td><td class="n">7</td></tr>
+<tr data-l="fisica" data-f="2025-10-30" data-v="60" data-d="20"><td class="t"><a href="https://doi.org/10.5281/zenodo.17450138">Torque Coherencial</a><span class="doi">10.5281/zenodo.17450138, 2 versiones</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">30 oct 2025</td><td class="n">60</td><td class="n">20</td></tr>
+<tr data-l="metodo" data-f="2025-10-29" data-v="27" data-d="38"><td class="t"><a href="https://doi.org/10.5281/zenodo.17470631">TCDS_GOOGLE_SMETRICS</a><span class="doi">10.5281/zenodo.17470631</span></td><td><i class="pt" style="background:#4f5a67"></i>Método y proyecto</td><td>Preprint</td><td class="n">29 oct 2025</td><td class="n">27</td><td class="n">38</td></tr>
+<tr data-l="fisica" data-f="2025-10-28" data-v="87" data-d="10"><td class="t"><a href="https://doi.org/10.5281/zenodo.17469326">Estudio científico TCDS — Estructura Σ–χ y validación multidominio</a><span class="doi">10.5281/zenodo.17469326</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Software</td><td class="n">28 oct 2025</td><td class="n">87</td><td class="n">10</td></tr>
+<tr data-l="mente" data-f="2025-10-28" data-v="41" data-d="73"><td class="t"><a href="https://doi.org/10.5281/zenodo.17462749">Experimentacion y valodacion de SIMBIOSIS HUMANO IA</a><span class="doi">10.5281/zenodo.17462749</span></td><td><i class="pt" style="background:#6a4c99"></i>Mente, biología e IA</td><td>Dataset</td><td class="n">28 oct 2025</td><td class="n">41</td><td class="n">73</td></tr>
+<tr data-l="metodo" data-f="2025-10-26" data-v="34" data-d="19"><td class="t"><a href="https://doi.org/10.5281/zenodo.17450557">Manifiesto Científicos y Ontológicos</a><span class="doi">10.5281/zenodo.17450557</span></td><td><i class="pt" style="background:#4f5a67"></i>Método y proyecto</td><td>Dataset</td><td class="n">26 oct 2025</td><td class="n">34</td><td class="n">19</td></tr>
+<tr data-l="fisica" data-f="2025-10-26" data-v="35" data-d="18"><td class="t"><a href="https://doi.org/10.5281/zenodo.17447771">Velocidad de la Luz y la Metrica</a><span class="doi">10.5281/zenodo.17447771</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Dataset</td><td class="n">26 oct 2025</td><td class="n">35</td><td class="n">18</td></tr>
+<tr data-l="fisica" data-f="2025-10-26" data-v="43" data-d="58"><td class="t"><a href="https://doi.org/10.5281/zenodo.17447330">Torque coherencial</a><span class="doi">10.5281/zenodo.17447330</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">26 oct 2025</td><td class="n">43</td><td class="n">58</td></tr>
+<tr data-l="fisica" data-f="2025-10-25" data-v="208" data-d="278"><td class="t"><a href="https://doi.org/10.5281/zenodo.17443585">Paradigma FÍSICA</a><span class="doi">10.5281/zenodo.17443585</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">25 oct 2025</td><td class="n">208</td><td class="n">278</td></tr>
+<tr data-l="atlas" data-f="2025-09-29" data-v="111" data-d="15"><td class="t"><a href="https://doi.org/10.5281/zenodo.17224905">3IATLAS</a><span class="doi">10.5281/zenodo.17224905</span></td><td><i class="pt" style="background:#1c6f63"></i>3I/ATLAS</td><td>Preprint</td><td class="n">29 sep 2025</td><td class="n">111</td><td class="n">15</td></tr>
+<tr data-l="atlas" data-f="2025-09-18" data-v="126" data-d="17"><td class="t"><a href="https://doi.org/10.5281/zenodo.17148572">CROMODINÁMICA Y PREDICCIONES de 3I ATLAS</a><span class="doi">10.5281/zenodo.17148572</span></td><td><i class="pt" style="background:#1c6f63"></i>3I/ATLAS</td><td>Preprint</td><td class="n">18 sep 2025</td><td class="n">126</td><td class="n">17</td></tr>
+<tr data-l="sismo" data-f="2025-10-27" data-v="247" data-d="145"><td class="t"><a href="https://doi.org/10.5281/zenodo.17451372">Sistema predictivo de defensa Sísmica</a><span class="doi">10.5281/zenodo.17451372, 4 versiones</span></td><td><i class="pt" style="background:#9e3449"></i>Sismología</td><td>Dataset</td><td class="n">2025</td><td class="n">247</td><td class="n">145</td></tr>
+<tr data-l="fisica" data-f="2025-10-27" data-v="106" data-d="121"><td class="t"><a href="https://doi.org/10.5281/zenodo.17447862">Teoría Cromodinámica Sincrónica</a><span class="doi">10.5281/zenodo.17447862, 2 versiones</span></td><td><i class="pt" style="background:#2b4796"></i>Física y coherencia</td><td>Preprint</td><td class="n">2025</td><td class="n">106</td><td class="n">121</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <details>
+        <summary>Otros 17 DOI declarados en ORCID</summary>
+        <p class="dato">Publicaciones de repositorios de GitHub y conjuntos de datos cuyo registro en Zenodo no declara el ORCID del autor. Otros 8 registros de ORCID no tienen DOI.</p>
+        <ul><li><a href="https://doi.org/10.5281/zenodo.17458954">COHERENCIA UNIVERSAL</a> <span class="dato">10.5281/zenodo.17458954</span></li><li><a href="https://doi.org/10.5281/zenodo.17459148">Compendio de Investigaciónes TCDS</a> <span class="dato">10.5281/zenodo.17459148</span></li><li><a href="https://doi.org/10.5281/zenodo.17498171">Estudio de la Conciencia</a> <span class="dato">10.5281/zenodo.17498171</span></li><li><a href="https://doi.org/10.5281/zenodo.17560149">geozunac3536-jpg/3I_ATLAS_TCDS_arXiv_ready: Predicción Post Perihelio 3I ATLAS</a> <span class="dato">10.5281/zenodo.17560149</span></li><li><a href="https://doi.org/10.5281/zenodo.17462568">geozunac3536-jpg/LBCU: TCDS v1.0.0: Teoría Operacional y Compendio Inicial</a> <span class="dato">10.5281/zenodo.17462568</span></li><li><a href="https://doi.org/10.5281/zenodo.17504507">geozunac3536-jpg/Proyecto_TCDS: 🧭 TCDS — Núcleo Teórico y Auditoría Trazable (v1.0.0)</a> <span class="dato">10.5281/zenodo.17504507</span></li><li><a href="https://doi.org/10.5281/zenodo.17463045">geozunac3536-jpg/TCDS-NODO: Paradigma falsable de coherencia universal derivado del marco TCDS</a> <span class="dato">10.5281/zenodo.17463045</span></li><li><a href="https://doi.org/10.5281/zenodo.17450326">geozunac3536-jpg/TCDS-Portal-de-Documentos: Portal de Documentos e investigaciones TCDS</a> <span class="dato">10.5281/zenodo.17450326</span></li><li><a href="https://doi.org/10.5281/zenodo.17452046">geozunac3536-jpg/TCDS-SISTEMA-PREDICTIVO: Cromodinámicasincrónica</a> <span class="dato">10.5281/zenodo.17452046</span></li><li><a href="https://doi.org/10.5281/zenodo.17463490">geozunac3536-jpg/TCDS-SISTEMA-PREDICTIVO: TCDS v1.0.0: Teoría Operacional y Compendio Inicial</a> <span class="dato">10.5281/zenodo.17463490</span></li><li><a href="https://doi.org/10.5281/zenodo.17460101">geozunac3536-jpg/TCDS-Teoria-Operacional: TCDS v1.0.0: Teoría Operacional y Compendio Inicial</a> <span class="dato">10.5281/zenodo.17460101</span></li><li><a href="https://doi.org/10.5281/zenodo.17450317">geozunac3536-jpg/TCDS-UNIFICADO: Cromodinámicasincrónica</a> <span class="dato">10.5281/zenodo.17450317</span></li><li><a href="https://doi.org/10.5281/zenodo.17462595">geozunac3536-jpg/TCDS-UNIFICADO: TCDS v1.0.0: Teoría Operacional y Compendio Inicial</a> <span class="dato">10.5281/zenodo.17462595</span></li><li><a href="https://doi.org/10.5281/zenodo.17526186">geozunac3536-jpg/TCDS_Sismo_Sigma_Predictivo: &gt; Sistema Predictivo Sísmico TCDS — Análisis coherencial basado en el campo Σ</a> <span class="dato">10.5281/zenodo.17526186</span></li><li><a href="https://doi.org/10.5281/zenodo.17530264">geozunac3536-jpg/Teoria_de_la_cromodinamica_sincronica: Teoría Operacional y Compendio</a> <span class="dato">10.5281/zenodo.17530264</span></li><li><a href="https://doi.org/10.5281/zenodo.17458693">SigmaFET_TCDS</a> <span class="dato">10.5281/zenodo.17458693</span></li><li><a href="https://doi.org/10.5281/zenodo.17458809">TCDS — Métricas y Protocolos Canónicos</a> <span class="dato">10.5281/zenodo.17458809</span></li></ul>
+      </details>
+    </section>
+
+    <section class="bloque" id="cifras" aria-labelledby="h-cifras">
+      <h2 id="h-cifras">Cómo leer estas cifras</h2>
+      <div class="dos">
+        <div>
+          <h3>Qué miden</h3>
+          <ul>
+            <li>Vistas y descargas son los contadores de Zenodo para todas las versiones de cada obra. Miden consulta, no aceptación científica.</li>
+            <li>La línea de cada obra se asigna por palabras de su título; es una guía de lectura, no una clasificación editorial.</li>
+            <li>Obras en Zenodo que aún no figuran en ORCID: <a href="https://doi.org/10.5281/zenodo.21795242">Confusión de capas epistemológicas: Integridad criptográfica frente a legitimidad jurídica en decisiones administrativas automatizadas</a>; <a href="https://doi.org/10.5281/zenodo.18064885">Neutrinos como Corriente de Fase Causal Mínima: Validación Inter-Escalar mediante el Triángulo de Falsación y el Protocolo LBCU</a>.</li>
+          </ul>
+        </div>
+        <div><h3>Corte del 16 de noviembre de 2026</h3><ul><li>De los 179 DOI revisados, ninguno recibía citas desde DOI de terceros (DataCite y OpenCitations). DataCite marca citas en 19 DOI, pero esas relaciones van de un DOI propio a otro.</li><li>Internet Archive tenía 9 direcciones de este dominio, capturadas entre el 8 de febrero de 2026 y el 17 de febrero de 2026; de los 74 registros de Zenodo, 11 tenían copia archivada.</li><li>OpenAlex no respondió en ese corte, así que no hay cifra de citas de esa fuente.</li></ul><p class="dato">Fuente: <a href="datos/instantaneas/huella_20261116.json">huella_20261116.json</a>, SHA-256 <code>aecd9bf6261b7e349a21cf933a518e236ecd67c69dbee7ef7ff37f33e001b1e3</code></p></div>
+      </div>
+    </section>
+
+    <section class="bloque" id="citar" aria-labelledby="h-citar">
+      <h2 id="h-citar">Cómo citar</h2>
+      <p class="texto">Cite cada obra por su propio DOI. Para el conjunto del proyecto TCDS se usa el canon operacional:</p>
+      <pre class="cita" id="cita">Carrasco Ozuna, G. (2025). Canon Operacional TCDS 2025 [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.17848364</pre>
+      <button type="button" class="copiar" data-c="cita">Copiar cita</button>
+    </section>
+
+    <section class="bloque" id="datos" aria-labelledby="h-datos">
+      <h2 id="h-datos">Datos abiertos y actualización</h2>
+      <div class="dos">
+        <div>
+          <p>Esta página se genera a partir de archivos que cualquiera puede descargar:</p>
+          <ul>
+            <li><a href="datos/zenodo.json">zenodo.json</a>: una entrada por obra con DOI, versiones y métricas.</li>
+            <li><a href="datos/orcid.json">orcid.json</a>: las obras del perfil ORCID.</li>
+            <li><a href="datos/estado.json">estado.json</a>: fecha de corte, totales y fuentes consultadas.</li>
+          </ul>
+          <p>Cortes completos anteriores, con citas y archivo web:</p>
+          <ul><li><a href="datos/instantaneas/dois_20261116.csv">dois_20261116.csv</a></li><li><a href="datos/instantaneas/huella_20261116.json">huella_20261116.json</a></li></ul>
+        </div>
+        <div>
+          <p>Cada actualización consulta la API de Zenodo y la de ORCID, regenera la página y queda en el historial del repositorio. Si una fuente no responde, la página conserva el último corte válido.</p>
+          <p><a href="https://github.com/geozunac3536-jpg/geozunac3536-jpg.github.io">Código y historial en GitHub</a></p>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer style="margin-top: 4rem; padding: 2rem 1rem; border-top: 1px solid var(--border-soft); background: #020205; text-align: center;">
-    <p style="font-size: 0.85rem; color: var(--fg);">
-      <strong>MOTOR SINCRÓNICO DE LUZ (MSL)</strong><br>
-      Arquitectura de Soberanía Causal | Ciudad de México, 2025
-    </p>
-    
-    <div style="margin-top: 1rem; display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap;">
-      <a href="TERMS_OF_ACCESS.md" target="_blank" style="font-size: 0.75rem; color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--muted);">
-        ⚖️ Protocolo de Acceso &amp; Términos Legales
-      </a>
-      <a href="https://github.com/geozunac3536-jpg/TCDS-OmniKernel/blob/main/LICENSE" target="_blank" style="font-size: 0.75rem; color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--muted);">
-        🛡️ Licencia Dual (Open/Commercial)
-      </a>
-    </div>
-
-    <p style="margin-top: 1.5rem; font-size: 0.7rem; color: #444;">
-      Este portal cumple con los estándares de indexación semántica TRL-9.<br>
-      ID del Nodo: <code>GE0-MSL-WEB-01</code>
-    </p>
+  <footer>
+    <p>Genaro Carrasco Ozuna, 2026. Cada obra conserva la licencia declarada en su registro de Zenodo.</p>
+    <p><a href="TERMS_OF_ACCESS.md">Términos de acceso</a>&emsp;<a href="https://github.com/geozunac3536-jpg/TCDS-OmniKernel/blob/main/LICENSE">Licencia dual TCDS</a>&emsp;<a href="https://geozunac3536-jpg.github.io/Indice-de-DOI/">Índice de DOI anterior</a></p>
   </footer>
+</div>
 
+<script>
+(function(){
+  var cuerpo=document.getElementById('cuerpo'), filas=[].slice.call(cuerpo.rows);
+  var buscar=document.getElementById('buscar'), orden=document.getElementById('orden'), conteo=document.getElementById('conteo');
+  var reg=document.getElementById('registro'), botones=[].slice.call(document.querySelectorAll('.ley'));
+  var trazos=[].slice.call(document.querySelectorAll('.sismo a'));
+  var activas={};
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+  function aplicar(){
+    var q=norm(buscar.value.trim()), hay=Object.keys(activas).length>0, n=0;
+    filas.forEach(function(f){
+      var ok=(!hay||activas[f.dataset.l])&&(!q||norm(f.cells[0].textContent).indexOf(q)>-1);
+      f.hidden=!ok; if(ok)n++;
+    });
+    reg.classList.toggle('filtrado',hay);
+    trazos.forEach(function(t){t.classList.toggle('on',!!activas[t.dataset.l]);});
+    conteo.textContent=n===filas.length?n+' obras':n+' de '+filas.length+' obras';
+  }
+  function ordenar(){
+    var k=orden.value;
+    filas.sort(function(a,b){
+      if(k==='f')return (b.dataset.f||'').localeCompare(a.dataset.f||'');
+      return (+b.dataset[k])-(+a.dataset[k]);
+    }).forEach(function(f){cuerpo.appendChild(f);});
+  }
+  botones.forEach(function(b){b.addEventListener('click',function(){
+    var l=b.dataset.l, on=b.getAttribute('aria-pressed')!=='true';
+    b.setAttribute('aria-pressed',on); if(on)activas[l]=1; else delete activas[l]; aplicar();
+  });});
+  buscar.addEventListener('input',aplicar); orden.addEventListener('change',function(){ordenar();aplicar();});
+  document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+    var t=document.getElementById(b.dataset.c).textContent;
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Cita copiada';},function(){b.textContent='Seleccione y copie el texto';});
+  });});
+  ordenar(); aplicar();
+})();
+</script>
+</body>
+</html>

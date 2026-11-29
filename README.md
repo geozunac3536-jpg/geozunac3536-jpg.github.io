@@ -1,62 +1,33 @@
-# 🌐 TCDS PORTAL OFICIAL | CANON OPERACIONAL (WEB NODE)
+# geozunac3536-jpg.github.io
 
-[![DOI Maestro](https://zenodo.org/badge/DOI/10.5281/zenodo.17848365.svg)](https://doi.org/10.5281/zenodo.17848365)
-[![Web Status](https://img.shields.io/website?down_color=red&down_message=Offline&up_color=success&up_message=Online%20(TRL-9)&url=https%3A%2F%2Fgeozunac3536-jpg.github.io%2FIndice-de-DOI%2F)](https://geozunac3536-jpg.github.io/Indice-de-DOI/)
-[![Semantic Web](https://img.shields.io/badge/Schema.org-JSON--LD%20Indexed-blue)](https://geozunac3536-jpg.github.io/Indice-de-DOI/)
+Página raíz del dominio de **Genaro Carrasco Ozuna** ([ORCID 0009-0005-6358-9910](https://orcid.org/0009-0005-6358-9910), ResearcherID OSH-8541-2025).
 
-### 📡 Descripción del Nodo
-Este repositorio aloja el código fuente y la arquitectura de despliegue del **Portal Oficial de la Teoría Cromodinámica Sincrónica (TCDS)**.
-Funciona como el **Punto de Acceso Unificado** para la auditoría científica, indexación semántica y distribución de activos de propiedad intelectual bajo el estándar **TRL-9 (System Proven in Operational Environment)**.
+Reúne todas las obras con DOI depositadas en Zenodo, con sus métricas públicas, agrupadas en seis líneas de trabajo: física y coherencia (TCDS), sismología, 3I/ATLAS, mente, biología e IA, integridad digital y derecho, y método y proyecto. Cada obra enlaza a su DOI de concepto, que siempre resuelve a la versión más reciente.
 
-> **🔗 ACCESO AL PORTAL DEPLOYED:** [**https://geozunac3536-jpg.github.io/Indice-de-DOI/**](https://geozunac3536-jpg.github.io/Indice-de-DOI/)
+Sitio: <https://geozunac3536-jpg.github.io/>
 
----
+## Cómo se construye
 
-## 🏛️ ARQUITECTURA DE INFORMACIÓN
+| Archivo | Qué hace |
+| :--- | :--- |
+| `scripts/actualizar_datos.py` | Consulta la API de Zenodo (registros cuyo creador declara el ORCID) y la API pública de ORCID. Escribe `datos/zenodo.json`, `datos/orcid.json` y `datos/estado.json`. Si una fuente falla, no toca nada. |
+| `scripts/generar_portal.py` | Genera `index.html` (con datos estructurados schema.org) y actualiza la fecha de la raíz en `sitemap.xml`. |
+| `scripts/plantilla_portal.html` | Diseño de la página. |
+| `datos/instantaneas/` | Cortes completos anteriores (citas DataCite/OpenCitations, Internet Archive). La página cita el más reciente con su SHA-256. |
 
-El sitio web está estructurado para servir a tres audiencias críticas mediante una inyección de metadatos `application/ld+json` (Linked Data) que vincula los siguientes activos:
+Para actualizar:
 
-### 1. EL CANON CIENTÍFICO (The Core)
-Documentación fundamental validada y depositada en CERN/Zenodo.
+```bash
+python3 scripts/actualizar_datos.py
+python3 scripts/generar_portal.py
+```
 
-| VECTOR ($\chi$) | TÍTULO DEL ACTIVO | DOI (ENLACE PERMANENTE) |
-| :--- | :--- | :--- |
-| **CANON** | **Canon Operacional Maestro (2025)** | [`10.5281/zenodo.17848365`](https://doi.org/10.5281/zenodo.17848365) |
-| **FÍSICA** | **El Sincronón ($\sigma$)** | [`10.5281/zenodo.17847894`](https://doi.org/10.5281/zenodo.17847894) |
-| **COSMOS** | **Dualidad $\sigma \leftrightarrow \Lambda$** | [`10.5281/zenodo.17848030`](https://doi.org/10.5281/zenodo.17848030) |
-| **BIO** | **TCDS-Bio (Inflamación/Expansión)** | [`10.5281/zenodo.17848081`](https://doi.org/10.5281/zenodo.17848081) |
-| **IA** | **Evento Cero ($\Sigma$-Prosthesis)** | [`10.5281/zenodo.17848168`](https://doi.org/10.5281/zenodo.17848168) |
+Para agregar un corte completo, copie el archivo `huella_AAAAMMDD.json` a `datos/instantaneas/` y regenere.
 
-### 2. INFRAESTRUCTURA DE CÓDIGO (The Engine)
-Enlaces a los repositorios satélite que alimentan la evidencia del portal.
+## Rastreadores
 
-* **[TCDS-OmniKernel](https://github.com/geozunac3536-jpg/TCDS-OmniKernel):** Repositorio matriz con los algoritmos `Hunter_V14`, `LBCU` y `Σ-Metrics`.
-* **[LBCU Libraries](https://github.com/geozunac3536-jpg/LBCU):** Librerías de cálculo físico.
-* **[TCDS-Sistema-Predictivo](https://github.com/geozunac3536-jpg/TCDS-SISTEMA-PREDICTIVO):** Arquitectura de defensa sísmica.
+`robots.txt` abre el dominio a buscadores, índices académicos y archivos web, y excluye las carpetas de expedientes de `trazabilidad_procedimientos/` (solo su índice público queda abierto).
 
----
+## Licencias
 
-## 🔐 PROTOCOLO DE SEGURIDAD Y LICENCIAS
-
-El contenido desplegado en este portal web se rige por el **Acuerdo de Licencia Dual TCDS**:
-
-1.  **OPEN ACCESS (CC BY-NC-SA 4.0):** Para validación académica, revisión por pares y divulgación científica. Requiere atribución del DOI Maestro.
-2.  **COMMERCIAL RESTRICTED:** El uso de los datos para sistemas de alerta temprana en tiempo real, especulación financiera o infraestructura crítica requiere un **Token de Auditoría** emitido por **Motor Sincrónico de Luz (MSL)**.
-
----
-
-## 🛠️ TECNOLOGÍA DEL PORTAL
-
-Este nodo web utiliza tecnologías de **Web Semántica** para garantizar la interoperabilidad con sistemas de indexación académica (Google Scholar, Mendeley, ACS):
-
-* **HTML5 / CSS3:** Diseño de alto contraste para legibilidad en campo.
-* **JSON-LD:** Inyección de grafos de conocimiento (Schema.org/Dataset).
-* **GitHub Pages:** Despliegue estático de alta disponibilidad.
-
----
-
-<div align="center">
-  <strong>MOTOR SINCRÓNICO DE LUZ (MSL)</strong><br>
-  <em>Arquitectura: Genaro Carrasco Ozuna (ORCID: 0009-0005-6358-9910)</em><br>
-  Ciudad de México, 2025
-</div>
+Cada obra conserva la licencia declarada en su registro de Zenodo. Ver también [TERMS_OF_ACCESS.md](TERMS_OF_ACCESS.md) y la [licencia dual TCDS](https://github.com/geozunac3536-jpg/TCDS-OmniKernel/blob/main/LICENSE).

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genaro Carrasco Ozuna — obras con DOI y trazabilidad</title>
+<meta name="description" content="%%meta_desc%%">
+<meta name="author" content="Genaro Carrasco Ozuna">
+<meta name="google-site-verification" content="t0QWqtxVGe5st6Ep3SPxR-gTxS7iTOJmuEgFg8bBda0">
+<meta name="dcterms.modified" content="%%corte_iso%%">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M1 16h8l3-9 4 18 3-13 2 4h10%22 fill=%22none%22 stroke=%22%2318222e%22 stroke-width=%223%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
+<link rel="canonical" href="https://geozunac3536-jpg.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">%%ld%%</script>
+<style>
+:root{
+  --papel:#eef1f4; --hoja:#f8fafb; --tinta:#18222e; --tenue:#55616f;
+  --regla:#c9d1da; --rejilla:#dde3ea; --enlace:#2b4796;
+  --serif:"Spectral",Georgia,serif; --sans:"Atkinson Hyperlegible",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 1.0625rem/1.65 var(--serif)}
+a{color:var(--enlace);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--enlace);outline-offset:2px;border-radius:2px}
+.envoltura{max-width:1120px;margin:0 auto;padding:0 1.5rem}
+.texto{max-width:68ch}
+
+/* barra */
+.barra{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;
+  padding:1.1rem 0;font:400 .9rem/1.4 var(--sans);color:var(--tenue)}
+.barra nav{display:flex;gap:1.1rem;flex-wrap:wrap}
+.barra a{color:var(--tinta);text-decoration:none}
+.barra a:hover{text-decoration:underline}
+
+/* cabecera */
+.cabeza{padding:3.2rem 0 1.4rem}
+h1{font:600 clamp(2.5rem,6.4vw,4.6rem)/1.02 var(--serif);letter-spacing:-.02em;margin:0 0 1.1rem}
+.cabeza p{font-size:1.2rem;line-height:1.55;margin:0 0 .8rem}
+.ids{font:400 .95rem/1.6 var(--sans);color:var(--tenue);margin-top:1rem}
+.ids a{margin-right:1.1rem;white-space:nowrap}
+
+/* registro */
+.registro{margin:2rem 0 0;padding:1.2rem 0 1rem;border-top:2px solid var(--tinta)}
+.tambor{background:var(--hoja);border:1px solid var(--regla);border-radius:3px;
+  background-image:repeating-linear-gradient(to bottom,transparent 0 22px,var(--rejilla) 22px 23px);padding:.4rem .2rem 0;overflow-x:auto}
+.sismo{display:block;width:100%;min-width:760px;height:clamp(190px,26vw,250px)}
+.sismo .mes{stroke:var(--regla);stroke-width:1;vector-effect:non-scaling-stroke}
+.sismo .mes-t{font:400 11px var(--sans);fill:var(--tenue)}
+.sismo .base{stroke:var(--tinta);stroke-width:1;vector-effect:non-scaling-stroke}
+.sismo path{fill:none;stroke-width:1.6;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:opacity .2s}
+.sismo a:hover path,.sismo a:focus path{stroke-width:3}
+.filtrado .sismo a path{opacity:.12}
+.filtrado .sismo a.on path{opacity:1}
+.pie-registro{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-top:.8rem}
+.pie-registro p{margin:0;font:400 .95rem/1.5 var(--sans);color:var(--tenue);max-width:60ch}
+.leyenda{display:flex;flex-wrap:wrap;gap:.35rem .5rem;margin:.9rem 0 0}
+.ley{font:400 .9rem/1 var(--sans);color:var(--tinta);background:transparent;border:1px solid var(--regla);
+  border-radius:2rem;padding:.45rem .8rem;cursor:pointer;display:inline-flex;align-items:center;gap:.45rem}
+.ley i{width:.7rem;height:.7rem;border-radius:50%;display:inline-block}
+.ley span{color:var(--tenue)}
+.ley[aria-pressed="true"]{background:var(--tinta);color:var(--hoja);border-color:var(--tinta)}
+.ley[aria-pressed="true"] span{color:var(--regla)}
+.cifras{font-size:1.15rem;margin:1.6rem 0 0}
+.cifras strong{font-weight:600}
+
+/* secciones */
+section.bloque{padding:3.2rem 0 0}
+h2{font:500 1.9rem/1.2 var(--serif);letter-spacing:-.01em;margin:0 0 .5rem}
+h2+p{margin-top:0;color:var(--tenue)}
+h3{font:600 1.2rem/1.3 var(--serif);margin:0 0 .3rem}
+
+/* líneas */
+.lineas{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:2.2rem 2.4rem;margin-top:1.6rem}
+.linea{border-top:3px solid var(--c);padding-top:.9rem}
+.linea .cuenta{font:400 .9rem var(--sans);color:var(--tenue);margin:0 0 .5rem}
+.linea p{margin:0 0 .7rem;font-size:1rem}
+.linea .mas-vistas{font:700 .85rem var(--sans);margin:.9rem 0 .3rem}
+.linea ol{margin:0;padding-left:1.2rem;font-size:.97rem}
+.linea li{margin-bottom:.45rem}
+.dato{font:400 .85rem/1.4 var(--sans);color:var(--tenue)}
+.linea li .dato{display:block}
+.sitios{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font:400 .9rem var(--sans);margin-top:.8rem!important}
+
+/* catálogo */
+.controles{display:flex;gap:.8rem 1.2rem;flex-wrap:wrap;align-items:end;margin:1.2rem 0 .8rem;font:400 .9rem var(--sans)}
+.controles label{display:flex;flex-direction:column;gap:.25rem;color:var(--tenue)}
+.controles input,.controles select{font:400 1rem var(--sans);color:var(--tinta);background:var(--hoja);
+  border:1px solid var(--regla);border-radius:3px;padding:.5rem .65rem;min-width:15rem}
+#conteo{color:var(--tenue);margin-left:auto}
+.tabla{overflow-x:auto;background:var(--hoja);border:1px solid var(--regla);border-radius:3px}
+table{border-collapse:collapse;width:100%;font:400 .92rem/1.4 var(--sans)}
+th{text-align:left;font-weight:700;padding:.7rem .8rem;border-bottom:2px solid var(--tinta);white-space:nowrap;position:sticky;top:0;background:var(--hoja)}
+td{padding:.65rem .8rem;border-bottom:1px solid var(--rejilla);vertical-align:top}
+td.t{min-width:22rem;font-family:var(--serif);font-size:1rem}
+td.t a{color:var(--tinta);text-decoration:none}
+td.t a:hover{color:var(--enlace);text-decoration:underline}
+.doi{display:block;font:400 .8rem var(--sans);color:var(--tenue);margin-top:.15rem}
+.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pt{width:.6rem;height:.6rem;border-radius:50%;display:inline-block;margin-right:.4rem}
+tr[hidden]{display:none}
+details{margin-top:1.6rem;background:var(--hoja);border:1px solid var(--regla);border-radius:3px;padding:.9rem 1.1rem}
+summary{cursor:pointer;font:700 .95rem var(--sans)}
+details ul{margin:.8rem 0 .2rem;padding-left:1.1rem;font-size:.97rem}
+details li{margin-bottom:.4rem}
+
+/* lectura, cita, datos */
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2.4rem}
+.dos ul{padding-left:1.1rem;margin:.4rem 0 .8rem}
+.dos li{margin-bottom:.55rem}
+code{font-size:.82em;word-break:break-all}
+pre.cita{white-space:pre-wrap;font:400 .98rem/1.6 var(--serif);background:var(--hoja);border-left:3px solid var(--tinta);padding:.9rem 1.1rem;margin:.6rem 0}
+button.copiar{font:400 .9rem var(--sans);background:transparent;border:1px solid var(--tinta);color:var(--tinta);border-radius:2rem;padding:.4rem .9rem;cursor:pointer}
+
+footer{margin-top:4rem;border-top:1px solid var(--regla);padding:1.6rem 0 2.4rem;font:400 .9rem/1.6 var(--sans);color:var(--tenue)}
+footer p{margin:0 0 .4rem}
+
+@media (max-width:640px){
+  body{font-size:1rem}
+  .cabeza{padding-top:1.8rem}
+  .cabeza p{font-size:1.08rem}
+  #conteo{margin-left:0}
+  .controles input,.controles select{min-width:0;width:100%}
+  .controles label{width:100%}
+  th:nth-child(3),td:nth-child(3){display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.barra nav,.controles,.leyenda,button{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="envoltura">
+  <header class="barra">
+    <span>geozunac3536-jpg.github.io</span>
+    <nav aria-label="Secciones">
+      <a href="#lineas">Líneas</a><a href="#obras">Obras</a><a href="#cifras">Cifras</a>
+      <a href="#citar">Citar</a><a href="#datos">Datos</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="cabeza">
+      <h1>Genaro Carrasco Ozuna</h1>
+      <div class="texto">
+        <p>Investigación independiente sobre la Teoría Cromodinámica Sincrónica (TCDS) y sus aplicaciones a sismología, astrofísica y cognición, y sobre integridad digital y derecho de acceso a la información.</p>
+        <p>Aquí está cada obra publicada con DOI, con las métricas que reporta la fuente. Todo enlaza al registro original para que pueda verificarse.</p>
+      </div>
+      <p class="ids">
+        <a href="https://orcid.org/0009-0005-6358-9910">ORCID 0009-0005-6358-9910</a>
+        <a href="https://www.webofscience.com/wos/author/rid/OSH-8541-2025">ResearcherID OSH-8541-2025</a>
+        <a href="https://zenodo.org/search?q=creators.orcid%3A%220009-0005-6358-9910%22">Zenodo</a>
+        <a href="https://github.com/geozunac3536-jpg">GitHub</a>
+      </p>
+    </div>
+
+    <figure class="registro" id="registro">
+      <div class="tambor">
+%%sismo%%
+      </div>
+      <figcaption class="pie-registro">
+        <p>Registro de publicación. Cada trazo es una obra en Zenodo, colocada en su fecha; la amplitud crece con las vistas. Toque un trazo para abrir su DOI; en pantallas angostas el registro se desliza de lado.</p>
+        <p>Corte del %%hoy%%.</p>
+      </figcaption>
+      <div class="leyenda" role="group" aria-label="Filtrar por línea de trabajo">%%leyenda%%</div>
+    </figure>
+
+    <p class="cifras texto"><strong>%%obras%% obras</strong> en Zenodo (%%versiones%% versiones) y <strong>%%n_orcid%% registros</strong> en ORCID. Entre todas suman <strong>%%vistas%% vistas</strong> y <strong>%%descargas%% descargas</strong> según los contadores públicos de Zenodo.</p>
+
+    <section class="bloque" id="lineas" aria-labelledby="h-lineas">
+      <h2 id="h-lineas">Líneas de trabajo</h2>
+      <p class="texto">Las obras se agrupan por tema a partir de su título. Cada línea enlaza a sus sitios de trabajo.</p>
+      <div class="lineas">%%lineas%%</div>
+    </section>
+
+    <section class="bloque" id="obras" aria-labelledby="h-obras">
+      <h2 id="h-obras">Todas las obras</h2>
+      <p class="texto">Una fila por obra. El DOI que se muestra es el de concepto: siempre lleva a la versión más reciente.</p>
+      <div class="controles">
+        <label>Buscar en títulos<input type="search" id="buscar" placeholder="Por ejemplo: sincronón, Puebla, ARCO"></label>
+        <label>Ordenar por<select id="orden">
+          <option value="f">Fecha, más reciente primero</option>
+          <option value="v">Vistas</option>
+          <option value="d">Descargas</option>
+        </select></label>
+        <span id="conteo" aria-live="polite"></span>
+      </div>
+      <div class="tabla">
+        <table>
+          <thead><tr><th scope="col">Obra</th><th scope="col">Línea</th><th scope="col">Tipo</th><th scope="col" class="n">Fecha</th><th scope="col" class="n">Vistas</th><th scope="col" class="n">Descargas</th></tr></thead>
+          <tbody id="cuerpo">
+%%filas%%
+          </tbody>
+        </table>
+      </div>
+      <details>
+        <summary>Otros %%n_otros%% DOI declarados en ORCID</summary>
+        <p class="dato">Publicaciones de repositorios de GitHub y conjuntos de datos cuyo registro en Zenodo no declara el ORCID del autor. Otros %%sin_doi%% registros de ORCID no tienen DOI.</p>
+        <ul>%%otros%%</ul>
+      </details>
+    </section>
+
+    <section class="bloque" id="cifras" aria-labelledby="h-cifras">
+      <h2 id="h-cifras">Cómo leer estas cifras</h2>
+      <div class="dos">
+        <div>
+          <h3>Qué miden</h3>
+          <ul>
+            <li>Vistas y descargas son los contadores de Zenodo para todas las versiones de cada obra. Miden consulta, no aceptación científica.</li>
+            <li>La línea de cada obra se asigna por palabras de su título; es una guía de lectura, no una clasificación editorial.</li>
+            %%fuera%%
+          </ul>
+        </div>
+        <div>%%lectura%%</div>
+      </div>
+    </section>
+
+    <section class="bloque" id="citar" aria-labelledby="h-citar">
+      <h2 id="h-citar">Cómo citar</h2>
+      <p class="texto">Cite cada obra por su propio DOI. Para el conjunto del proyecto TCDS se usa el canon operacional:</p>
+      <pre class="cita" id="cita">Carrasco Ozuna, G. (2025). Canon Operacional TCDS 2025 [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.17848364</pre>
+      <button type="button" class="copiar" data-c="cita">Copiar cita</button>
+    </section>
+
+    <section class="bloque" id="datos" aria-labelledby="h-datos">
+      <h2 id="h-datos">Datos abiertos y actualización</h2>
+      <div class="dos">
+        <div>
+          <p>Esta página se genera a partir de archivos que cualquiera puede descargar:</p>
+          <ul>
+            <li><a href="datos/zenodo.json">zenodo.json</a>: una entrada por obra con DOI, versiones y métricas.</li>
+            <li><a href="datos/orcid.json">orcid.json</a>: las obras del perfil ORCID.</li>
+            <li><a href="datos/estado.json">estado.json</a>: fecha de corte, totales y fuentes consultadas.</li>
+          </ul>
+          <p>Cortes completos anteriores, con citas y archivo web:</p>
+          <ul>%%instantaneas%%</ul>
+        </div>
+        <div>
+          <p>Cada actualización consulta la API de Zenodo y la de ORCID, regenera la página y queda en el historial del repositorio. Si una fuente no responde, la página conserva el último corte válido.</p>
+          <p><a href="https://github.com/geozunac3536-jpg/geozunac3536-jpg.github.io">Código y historial en GitHub</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Genaro Carrasco Ozuna, %%anio%%. Cada obra conserva la licencia declarada en su registro de Zenodo.</p>
+    <p><a href="TERMS_OF_ACCESS.md">Términos de acceso</a>&emsp;<a href="https://github.com/geozunac3536-jpg/TCDS-OmniKernel/blob/main/LICENSE">Licencia dual TCDS</a>&emsp;<a href="https://geozunac3536-jpg.github.io/Indice-de-DOI/">Índice de DOI anterior</a></p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var cuerpo=document.getElementById('cuerpo'), filas=[].slice.call(cuerpo.rows);
+  var buscar=document.getElementById('buscar'), orden=document.getElementById('orden'), conteo=document.getElementById('conteo');
+  var reg=document.getElementById('registro'), botones=[].slice.call(document.querySelectorAll('.ley'));
+  var trazos=[].slice.call(document.querySelectorAll('.sismo a'));
+  var activas={};
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+  function aplicar(){
+    var q=norm(buscar.value.trim()), hay=Object.keys(activas).length>0, n=0;
+    filas.forEach(function(f){
+      var ok=(!hay||activas[f.dataset.l])&&(!q||norm(f.cells[0].textContent).indexOf(q)>-1);
+      f.hidden=!ok; if(ok)n++;
+    });
+    reg.classList.toggle('filtrado',hay);
+    trazos.forEach(function(t){t.classList.toggle('on',!!activas[t.dataset.l]);});
+    conteo.textContent=n===filas.length?n+' obras':n+' de '+filas.length+' obras';
+  }
+  function ordenar(){
+    var k=orden.value;
+    filas.sort(function(a,b){
+      if(k==='f')return (b.dataset.f||'').localeCompare(a.dataset.f||'');
+      return (+b.dataset[k])-(+a.dataset[k]);
+    }).forEach(function(f){cuerpo.appendChild(f);});
+  }
+  botones.forEach(function(b){b.addEventListener('click',function(){
+    var l=b.dataset.l, on=b.getAttribute('aria-pressed')!=='true';
+    b.setAttribute('aria-pressed',on); if(on)activas[l]=1; else delete activas[l]; aplicar();
+  });});
+  buscar.addEventListener('input',aplicar); orden.addEventListener('change',function(){ordenar();aplicar();});
+  document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+    var t=document.getElementById(b.dataset.c).textContent;
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Cita copiada';},function(){b.textContent='Seleccione y copie el texto';});
+  });});
+  ordenar(); aplicar();
+})();
+</script>
+</body>
+</html>

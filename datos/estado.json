@@ -1,0 +1,13 @@
+{
+ "corte_utc": "2026-11-29T12:46:11+00:00",
+ "orcid": "0009-0005-6358-9910",
+ "zenodo_obras": 74,
+ "zenodo_versiones": 81,
+ "zenodo_vistas": 4396,
+ "zenodo_descargas": 3199,
+ "orcid_obras": 93,
+ "fuentes": [
+  "https://zenodo.org/api/records?q=creators.orcid:%220009-0005-6358-9910%22",
+  "https://pub.orcid.org/v3.0/0009-0005-6358-9910/works"
+ ]
+}

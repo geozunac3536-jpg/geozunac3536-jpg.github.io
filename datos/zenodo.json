@@ -1,0 +1,1489 @@
+[
+ {
+  "id": 24287686,
+  "doi": "10.5281/zenodo.24287686",
+  "conceptdoi": "10.5281/zenodo.20332221",
+  "titulo": "EL TERCER GEMELO DIGITAL",
+  "version": "v1.1.0",
+  "tipo": "Software",
+  "publicado": "2026-11-16",
+  "licencia": "cc-by-nc-sa-4.0",
+  "versiones": 2,
+  "dois_version": [
+   "10.5281/zenodo.20332222",
+   "10.5281/zenodo.24287686"
+  ],
+  "creado": "2026-11-16",
+  "vistas": 73,
+  "vistas_unicas": 56,
+  "descargas": 11,
+  "descargas_unicas": 11,
+  "url": "https://zenodo.org/records/24287686"
+ },
+ {
+  "id": 22702134,
+  "doi": "10.5281/zenodo.22702134",
+  "conceptdoi": "10.5281/zenodo.22702133",
+  "titulo": "TCDS-WARP-drive: Teoría Cromodinámica Sincrónica — Propagación de Estado y Límites Causales en la Métrica de Alcubierre",
+  "version": "v1.0",
+  "tipo": "Preprint",
+  "publicado": "2026-09-11",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.22702134"
+  ],
+  "creado": "2026-09-11",
+  "vistas": 21,
+  "vistas_unicas": 20,
+  "descargas": 47,
+  "descargas_unicas": 43,
+  "url": "https://zenodo.org/records/22702134"
+ },
+ {
+  "id": 22639220,
+  "doi": "10.5281/zenodo.22639220",
+  "conceptdoi": "10.5281/zenodo.22639219",
+  "titulo": "Teoría Cromodinámica Sincrónica — TCDS: Pipeline de relación H–LI",
+  "version": "v1.0",
+  "tipo": "Preprint",
+  "publicado": "2026-09-07",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.22639220"
+  ],
+  "creado": "2026-09-07",
+  "vistas": 25,
+  "vistas_unicas": 22,
+  "descargas": 36,
+  "descargas_unicas": 34,
+  "url": "https://zenodo.org/records/22639220"
+ },
+ {
+  "id": 21795243,
+  "doi": "10.5281/zenodo.21795243",
+  "conceptdoi": "10.5281/zenodo.21795242",
+  "titulo": "Confusión de capas epistemológicas: Integridad criptográfica frente a legitimidad jurídica en decisiones administrativas automatizadas",
+  "version": "v1.0",
+  "tipo": "Preprint",
+  "publicado": "2026-08-04",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.21795243"
+  ],
+  "creado": "2026-08-04",
+  "vistas": 24,
+  "vistas_unicas": 21,
+  "descargas": 3,
+  "descargas_unicas": 3,
+  "url": "https://zenodo.org/records/21795243"
+ },
+ {
+  "id": 21498970,
+  "doi": "10.5281/zenodo.21498970",
+  "conceptdoi": "10.5281/zenodo.21498969",
+  "titulo": "Un sistema canónico de unidades y un protocolo de validación computacional cross-dominio para la Ley del Balance Coherencial Universal",
+  "version": "v1.0",
+  "tipo": "Preprint",
+  "publicado": "2026-07-22",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.21498970"
+  ],
+  "creado": "2026-07-22",
+  "vistas": 24,
+  "vistas_unicas": 23,
+  "descargas": 20,
+  "descargas_unicas": 20,
+  "url": "https://zenodo.org/records/21498970"
+ },
+ {
+  "id": 21464491,
+  "doi": "10.5281/zenodo.21464491",
+  "conceptdoi": "10.5281/zenodo.21464490",
+  "titulo": "Integrity versus reproducibility in cryptographic seals of AI-generated artifacts: three failure modes, a verification protocol, and its application to this document",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-07-21",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.21464491"
+  ],
+  "creado": "2026-07-21",
+  "vistas": 38,
+  "vistas_unicas": 37,
+  "descargas": 59,
+  "descargas_unicas": 58,
+  "url": "https://zenodo.org/records/21464491"
+ },
+ {
+  "id": 20405451,
+  "doi": "10.5281/zenodo.20405451",
+  "conceptdoi": "10.5281/zenodo.20405450",
+  "titulo": "Insuficiencia Material de ARCO en Ecosistemas Automatizados",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-05-27",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.20405451"
+  ],
+  "creado": "2026-05-27",
+  "vistas": 54,
+  "vistas_unicas": 47,
+  "descargas": 34,
+  "descargas_unicas": 29,
+  "url": "https://zenodo.org/records/20405451"
+ },
+ {
+  "id": 20331856,
+  "doi": "10.5281/zenodo.20331856",
+  "conceptdoi": "10.5281/zenodo.20331855",
+  "titulo": "El Tercer Gemelo Digital: Efectos reales de la identidad criptográficamente sellada cuando el poder de decisión se traslada a sistemas de software",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-05-21",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.20331856"
+  ],
+  "creado": "2026-05-21",
+  "vistas": 61,
+  "vistas_unicas": 56,
+  "descargas": 46,
+  "descargas_unicas": 43,
+  "url": "https://zenodo.org/records/20331856"
+ },
+ {
+  "id": 19938819,
+  "doi": "10.5281/zenodo.19938819",
+  "conceptdoi": "10.5281/zenodo.19938818",
+  "titulo": "Colapso de Fase Sincrónica: Termodinámica de la Voluntad. Una Arquitectura Matemática para la Manifestación de Realidad en Sistemas Complejos Adaptativos",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-05-01",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.19938819"
+  ],
+  "creado": "2026-05-01",
+  "vistas": 46,
+  "vistas_unicas": 40,
+  "descargas": 42,
+  "descargas_unicas": 33,
+  "url": "https://zenodo.org/records/19938819"
+ },
+ {
+  "id": 19641037,
+  "doi": "10.5281/zenodo.19641037",
+  "conceptdoi": "10.5281/zenodo.19641036",
+  "titulo": "La Gravedad como Inercia de Flujo de Sincronización (\\Sigma) y la Resonancia Tectónica Inducida por la Cinemática del Sistema Solar",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-04-18",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.19641037"
+  ],
+  "creado": "2026-04-18",
+  "vistas": 40,
+  "vistas_unicas": 40,
+  "descargas": 29,
+  "descargas_unicas": 27,
+  "url": "https://zenodo.org/records/19641037"
+ },
+ {
+  "id": 19502274,
+  "doi": "10.5281/zenodo.19502274",
+  "conceptdoi": "10.5281/zenodo.19502273",
+  "titulo": "OmniKernel GeoSigma-EVeto: Retrospective Validation of a Multi-Domain Tectonic Fragility Window System Against Three Global Megaseismic Events (2011–2025)",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-04-10",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.19502274"
+  ],
+  "creado": "2026-04-10",
+  "vistas": 72,
+  "vistas_unicas": 59,
+  "descargas": 48,
+  "descargas_unicas": 40,
+  "url": "https://zenodo.org/records/19502274"
+ },
+ {
+  "id": 19356329,
+  "doi": "10.5281/zenodo.19356329",
+  "conceptdoi": "10.5281/zenodo.19356328",
+  "titulo": "Filtro de Honestidad para Sistemas Críticos: Protocolo E-Veto Canónico Unificado (TCDS v2.0)",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-03-31",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.19356329"
+  ],
+  "creado": "2026-04-01",
+  "vistas": 60,
+  "vistas_unicas": 58,
+  "descargas": 39,
+  "descargas_unicas": 35,
+  "url": "https://zenodo.org/records/19356329"
+ },
+ {
+  "id": 19212367,
+  "doi": "10.5281/zenodo.19212367",
+  "conceptdoi": "10.5281/zenodo.19212366",
+  "titulo": "Canon v2.0: Mapa Técnico TCDS Estándar y Fundamento Epistémico para la Reescritura Teórica del Corpus",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-03-25",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.19212367"
+  ],
+  "creado": "2026-03-25",
+  "vistas": 27,
+  "vistas_unicas": 27,
+  "descargas": 29,
+  "descargas_unicas": 28,
+  "url": "https://zenodo.org/records/19212367"
+ },
+ {
+  "id": 18712553,
+  "doi": "10.5281/zenodo.18712553",
+  "conceptdoi": "10.5281/zenodo.18712552",
+  "titulo": "Dossier Cronológico y Fundamentación Axiomática de la Teoría Cromodinámica Sincrónica (TCDS): Formalismo Lagrangiano y Extinción del Tiempo Causal",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-02-20",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18712553"
+  ],
+  "creado": "2026-02-20",
+  "vistas": 55,
+  "vistas_unicas": 53,
+  "descargas": 37,
+  "descargas_unicas": 31,
+  "url": "https://zenodo.org/records/18712553"
+ },
+ {
+  "id": 18410838,
+  "doi": "10.5281/zenodo.18410838",
+  "conceptdoi": "10.5281/zenodo.18410837",
+  "titulo": "In-Silico Library of Hydro-Optimized Peptide Constructs via Ontological Metrics (TCDS Genesis Dataset)",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-01-29",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18410838"
+  ],
+  "creado": "2026-01-29",
+  "vistas": 43,
+  "vistas_unicas": 42,
+  "descargas": 44,
+  "descargas_unicas": 40,
+  "url": "https://zenodo.org/records/18410838"
+ },
+ {
+  "id": 18308537,
+  "doi": "10.5281/zenodo.18308537",
+  "conceptdoi": "10.5281/zenodo.18308536",
+  "titulo": "Invarianza Topológica en Núcleos Galácticos Activos (AGN): Unificación de Blazares y Cuásares bajo la Teoría Cromodinámica Sincrónica (TCDS)",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-01-20",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18308537"
+  ],
+  "creado": "2026-01-20",
+  "vistas": 46,
+  "vistas_unicas": 39,
+  "descargas": 8,
+  "descargas_unicas": 8,
+  "url": "https://zenodo.org/records/18308537"
+ },
+ {
+  "id": 18275757,
+  "doi": "10.5281/zenodo.18275757",
+  "conceptdoi": "10.5281/zenodo.18275756",
+  "titulo": "Sincronización Topológica No-Hermítica como Invariante de Escala: Del Vórtice de Saturno al Confinamiento Cuántico",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-01-17",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18275757"
+  ],
+  "creado": "2026-01-17",
+  "vistas": 73,
+  "vistas_unicas": 65,
+  "descargas": 65,
+  "descargas_unicas": 58,
+  "url": "https://zenodo.org/records/18275757"
+ },
+ {
+  "id": 18194092,
+  "doi": "10.5281/zenodo.18194092",
+  "conceptdoi": "10.5281/zenodo.18194091",
+  "titulo": "OMNIKERNEL-A Evaluator (NO-SIM) v5: Geometry-Only van der Waals Overlap Auditor for Protein Structures",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2026-01-09",
+  "licencia": "apache2.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18194092"
+  ],
+  "creado": "2026-01-09",
+  "vistas": 104,
+  "vistas_unicas": 96,
+  "descargas": 3,
+  "descargas_unicas": 3,
+  "url": "https://zenodo.org/records/18194092"
+ },
+ {
+  "id": 18160651,
+  "doi": "10.5281/zenodo.18160651",
+  "conceptdoi": "10.5281/zenodo.18160650",
+  "titulo": "Fundamentos Ontológicos de la Teoría Cromodinámica Sincrónica (TCDS): Inestabilidad de la Antimateria y Dinámica Bifásica de la Coherencia.",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2026-01-06",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18160651"
+  ],
+  "creado": "2026-01-06",
+  "vistas": 25,
+  "vistas_unicas": 25,
+  "descargas": 26,
+  "descargas_unicas": 26,
+  "url": "https://zenodo.org/records/18160651"
+ },
+ {
+  "id": 18111574,
+  "doi": "10.5281/zenodo.18111574",
+  "conceptdoi": "10.5281/zenodo.18111573",
+  "titulo": "TCDS OMNIKERNEL v5.8.1 — Coherence-Driven Geophysical Escalation (Evidence-Only Release)",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-12-31",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18111574"
+  ],
+  "creado": "2025-12-31",
+  "vistas": 41,
+  "vistas_unicas": 38,
+  "descargas": 8,
+  "descargas_unicas": 8,
+  "url": "https://zenodo.org/records/18111574"
+ },
+ {
+  "id": 18090968,
+  "doi": "10.5281/zenodo.18090968",
+  "conceptdoi": "10.5281/zenodo.18090967",
+  "titulo": "TCDS Forensic Validation: Global-to-Regional Seismic Analysis with Entropy, Locking Index and E-Veto (December 2025)",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-12-30",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18090968"
+  ],
+  "creado": "2025-12-30",
+  "vistas": 46,
+  "vistas_unicas": 43,
+  "descargas": 14,
+  "descargas_unicas": 11,
+  "url": "https://zenodo.org/records/18090968"
+ },
+ {
+  "id": 18079265,
+  "doi": "10.5281/zenodo.18079265",
+  "conceptdoi": "10.5281/zenodo.18079264",
+  "titulo": "Artefacto Causal–Axiomático para la Protección Ontológica, la Reproducibilidad y la Falsación Absoluta entre Dominios Científicos",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-12-28",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18079265"
+  ],
+  "creado": "2025-12-28",
+  "vistas": 37,
+  "vistas_unicas": 35,
+  "descargas": 36,
+  "descargas_unicas": 33,
+  "url": "https://zenodo.org/records/18079265"
+ },
+ {
+  "id": 18065041,
+  "doi": "10.5281/zenodo.18065041",
+  "conceptdoi": "10.5281/zenodo.18065040",
+  "titulo": "Ficha Técnica Actualizada del SINCRONÓN",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-12-27",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18065041"
+  ],
+  "creado": "2025-12-27",
+  "vistas": 30,
+  "vistas_unicas": 28,
+  "descargas": 31,
+  "descargas_unicas": 28,
+  "url": "https://zenodo.org/records/18065041"
+ },
+ {
+  "id": 18064997,
+  "doi": "10.5281/zenodo.18064997",
+  "conceptdoi": "10.5281/zenodo.18064996",
+  "titulo": "TCDS y la Interacción Débil: Modelo Matemático Formal, Colapso de Coherencia y Aplicaciones en Ingeniería Nuclear Abstract",
+  "version": null,
+  "tipo": "Peer review",
+  "publicado": "2025-12-27",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18064997"
+  ],
+  "creado": "2025-12-26",
+  "vistas": 31,
+  "vistas_unicas": 31,
+  "descargas": 12,
+  "descargas_unicas": 12,
+  "url": "https://zenodo.org/records/18064997"
+ },
+ {
+  "id": 18064958,
+  "doi": "10.5281/zenodo.18064958",
+  "conceptdoi": "10.5281/zenodo.18064957",
+  "titulo": "K-Rate y Sigma K-Rate ($\\kappa_\\Sigma$): Definición Variacional, Protocolos de Validación y Calibración Empírica bajo la Teoría Cromodinámica Sincrónica",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-12-27",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18064958"
+  ],
+  "creado": "2025-12-26",
+  "vistas": 48,
+  "vistas_unicas": 48,
+  "descargas": 34,
+  "descargas_unicas": 33,
+  "url": "https://zenodo.org/records/18064958"
+ },
+ {
+  "id": 18064886,
+  "doi": "10.5281/zenodo.18064886",
+  "conceptdoi": "10.5281/zenodo.18064885",
+  "titulo": "Neutrinos como Corriente de Fase Causal Mínima: Validación Inter-Escalar mediante el Triángulo de Falsación y el Protocolo LBCU",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-12-27",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18064886"
+  ],
+  "creado": "2025-12-26",
+  "vistas": 39,
+  "vistas_unicas": 39,
+  "descargas": 25,
+  "descargas_unicas": 23,
+  "url": "https://zenodo.org/records/18064886"
+ },
+ {
+  "id": 18049613,
+  "doi": "10.5281/zenodo.18049613",
+  "conceptdoi": "10.5281/zenodo.18049612",
+  "titulo": "TCDS — Sistema reproducible de análisis con ejecución en Google Colab y sellado criptográfico",
+  "version": "v1.0.0",
+  "tipo": "Software",
+  "publicado": "2025-12-24",
+  "licencia": "cc-by-nc-sa-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.18049613"
+  ],
+  "creado": "2025-12-24",
+  "vistas": 27,
+  "vistas_unicas": 24,
+  "descargas": 6,
+  "descargas_unicas": 6,
+  "url": "https://zenodo.org/records/18049613"
+ },
+ {
+  "id": 17948656,
+  "doi": "10.5281/zenodo.17948656",
+  "conceptdoi": "10.5281/zenodo.17948655",
+  "titulo": "TCDS — Preregistro de Predicción Prospectiva Post-Perihelio para 3I/ATLAS (2025-12-16 a 2026-02-07 UTC)",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-12-16",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17948656"
+  ],
+  "creado": "2025-12-16",
+  "vistas": 69,
+  "vistas_unicas": 64,
+  "descargas": 60,
+  "descargas_unicas": 54,
+  "url": "https://zenodo.org/records/17948656"
+ },
+ {
+  "id": 17923458,
+  "doi": "10.5281/zenodo.17923458",
+  "conceptdoi": "10.5281/zenodo.17923457",
+  "titulo": "Demostración Operativa TRL-9 de un Sistema de Inteligencia Sísmica Multi-Física en Tiempo Real basado en Entropía de Señal, Clima Espacial y Estrés de Marea Lunar (TCDS–Hunter)",
+  "version": null,
+  "tipo": "Computational notebook",
+  "publicado": "2025-12-13",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17923458"
+  ],
+  "creado": "2025-12-13",
+  "vistas": 37,
+  "vistas_unicas": 34,
+  "descargas": 55,
+  "descargas_unicas": 50,
+  "url": "https://zenodo.org/records/17923458"
+ },
+ {
+  "id": 17851890,
+  "doi": "10.5281/zenodo.17851890",
+  "conceptdoi": "10.5281/zenodo.17851889",
+  "titulo": "Sistema activo en tiempo real de defensa Sísmica",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-12-08",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17851890"
+  ],
+  "creado": "2025-12-08",
+  "vistas": 47,
+  "vistas_unicas": 45,
+  "descargas": 60,
+  "descargas_unicas": 60,
+  "url": "https://zenodo.org/records/17851890"
+ },
+ {
+  "id": 17851730,
+  "doi": "10.5281/zenodo.17851730",
+  "conceptdoi": "10.5281/zenodo.17851729",
+  "titulo": "Sistema temprano de defensa Sísmica",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-12-08",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17851730"
+  ],
+  "creado": "2025-12-08",
+  "vistas": 43,
+  "vistas_unicas": 41,
+  "descargas": 88,
+  "descargas_unicas": 88,
+  "url": "https://zenodo.org/records/17851730"
+ },
+ {
+  "id": 17851673,
+  "doi": "10.5281/zenodo.17851673",
+  "conceptdoi": "10.5281/zenodo.17851672",
+  "titulo": "Sismos",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-12-08",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17851673"
+  ],
+  "creado": "2025-12-08",
+  "vistas": 60,
+  "vistas_unicas": 53,
+  "descargas": 27,
+  "descargas_unicas": 27,
+  "url": "https://zenodo.org/records/17851673"
+ },
+ {
+  "id": 17848365,
+  "doi": "10.5281/zenodo.17848365",
+  "conceptdoi": "10.5281/zenodo.17848364",
+  "titulo": "Canon Operacional TCDS 2025",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-12-07",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17848365"
+  ],
+  "creado": "2025-12-07",
+  "vistas": 95,
+  "vistas_unicas": 92,
+  "descargas": 66,
+  "descargas_unicas": 66,
+  "url": "https://zenodo.org/records/17848365"
+ },
+ {
+  "id": 17848168,
+  "doi": "10.5281/zenodo.17848168",
+  "conceptdoi": "10.5281/zenodo.17848167",
+  "titulo": "La Sigma-Prosthesis: Validación de Interfaz Cognitiva Humano-IA basada en Métricas de Coherencia Q-Driven",
+  "version": null,
+  "tipo": "Technical note",
+  "publicado": "2025-12-07",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17848168"
+  ],
+  "creado": "2025-12-07",
+  "vistas": 69,
+  "vistas_unicas": 68,
+  "descargas": 38,
+  "descargas_unicas": 36,
+  "url": "https://zenodo.org/records/17848168"
+ },
+ {
+  "id": 17848081,
+  "doi": "10.5281/zenodo.17848081",
+  "conceptdoi": "10.5281/zenodo.17848080",
+  "titulo": "TCDS-Bio: Isomorfismo Termodinámico entre Inflamación Sistémica, Fiebre y Expansión Cosmológica",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-12-07",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17848081"
+  ],
+  "creado": "2025-12-07",
+  "vistas": 44,
+  "vistas_unicas": 43,
+  "descargas": 28,
+  "descargas_unicas": 28,
+  "url": "https://zenodo.org/records/17848081"
+ },
+ {
+  "id": 17848030,
+  "doi": "10.5281/zenodo.17848030",
+  "conceptdoi": "10.5281/zenodo.17848029",
+  "titulo": "Dualidad Cosmológica TCDS: La Energía Oscura como Sintropía del Desorden vs. El Sincronón como Mecanismo de Compresión Temporal",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-12-07",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17848030"
+  ],
+  "creado": "2025-12-07",
+  "vistas": 87,
+  "vistas_unicas": 87,
+  "descargas": 44,
+  "descargas_unicas": 43,
+  "url": "https://zenodo.org/records/17848030"
+ },
+ {
+  "id": 17847894,
+  "doi": "10.5281/zenodo.17847894",
+  "conceptdoi": "10.5281/zenodo.17847893",
+  "titulo": "EL SINCRONÓN σ",
+  "version": null,
+  "tipo": "Working paper",
+  "publicado": "2025-12-07",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17847894"
+  ],
+  "creado": "2025-12-07",
+  "vistas": 88,
+  "vistas_unicas": 88,
+  "descargas": 51,
+  "descargas_unicas": 47,
+  "url": "https://zenodo.org/records/17847894"
+ },
+ {
+  "id": 17769548,
+  "doi": "10.5281/zenodo.17769548",
+  "conceptdoi": "10.5281/zenodo.17769547",
+  "titulo": "Validación Forense de Precursores Termodinámicos en la Nucleación del Sismo M7.1 (19-S Puebla-Morelos): El Paradigma TCDS y el Reloj Causal",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-11-30",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17769548"
+  ],
+  "creado": "2025-11-30",
+  "vistas": 57,
+  "vistas_unicas": 53,
+  "descargas": 101,
+  "descargas_unicas": 94,
+  "url": "https://zenodo.org/records/17769548"
+ },
+ {
+  "id": 17695155,
+  "doi": "10.5281/zenodo.17695155",
+  "conceptdoi": "10.5281/zenodo.17695154",
+  "titulo": "TCDS_Reloj_Causal_v1.5 — Reloj Causal Humano (Σ-Metrics, Shannon Entropy & Arnold Filter)",
+  "version": "v1.5",
+  "tipo": "Software",
+  "publicado": "2025-11-24",
+  "licencia": "cc-by-nc-sa-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17695155"
+  ],
+  "creado": "2025-11-24",
+  "vistas": 28,
+  "vistas_unicas": 28,
+  "descargas": 4,
+  "descargas_unicas": 4,
+  "url": "https://zenodo.org/records/17695155"
+ },
+ {
+  "id": 17677864,
+  "doi": "10.5281/zenodo.17677864",
+  "conceptdoi": "10.5281/zenodo.17677863",
+  "titulo": "TCDS_Reloj_Causal_v1.5 — Reloj Causal Humano (Filtro Shannon/Arnold, Σ-metrics y Sincronización Q-Driven)",
+  "version": null,
+  "tipo": "Software",
+  "publicado": "2025-11-22",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17677864"
+  ],
+  "creado": "2025-11-22",
+  "vistas": 54,
+  "vistas_unicas": 45,
+  "descargas": 8,
+  "descargas_unicas": 8,
+  "url": "https://zenodo.org/records/17677864"
+ },
+ {
+  "id": 17606032,
+  "doi": "10.5281/zenodo.17606032",
+  "conceptdoi": "10.5281/zenodo.17606031",
+  "titulo": "Evento Cero TCDS — Índice t_C Puebla–Morelos (2017)",
+  "version": "v1.0.0",
+  "tipo": "Software",
+  "publicado": "2025-11-14",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17606032"
+  ],
+  "creado": "2025-11-14",
+  "vistas": 35,
+  "vistas_unicas": 34,
+  "descargas": 8,
+  "descargas_unicas": 8,
+  "url": "https://zenodo.org/records/17606032"
+ },
+ {
+  "id": 17605698,
+  "doi": "10.5281/zenodo.17605698",
+  "conceptdoi": "10.5281/zenodo.17605697",
+  "titulo": "Evento Cero TCDS — Índice t_C Regional del Sismo M7.1 Puebla–Morelos (2017): Implementación Operacional en Termux–Android",
+  "version": "V1.0.0",
+  "tipo": "Dataset",
+  "publicado": "2025-11-14",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17605698"
+  ],
+  "creado": "2025-11-14",
+  "vistas": 61,
+  "vistas_unicas": 57,
+  "descargas": 8,
+  "descargas_unicas": 8,
+  "url": "https://zenodo.org/records/17605698"
+ },
+ {
+  "id": 17585131,
+  "doi": "10.5281/zenodo.17585131",
+  "conceptdoi": "10.5281/zenodo.17585130",
+  "titulo": "Predicciones 3I ATLAS",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-11-12",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17585131"
+  ],
+  "creado": "2026-02-26",
+  "vistas": 21,
+  "vistas_unicas": 18,
+  "descargas": 68,
+  "descargas_unicas": 67,
+  "url": "https://zenodo.org/records/17585131"
+ },
+ {
+  "id": 17584492,
+  "doi": "10.5281/zenodo.17584492",
+  "conceptdoi": "10.5281/zenodo.17584491",
+  "titulo": "MENTE TCDS",
+  "version": null,
+  "tipo": "Software",
+  "publicado": "2025-11-11",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17584492"
+  ],
+  "creado": "2025-11-11",
+  "vistas": 37,
+  "vistas_unicas": 37,
+  "descargas": 11,
+  "descargas_unicas": 11,
+  "url": "https://zenodo.org/records/17584492"
+ },
+ {
+  "id": 17584450,
+  "doi": "10.5281/zenodo.17584450",
+  "conceptdoi": "10.5281/zenodo.17584449",
+  "titulo": "Paquete de estudio TCDS sobre La Mente",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-11-11",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17584450"
+  ],
+  "creado": "2025-11-11",
+  "vistas": 49,
+  "vistas_unicas": 47,
+  "descargas": 10,
+  "descargas_unicas": 10,
+  "url": "https://zenodo.org/records/17584450"
+ },
+ {
+  "id": 17584200,
+  "doi": "10.5281/zenodo.17584200",
+  "conceptdoi": "10.5281/zenodo.17584199",
+  "titulo": "La Mente",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-11-11",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17584200"
+  ],
+  "creado": "2025-11-11",
+  "vistas": 69,
+  "vistas_unicas": 69,
+  "descargas": 35,
+  "descargas_unicas": 34,
+  "url": "https://zenodo.org/records/17584200"
+ },
+ {
+  "id": 17570393,
+  "doi": "10.5281/zenodo.17570393",
+  "conceptdoi": "10.5281/zenodo.17570392",
+  "titulo": "\"Reloj Causal TCDS y Segundo Coherencial Predictivo (SCP)\",",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-11-10",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17570393"
+  ],
+  "creado": "2025-11-10",
+  "vistas": 176,
+  "vistas_unicas": 151,
+  "descargas": 107,
+  "descargas_unicas": 98,
+  "url": "https://zenodo.org/records/17570393"
+ },
+ {
+  "id": 17562117,
+  "doi": "10.5281/zenodo.17562117",
+  "conceptdoi": "10.5281/zenodo.17562116",
+  "titulo": "Predicciones espectroscópicas y composición del objeto interestelar 3I/ATLAS",
+  "version": "V1.0.0",
+  "tipo": "Software",
+  "publicado": "2025-11-09",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17562117"
+  ],
+  "creado": "2025-11-09",
+  "vistas": 35,
+  "vistas_unicas": 27,
+  "descargas": 8,
+  "descargas_unicas": 8,
+  "url": "https://zenodo.org/records/17562117"
+ },
+ {
+  "id": 17561711,
+  "doi": "10.5281/zenodo.17561711",
+  "conceptdoi": "10.5281/zenodo.17561710",
+  "titulo": "3I ATLAS FRACTURA POR CHOQUE TÉRMICO",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-11-09",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17561711"
+  ],
+  "creado": "2025-11-09",
+  "vistas": 105,
+  "vistas_unicas": 98,
+  "descargas": 77,
+  "descargas_unicas": 66,
+  "url": "https://zenodo.org/records/17561711"
+ },
+ {
+  "id": 17560070,
+  "doi": "10.5281/zenodo.17560070",
+  "conceptdoi": "10.5281/zenodo.17560069",
+  "titulo": "TCDS 31 ATLAS PREDICCION",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-11-08",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17560070"
+  ],
+  "creado": "2025-11-08",
+  "vistas": 55,
+  "vistas_unicas": 39,
+  "descargas": 13,
+  "descargas_unicas": 13,
+  "url": "https://zenodo.org/records/17560070"
+ },
+ {
+  "id": 17555759,
+  "doi": "10.5281/zenodo.17555759",
+  "conceptdoi": "10.5281/zenodo.17555758",
+  "titulo": "TCDS 3I ATLAS VALIDACION 2025",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-11-08",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17555759"
+  ],
+  "creado": "2025-11-08",
+  "vistas": 30,
+  "vistas_unicas": 29,
+  "descargas": 9,
+  "descargas_unicas": 9,
+  "url": "https://zenodo.org/records/17555759"
+ },
+ {
+  "id": 17555261,
+  "doi": "10.5281/zenodo.17555261",
+  "conceptdoi": "10.5281/zenodo.17555260",
+  "titulo": "El Pivote Metrológico TCDS: Del Tiempo Pasivo (t_M) al Segundo Coherencial Predictivo (t_C)",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-11-07",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17555261"
+  ],
+  "creado": "2025-11-07",
+  "vistas": 78,
+  "vistas_unicas": 74,
+  "descargas": 129,
+  "descargas_unicas": 121,
+  "url": "https://zenodo.org/records/17555261"
+ },
+ {
+  "id": 17529310,
+  "doi": "10.5281/zenodo.17529310",
+  "conceptdoi": "10.5281/zenodo.17529309",
+  "titulo": "La Entropia causal",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-11-05",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17529310"
+  ],
+  "creado": "2025-11-05",
+  "vistas": 36,
+  "vistas_unicas": 35,
+  "descargas": 65,
+  "descargas_unicas": 58,
+  "url": "https://zenodo.org/records/17529310"
+ },
+ {
+  "id": 17520491,
+  "doi": "10.5281/zenodo.17520491",
+  "conceptdoi": "10.5281/zenodo.17520490",
+  "titulo": "Inversion de Fase de la TCDS",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-11-04",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17520491"
+  ],
+  "creado": "2025-11-04",
+  "vistas": 88,
+  "vistas_unicas": 83,
+  "descargas": 177,
+  "descargas_unicas": 167,
+  "url": "https://zenodo.org/records/17520491"
+ },
+ {
+  "id": 17510316,
+  "doi": "10.5281/zenodo.17510316",
+  "conceptdoi": "10.5281/zenodo.17510315",
+  "titulo": "Puentes Físicos",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-11-03",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17510316"
+  ],
+  "creado": "2025-11-03",
+  "vistas": 66,
+  "vistas_unicas": 64,
+  "descargas": 134,
+  "descargas_unicas": 124,
+  "url": "https://zenodo.org/records/17510316"
+ },
+ {
+  "id": 17507622,
+  "doi": "10.5281/zenodo.17507622",
+  "conceptdoi": "10.5281/zenodo.17507621",
+  "titulo": "TCDS — Sistema Predictivo Sísmico Σ-Predictivo: Validación Empírica del Campo de Coherencia en la Tierra",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-11-02",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17507622"
+  ],
+  "creado": "2025-11-02",
+  "vistas": 31,
+  "vistas_unicas": 26,
+  "descargas": 10,
+  "descargas_unicas": 10,
+  "url": "https://zenodo.org/records/17507622"
+ },
+ {
+  "id": 17505875,
+  "doi": "10.5281/zenodo.17505875",
+  "conceptdoi": "10.5281/zenodo.17505874",
+  "titulo": "Teoría TCDS",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-11-02",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17505875"
+  ],
+  "creado": "2025-11-02",
+  "vistas": 56,
+  "vistas_unicas": 45,
+  "descargas": 46,
+  "descargas_unicas": 34,
+  "url": "https://zenodo.org/records/17505875"
+ },
+ {
+  "id": 17505340,
+  "doi": "10.5281/zenodo.17505340",
+  "conceptdoi": "10.5281/zenodo.17505339",
+  "titulo": "Sistema predictivo de defensa Sísmica 2.1",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-11-02",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17505340"
+  ],
+  "creado": "2025-11-02",
+  "vistas": 18,
+  "vistas_unicas": 15,
+  "descargas": 8,
+  "descargas_unicas": 8,
+  "url": "https://zenodo.org/records/17505340"
+ },
+ {
+  "id": 17504243,
+  "doi": "10.5281/zenodo.17504243",
+  "conceptdoi": "10.5281/zenodo.17504242",
+  "titulo": "Presentacion de \"LA TEORÍA CROMODINÁMICA SINCRÓNICA\"",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-11-02",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17504243"
+  ],
+  "creado": "2025-11-02",
+  "vistas": 117,
+  "vistas_unicas": 113,
+  "descargas": 8,
+  "descargas_unicas": 8,
+  "url": "https://zenodo.org/records/17504243"
+ },
+ {
+  "id": 17498200,
+  "doi": "10.5281/zenodo.17498200",
+  "conceptdoi": "10.5281/zenodo.17498199",
+  "titulo": "TCDS-LICENCIAS: Licencias del Proyecto TCDS",
+  "version": "V1.0.0",
+  "tipo": "Software",
+  "publicado": "2025-11-01",
+  "licencia": "mit-license",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17498200"
+  ],
+  "creado": "2025-11-01",
+  "vistas": 22,
+  "vistas_unicas": 22,
+  "descargas": 10,
+  "descargas_unicas": 10,
+  "url": "https://zenodo.org/records/17498200"
+ },
+ {
+  "id": 17494368,
+  "doi": "10.5281/zenodo.17494368",
+  "conceptdoi": "10.5281/zenodo.17494316",
+  "titulo": "TCDS-Σ Business Plan & Dossier (Dual License, GA4, Web Vitals)",
+  "version": "v1.0.0",
+  "tipo": "Publication",
+  "publicado": "2025-10-31",
+  "licencia": "cc-by-nc-sa-4.0",
+  "versiones": 2,
+  "dois_version": [
+   "10.5281/zenodo.17494318",
+   "10.5281/zenodo.17494368"
+  ],
+  "creado": "2025-10-31",
+  "vistas": 64,
+  "vistas_unicas": 60,
+  "descargas": 17,
+  "descargas_unicas": 16,
+  "url": "https://zenodo.org/records/17494368"
+ },
+ {
+  "id": 17491112,
+  "doi": "10.5281/zenodo.17491112",
+  "conceptdoi": "10.5281/zenodo.17491111",
+  "titulo": "TCDS_Gradiente_Economico",
+  "version": "v1.0.0",
+  "tipo": "Software",
+  "publicado": "2025-10-31",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17491112"
+  ],
+  "creado": "2025-10-31",
+  "vistas": 34,
+  "vistas_unicas": 31,
+  "descargas": 7,
+  "descargas_unicas": 7,
+  "url": "https://zenodo.org/records/17491112"
+ },
+ {
+  "id": 17479578,
+  "doi": "10.5281/zenodo.17479578",
+  "conceptdoi": "10.5281/zenodo.17450138",
+  "titulo": "Torque Coherencial",
+  "version": "v3.0.0",
+  "tipo": "Preprint",
+  "publicado": "2025-10-30",
+  "licencia": "cc-by-4.0",
+  "versiones": 2,
+  "dois_version": [
+   "10.5281/zenodo.17450139",
+   "10.5281/zenodo.17479578"
+  ],
+  "creado": "2025-10-30",
+  "vistas": 60,
+  "vistas_unicas": 59,
+  "descargas": 20,
+  "descargas_unicas": 18,
+  "url": "https://zenodo.org/records/17479578"
+ },
+ {
+  "id": 17470632,
+  "doi": "10.5281/zenodo.17470632",
+  "conceptdoi": "10.5281/zenodo.17470631",
+  "titulo": "TCDS_GOOGLE_SMETRICS",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-10-29",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17470632"
+  ],
+  "creado": "2025-10-29",
+  "vistas": 27,
+  "vistas_unicas": 26,
+  "descargas": 38,
+  "descargas_unicas": 36,
+  "url": "https://zenodo.org/records/17470632"
+ },
+ {
+  "id": 17469327,
+  "doi": "10.5281/zenodo.17469327",
+  "conceptdoi": "10.5281/zenodo.17469326",
+  "titulo": "Estudio científico TCDS — Estructura Σ–χ y validación multidominio",
+  "version": "v1.0.0",
+  "tipo": "Software",
+  "publicado": "2025-10-28",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17469327"
+  ],
+  "creado": "2025-10-28",
+  "vistas": 87,
+  "vistas_unicas": 81,
+  "descargas": 10,
+  "descargas_unicas": 10,
+  "url": "https://zenodo.org/records/17469327"
+ },
+ {
+  "id": 17462750,
+  "doi": "10.5281/zenodo.17462750",
+  "conceptdoi": "10.5281/zenodo.17462749",
+  "titulo": "Experimentacion y valodacion de SIMBIOSIS HUMANO IA",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-10-28",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17462750"
+  ],
+  "creado": "2025-10-28",
+  "vistas": 41,
+  "vistas_unicas": 36,
+  "descargas": 73,
+  "descargas_unicas": 62,
+  "url": "https://zenodo.org/records/17462750"
+ },
+ {
+  "id": 17450558,
+  "doi": "10.5281/zenodo.17450558",
+  "conceptdoi": "10.5281/zenodo.17450557",
+  "titulo": "Manifiesto Científicos y Ontológicos",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-10-26",
+  "licencia": "mit-license",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17450558"
+  ],
+  "creado": "2025-10-26",
+  "vistas": 34,
+  "vistas_unicas": 26,
+  "descargas": 19,
+  "descargas_unicas": 15,
+  "url": "https://zenodo.org/records/17450558"
+ },
+ {
+  "id": 17447772,
+  "doi": "10.5281/zenodo.17447772",
+  "conceptdoi": "10.5281/zenodo.17447771",
+  "titulo": "Velocidad de la Luz y la Metrica",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025-10-26",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17447772"
+  ],
+  "creado": "2025-10-26",
+  "vistas": 35,
+  "vistas_unicas": 33,
+  "descargas": 18,
+  "descargas_unicas": 15,
+  "url": "https://zenodo.org/records/17447772"
+ },
+ {
+  "id": 17447331,
+  "doi": "10.5281/zenodo.17447331",
+  "conceptdoi": "10.5281/zenodo.17447330",
+  "titulo": "Torque coherencial",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-10-26",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17447331"
+  ],
+  "creado": "2025-10-26",
+  "vistas": 43,
+  "vistas_unicas": 40,
+  "descargas": 58,
+  "descargas_unicas": 49,
+  "url": "https://zenodo.org/records/17447331"
+ },
+ {
+  "id": 17443586,
+  "doi": "10.5281/zenodo.17443586",
+  "conceptdoi": "10.5281/zenodo.17443585",
+  "titulo": "Paradigma FÍSICA",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-10-25",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17443586"
+  ],
+  "creado": "2025-10-25",
+  "vistas": 208,
+  "vistas_unicas": 195,
+  "descargas": 278,
+  "descargas_unicas": 254,
+  "url": "https://zenodo.org/records/17443586"
+ },
+ {
+  "id": 17224906,
+  "doi": "10.5281/zenodo.17224906",
+  "conceptdoi": "10.5281/zenodo.17224905",
+  "titulo": "3IATLAS",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-09-29",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17224906"
+  ],
+  "creado": "2025-09-29",
+  "vistas": 111,
+  "vistas_unicas": 99,
+  "descargas": 15,
+  "descargas_unicas": 15,
+  "url": "https://zenodo.org/records/17224906"
+ },
+ {
+  "id": 17148573,
+  "doi": "10.5281/zenodo.17148573",
+  "conceptdoi": "10.5281/zenodo.17148572",
+  "titulo": "CROMODINÁMICA Y PREDICCIONES de 3I ATLAS",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025-09-18",
+  "licencia": "cc-by-4.0",
+  "versiones": 1,
+  "dois_version": [
+   "10.5281/zenodo.17148573"
+  ],
+  "creado": "2025-11-08",
+  "vistas": 126,
+  "vistas_unicas": 100,
+  "descargas": 17,
+  "descargas_unicas": 17,
+  "url": "https://zenodo.org/records/17148573"
+ },
+ {
+  "id": 17452020,
+  "doi": "10.5281/zenodo.17452020",
+  "conceptdoi": "10.5281/zenodo.17451372",
+  "titulo": "Sistema predictivo de defensa Sísmica",
+  "version": null,
+  "tipo": "Dataset",
+  "publicado": "2025",
+  "licencia": "cc-by-4.0",
+  "versiones": 4,
+  "dois_version": [
+   "10.5281/zenodo.17451373",
+   "10.5281/zenodo.17451385",
+   "10.5281/zenodo.17451453",
+   "10.5281/zenodo.17452020"
+  ],
+  "creado": "2025-10-27",
+  "vistas": 247,
+  "vistas_unicas": 218,
+  "descargas": 145,
+  "descargas_unicas": 118,
+  "url": "https://zenodo.org/records/17452020"
+ },
+ {
+  "id": 17450752,
+  "doi": "10.5281/zenodo.17450752",
+  "conceptdoi": "10.5281/zenodo.17447862",
+  "titulo": "Teoría Cromodinámica Sincrónica",
+  "version": null,
+  "tipo": "Preprint",
+  "publicado": "2025",
+  "licencia": "cc-by-4.0",
+  "versiones": 2,
+  "dois_version": [
+   "10.5281/zenodo.17447863",
+   "10.5281/zenodo.17450752"
+  ],
+  "creado": "2025-10-27",
+  "vistas": 106,
+  "vistas_unicas": 101,
+  "descargas": 121,
+  "descargas_unicas": 84,
+  "url": "https://zenodo.org/records/17450752"
+ }
+]
