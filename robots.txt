@@ -16,6 +16,7 @@ Disallow: /trazabilidad_procedimientos/CIVIL_CORDOBA/*.csv
 Disallow: /trazabilidad_procedimientos/AMPARO_1172_2026/*.json
 Disallow: /trazabilidad_procedimientos/AMPARO_1172_2026/*.csv
 Disallow: /trazabilidad_procedimientos/PRODECON_QR82/*.csv
+Disallow: /trazabilidad_procedimientos/RECEPCION_DEFENSA/
 
 # Agentes de IA: mismo acceso general; sin las carpetas de procedimientos (sólo su índice público)
 User-agent: GPTBot
@@ -32,6 +33,7 @@ Disallow: /trazabilidad_procedimientos/375_2026/
 Disallow: /trazabilidad_procedimientos/CIVIL_CORDOBA/
 Disallow: /trazabilidad_procedimientos/AMPARO_1172_2026/
 Disallow: /trazabilidad_procedimientos/PRODECON_QR82/
+Disallow: /trazabilidad_procedimientos/RECEPCION_DEFENSA/
 
 # Para excluir solo el sitio con datos personales, quite el # de la línea siguiente:
 # Disallow: /trazabilidad_pnt/
