@@ -1,6 +1,7 @@
 # Faro de descubrimiento — Genaro Carrasco Ozuna
 # ORCID: https://orcid.org/0009-0005-6358-9910
 # Dominio abierto a rastreadores académicos, de búsqueda, de IA y de archivo.
+# Guía para modelos de lenguaje del registro PNT: https://geozunac3536-jpg.github.io/trazabilidad_pnt/llms.txt
 
 User-agent: *
 Allow: /
@@ -40,6 +41,7 @@ Disallow: /trazabilidad_procedimientos/RECEPCION_DEFENSA/
 
 Sitemap: https://geozunac3536-jpg.github.io/sitemap.xml
 Sitemap: https://geozunac3536-jpg.github.io/trazabilidad_procedimientos/sitemap.xml
+Sitemap: https://geozunac3536-jpg.github.io/trazabilidad_pnt/sitemap.xml
 Sitemap: https://geozunac3536-jpg.github.io/Formalismo-TCDS-/sitemap.xml
 Sitemap: https://geozunac3536-jpg.github.io/LBCU/sitemap.xml
 Sitemap: https://geozunac3536-jpg.github.io/Proyecto_TCDS/sitemap.xml
